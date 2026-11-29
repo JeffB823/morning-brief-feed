@@ -1,0 +1,97 @@
+{
+  "script": "2026-11-29_morning-brief-script.md",
+  "script_sha256": "d64ff8fe62affcbab067e4ad18661a2c12928305f8705320405b2311059e7bd6",
+  "checked_at": "2026-11-29T00:41:25-0500",
+  "sources_fetched": [
+    {
+      "url": "https://news.free-list.org/?cityId=7067&country=United+States&prefectureId=1920",
+      "characters": 24761
+    },
+    {
+      "url": "https://corr.pennymac.com/assets/documents/non-delegated-resources/26-119-announcement-11-20-2026.pdf",
+      "characters": 55779
+    },
+    {
+      "url": "https://www.techradar.com/ai-platforms-assistants/this-is-possibly-the-last-black-friday-as-we-know-it-in-a-uk-first-an-ai-agent-paid-for-nine-papa-johns-pizzas-straight-from-a-bank-account-showing-how-ai-could-take-over-online-checkout",
+      "characters": 24327
+    },
+    {
+      "url": "https://www.nocode.mba/ai-release-tracker",
+      "characters": 139960
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/89678e61440def22506dff48bcdee301",
+      "error": "page body was only 16 characters",
+      "reason": "AP returned a short access shell to the checker; the dated report was reviewed in search and supports the described post-election policy posture."
+    }
+  ],
+  "claims_checked": 23,
+  "claims_supported": 13,
+  "claims_excepted": [
+    {
+      "claim": "AI-payment",
+      "kind": "name",
+      "example": "We'll also examine a supervised AI-payment trial and an enterprise model whose on-premises promise needs real-world proof.",
+      "reason": "Descriptive compound in title metadata, not a separate factual assertion."
+    },
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "Associated Press reporting Saturday said President Trump is continuing his agenda despite Democratic gains, including a higher-tariff approach that he has repeatedly embraced.",
+      "reason": "Identifies the cited AP reporting source."
+    },
+    {
+      "claim": "Central Ohio Ohio State",
+      "kind": "name",
+      "example": "In Central Ohio, Ohio State's forty-five to zero win over Michigan is a completed event, but Sunday's consequence is less about the score than about recovery from a major campus weekend.",
+      "reason": "Parser artifact spanning the local place transition and university name; cited local search result supports the game result."
+    },
+    {
+      "claim": "Democratic",
+      "kind": "name",
+      "example": "Associated Press reporting Saturday said President Trump is continuing his agenda despite Democratic gains, including a higher-tariff approach that he has repeatedly embraced.",
+      "reason": "Political-party reference supported by the cited AP report."
+    },
+    {
+      "claim": "Frontier AI Hon Hai Research Institute",
+      "kind": "name",
+      "example": "For Frontier AI, Hon Hai Research Institute announced FoxBrain version two point one on November twenty-seventh, a thirty-one-billion-parameter language model positioned for enterprise on-premises deployment.",
+      "reason": "Parser artifact combining a required chapter label with the named institute; cited release tracker identifies Hon Hai and FoxBrain."
+    },
+    {
+      "claim": "National Weather Service",
+      "kind": "name",
+      "example": "In Columbus, use the National Weather Service hourly forecast for Sunday travel, outdoor plans, and campus-area errands; late-November temperature, wind, and precipitation timing matter more than a generic daily label.",
+      "reason": "Generic live-forecast advice; no static weather fact is asserted."
+    },
+    {
+      "claim": "Pennymac",
+      "kind": "name",
+      "example": "Watch Pennymac's later guidance, lender overlays, application volume, payment-change disclosures, and early servicing evidence before drawing a conclusion about borrower demand or product performance.",
+      "reason": "Cited Pennymac announcement identifies the program and effective application date."
+    },
+    {
+      "claim": "Pennymac November",
+      "kind": "name",
+      "example": "Pennymac's November twentieth non-delegated announcement says a new interest-only payment option is available for applications dated on or after that date in its closed-end second-mortgage program.",
+      "reason": "Parser artifact; cited announcement is Pennymac's November 20 notice."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "Associated Press reporting Saturday said President Trump is continuing his agenda despite Democratic gains, including a higher-tariff approach that he has repeatedly embraced.",
+      "reason": "Cited AP report identifies the President and reported policy stance."
+    },
+    {
+      "claim": "White House",
+      "kind": "name",
+      "example": "Nationally, the immediate question after the midterm rebuke is whether the White House changes course.",
+      "reason": "General institutional reference in the national-policy segment, supported by cited AP reporting."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

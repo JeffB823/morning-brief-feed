@@ -1,4 +1,4 @@
-# Story Tracker — updated 2026-11-28
+# Story Tracker — updated 2026-11-29
 
 Only active stories likely to move within five days.
 
@@ -8,11 +8,11 @@ Only active stories likely to move within five days.
 - Source: https://apnews.com/article/21e10113de5d5941024b3220bec29433
 - Revisit trigger: Weekend or Cyber Monday reporting that separates completed sales, unit volume, returns, financing use, and margin.
 
-## Columbus Crew playoff schedule
-- Last verified development: Columbus Crew beat Inter Miami 1-0 on November 27 and advanced from the first-round series.
-- Last takeaway: A completed result is distinct from the next match’s unconfirmed travel and event plan.
-- Source: https://en.as.com/us/soccer/columbus-elimina-a-messi-e-inter-miami-de-los-playoffs-de-la-mls-con-un-gol-de-ultimo-minuto-f202611-n/
-- Revisit trigger: Official MLS or club posting of the next opponent, date, venue, or ticket and transit guidance.
+## Post-election tariff action
+- Last verified development: AP reported November 28 that President Trump was sticking with his agenda after the midterm rebuke, including tariff policy.
+- Last takeaway: Policy posture is a reason to map exposed inputs and contracts, not a substitute for a written action, covered-goods list, effective date, or pass-through evidence.
+- Source: https://apnews.com/article/89678e61440def22506dff48bcdee301
+- Revisit trigger: Signed action, covered-goods list, effective date, exemptions, court filing, or company supply-chain disclosure.
 
 ## Freddie Mac rate and lock response
 - Last verified development: Freddie Mac reported a 7.21% 30-year fixed average on November 25, down from 7.28% a week earlier.
@@ -20,11 +20,11 @@ Only active stories likely to move within five days.
 - Source: https://www.freddiemac.com/pmms
 - Revisit trigger: Next survey, lender price or lock data, purchase-file turn-time movement, or material borrower-demand evidence.
 
-## Agent-payment proof of concept
-- Last verified development: Reporting on November 27 described Hyundai Card and JPMorgan Kinexys testing bounded agent-to-agent FX and remittance actions with authority checks and escalation.
-- Last takeaway: Payment autonomy must be evaluated through identity, authority, exception, and outcome evidence, not labels.
-- Source: https://aisengtech.com/ai-fintech-brief-2026-11-27/
-- Revisit trigger: Primary disclosure, test protocol, production authorization, transaction outcomes, control evidence, or independent assessment.
+## Agent-payment trials
+- Last verified development: Lloyds and TrueLayer reported a November 27 trial in which an AI agent prepared a pay-by-bank request and the customer approved it in the banking app.
+- Last takeaway: Payment autonomy needs separate evidence for request, authority, approval, exception, dispute, reconciliation and outcome.
+- Source: https://www.techradar.com/ai-platforms-assistants/this-is-possibly-the-last-black-friday-as-we-know-it-in-a-uk-first-an-ai-agent-paid-for-nine-papa-johns-pizzas-straight-from-a-bank-account-showing-how-ai-could-take-over-online-checkout
+- Revisit trigger: Primary protocol, authorization or exception data, production volume, fraud or dispute outcome, and independent assessment.
 
 ## Iowa lead-azide disposal follow-up
 - Last verified development: The Army said Friday's controlled lead-azide detonation succeeded while notification concerns and environmental evidence remained under scrutiny.
