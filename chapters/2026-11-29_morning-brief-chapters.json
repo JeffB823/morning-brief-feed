@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 35.25
+    },
+    {
+      "title": "National policy direction",
+      "start": 35.25,
+      "end": 150.45
+    },
+    {
+      "title": "Columbus rivalry result",
+      "start": 150.45,
+      "end": 260.95
+    },
+    {
+      "title": "Home lending",
+      "start": 260.95,
+      "end": 436.825
+    },
+    {
+      "title": "AI in Banking",
+      "start": 436.825,
+      "end": 610.5
+    },
+    {
+      "title": "Frontier AI",
+      "start": 610.5,
+      "end": 782.775
+    },
+    {
+      "title": "Markets and weather",
+      "start": 782.775,
+      "end": 825.35
+    },
+    {
+      "title": "Watch next",
+      "start": 825.35,
+      "end": 847.1
+    }
+  ]
+}
