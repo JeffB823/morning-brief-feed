@@ -1,12 +1,24 @@
-# Story Tracker — updated 2026-11-29
+# Story Tracker — updated 2026-11-30
 
 Only active stories likely to move within five days.
 
-## Black Friday and Cyber Monday results
-- Last verified development: Friday reporting described Black Friday promotional and AI-tool referral signals, while completed holiday revenue, returns, and margins were still unknown.
+## Cyber Monday results
+- Last verified development: Cyber Monday opened November 30 after Black Friday reporting described promotions and early traffic, while completed revenue, returns, and margins remained unknown.
 - Last takeaway: Promotional activity and traffic do not establish completed revenue, units, returns, margin, or household affordability.
 - Source: https://apnews.com/article/21e10113de5d5941024b3220bec29433
-- Revisit trigger: Weekend or Cyber Monday reporting that separates completed sales, unit volume, returns, financing use, and margin.
+- Revisit trigger: Reporting that separates completed sales, unit volume, returns, financing use, fulfillment and margin.
+
+## ICC governance meeting disruption
+- Last verified development: The ICC annual governance meeting began November 30 in The Hague after AP reported U.S. sanctions forced it from U.N. headquarters in New York.
+- Last takeaway: Sanctions can become concrete travel, payments, contracting and meeting-administration constraints before their legal or institutional effects are settled.
+- Source: https://apnews.com/article/7a064d2a7f458974bceaf5dbd83f6063
+- Revisit trigger: Official meeting outcomes, member-state response, or disclosed staff and operational effects.
+
+## HPML appraisal threshold implementation
+- Last verified development: Federal agencies published the November 30 annual adjustment raising the special-appraisal exemption threshold for certain higher-priced mortgage loans to $35,500 effective January 1, 2027.
+- Last takeaway: The work is rule mapping, testing and quality control; the threshold is not a universal appraisal or underwriting change.
+- Source: https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html
+- Revisit trigger: Vendor mapping, lender overlay, January test-case, or quality-control evidence.
 
 ## Post-election tariff action
 - Last verified development: AP reported November 28 that President Trump was sticking with his agenda after the midterm rebuke, including tariff policy.

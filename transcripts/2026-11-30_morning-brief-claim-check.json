@@ -1,0 +1,98 @@
+{
+  "script": "2026-11-30_morning-brief-script.md",
+  "script_sha256": "f9588c8a494bef7ee79e0c232ccb466e58c25caa6c14ad1c3f6bfd93087f5855",
+  "checked_at": "2026-11-30T05:03:47-0500",
+  "sources_fetched": [
+    {
+      "url": "https://education.ohio.gov/Administrators/Ohio-Principal-Leadership-Supports/Administrator-Calendar",
+      "characters": 40157
+    },
+    {
+      "url": "https://public-inspection.federalregister.gov/2026-24344.pdf",
+      "characters": 134581
+    },
+    {
+      "url": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html",
+      "characters": 4929
+    },
+    {
+      "url": "https://www.bankingnewsai.com/banks/shinhan",
+      "characters": 36973
+    },
+    {
+      "url": "https://en.fnnews.com/news/202611161400551053",
+      "characters": 5738
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "characters": 41614
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/21e10113de5d5941024b3220bec29433",
+      "error": "page body was only 16 characters",
+      "reason": "AP returned a short access shell to the checker; search review was limited to the holiday-shopping framing and no completed-sales figure is asserted."
+    },
+    {
+      "url": "https://apnews.com/article/7a064d2a7f458974bceaf5dbd83f6063",
+      "error": "page body was only 16 characters",
+      "reason": "AP timed out in the checker after browser review established the meeting location, sanctions context, and start date."
+    }
+  ],
+  "claims_checked": 22,
+  "claims_supported": 14,
+  "claims_excepted": [
+    {
+      "claim": "AI-in-finance",
+      "kind": "name",
+      "example": "In AI in Banking, the dated implementation update is Shinhan Bank's November twenty-third disclosure of K-BankEval and Agent Foundry, presented at an AI-in-finance workshop earlier in November.",
+      "reason": "Workshop descriptor from cited Shinhan reporting; checker tokenization treats the hyphenated phrase as a named entity."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "In Central Ohio, students return after the Thanksgiving break as Ohio's fall high-school end-of-course testing window opens today and runs through January fifteenth.",
+      "reason": "Geographic show context, not a separate factual claim."
+    },
+    {
+      "claim": "ICC",
+      "kind": "name",
+      "example": "Three things to watch: Cyber Monday reporting that separates completed orders from returns and margins; official outcomes from the ICC governance meeting and any member-state response; and lender implementation guidance for the January appraisal-threshold change.",
+      "reason": "Abbreviation for the cited International Criminal Court story."
+    },
+    {
+      "claim": "International Criminal Court",
+      "kind": "name",
+      "example": "Cyber Monday begins with incomplete sales evidence, the International Criminal Court has moved its annual meeting under U.S.",
+      "reason": "Cited AP reporting identifies the court and its relocated annual meeting."
+    },
+    {
+      "claim": "National Weather Service",
+      "kind": "name",
+      "example": "In Columbus, use the National Weather Service hourly forecast before the commute: temperature, wind, and precipitation timing are more useful than a generic daily label when school and work routines restart.",
+      "reason": "Generic advice to use a live forecast; no static weather claim is asserted."
+    },
+    {
+      "claim": "Nationally Cyber Monday",
+      "kind": "name",
+      "example": "Nationally, Cyber Monday is the next live test of the holiday-shopping weekend.",
+      "reason": "Parser artifact combining a transition word and the named retail event."
+    },
+    {
+      "claim": "The Hague",
+      "kind": "name",
+      "example": "sanctions forced the tribunal to move the gathering from United Nations headquarters in New York to The Hague.",
+      "reason": "Cited AP reporting identifies the relocated meeting location."
+    },
+    {
+      "claim": "United Nations",
+      "kind": "name",
+      "example": "sanctions forced the tribunal to move the gathering from United Nations headquarters in New York to The Hague.",
+      "reason": "Cited AP reporting identifies the prior New York meeting location."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

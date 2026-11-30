@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 33.9
+    },
+    {
+      "title": "Cyber Monday evidence",
+      "start": 33.9,
+      "end": 143.725
+    },
+    {
+      "title": "ICC meeting relocation",
+      "start": 143.725,
+      "end": 249.5
+    },
+    {
+      "title": "Ohio testing window",
+      "start": 249.5,
+      "end": 354.7
+    },
+    {
+      "title": "Home lending",
+      "start": 354.7,
+      "end": 474.575
+    },
+    {
+      "title": "AI in Banking",
+      "start": 474.575,
+      "end": 623.025
+    },
+    {
+      "title": "Frontier AI",
+      "start": 623.025,
+      "end": 768.55
+    },
+    {
+      "title": "Markets and weather",
+      "start": 768.55,
+      "end": 805.375
+    },
+    {
+      "title": "Watch next",
+      "start": 805.375,
+      "end": 826.75
+    }
+  ]
+}
