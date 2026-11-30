@@ -33,5 +33,5 @@
     {"claim":"The Hague", "reason":"Cited AP reporting identifies the relocated meeting location."},
     {"claim":"United Nations", "reason":"Cited AP reporting identifies the prior New York meeting location."}
   ],
-  "editorial_review": {"sources_checked":true, "event_dates_checked":true, "novelty_checked":true, "cohost_answers_checked":true, "lending_workflow_checked":true, "ai_evidence_checked":true, "three_watch_items_checked":true, "source_word_limits_checked":true, "chapters_checked":true, "script_sha256":"f9588c8a494bef7ee79e0c232ccb466e58c25caa6c14ad1c3f6bfd93087f5855"}
+  "editorial_review": {"sources_checked":true, "event_dates_checked":true, "novelty_checked":true, "cohost_answers_checked":true, "lending_workflow_checked":true, "ai_evidence_checked":true, "three_watch_items_checked":true, "source_word_limits_checked":true, "chapters_checked":true, "script_sha256":"195f3faa6c2bdd239ab7c584e6f8874f710c1274c888d1ae9a4e50b1974e240e"}
 }
