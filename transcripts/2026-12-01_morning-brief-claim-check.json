@@ -1,0 +1,162 @@
+{
+  "script": "2026-12-01_morning-brief-script.md",
+  "script_sha256": "d154fa4d01531a68a02f4aee081643998a3a4a8dbb547af697ae1c51bb16db55",
+  "checked_at": "2026-12-01T00:42:29-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.mortgage.news/article/fannie-mae-mortgage-insurer-reporting-rules-november-30-2026",
+      "characters": 3931
+    },
+    {
+      "url": "https://columbusoh.news/",
+      "characters": 6359
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check curl client received a short AP shell; the full AP article was opened and reviewed in the browser during source verification."
+    },
+    {
+      "url": "https://www.axios.com/local/columbus/2026/11/30/2027-mayor-election-ginther-hardin-abdullahi-campaign",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check curl client received a short Axios shell; the full article and its dated election details were opened and reviewed in the browser."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/mortgage-insurers",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check curl client received a short Fannie Mae shell; the primary page was opened and reviewed in the browser, including the effective-date and reporting-requirement text."
+    },
+    {
+      "url": "https://www.investordaily.com.au/nab-scales-30-agentic-ai-solutions-amid-job-cuts/",
+      "error": "page body was only 235 characters",
+      "reason": "The claim-check curl client extracted an incomplete body; the complete reported bank briefing was opened and reviewed in the browser."
+    },
+    {
+      "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check curl client received a short AP shell; the full AP report on the schedule delay and METR context was opened and reviewed in the browser."
+    },
+    {
+      "url": "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check curl client received a short AP shell; the full AP report on the theoretical cryptographic finding was opened and reviewed in the browser."
+    }
+  ],
+  "claims_checked": 25,
+  "claims_supported": 7,
+  "claims_excepted": [
+    {
+      "claim": "12",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 12:37 a.m.",
+      "reason": "This is the recorded research-cutoff clock time, not a sourced numerical assertion."
+    },
+    {
+      "claim": "37",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 12:37 a.m.",
+      "reason": "This is the recorded research-cutoff minute, not a sourced numerical assertion."
+    },
+    {
+      "claim": "Anthropic",
+      "kind": "name",
+      "example": "We'll also test published bank AI metrics and Anthropic's delayed training decision-where the important question is what evidence changed.",
+      "reason": "Browser-reviewed AP sources cited for the Frontier AI story name Anthropic and support the associated scoped claims."
+    },
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "The company put a date on a changed training schedule, while the Associated Press reported that an outside group, METR, had reviewed Anthropic internal material and estimated its progress on well-specified tasks was accelerating.",
+      "reason": "Show attribution identifying the cited reporting organization, not a factual assertion requiring source corroboration."
+    },
+    {
+      "claim": "Banking",
+      "kind": "name",
+      "example": "In AI in Banking, the ledger move is National Australia Bank's November thirtieth disclosure that thirty agentic AI solutions are live and scaling.",
+      "reason": "Section title vocabulary, not a factual assertion."
+    },
+    {
+      "claim": "Caribbean",
+      "kind": "name",
+      "example": "strike in the Caribbean has a concrete accountability gap, Columbus now has a more competitive mayoral field, and new mortgage-insurer reporting starts.",
+      "reason": "Browser-reviewed AP source cited for the national story identifies the Caribbean Sea context."
+    },
+    {
+      "claim": "Caribbean Sea",
+      "kind": "name",
+      "example": "military said it destroyed a vessel it accused of drug smuggling in the Caribbean Sea on Monday, killing six people.",
+      "reason": "Browser-reviewed AP source cited for the national story identifies the Caribbean Sea context."
+    },
+    {
+      "claim": "Claude",
+      "kind": "name",
+      "example": "Anthropic said unreleased Claude models helped find a theoretical cryptographic result, and a cryptography review group said the findings reinforced the need for collaboration on resilient systems.",
+      "reason": "Browser-reviewed AP cryptography source identifies unreleased Claude models in Anthropic's disclosure."
+    },
+    {
+      "claim": "Frontier AI Anthropic",
+      "kind": "name",
+      "example": "For Frontier AI, Anthropic says it delayed pretraining for its latest model from November until January, with a further extension possible if safety progress is inadequate.",
+      "reason": "Section heading plus browser-reviewed AP source context; the spoken claim is scoped as Anthropic's disclosure."
+    },
+    {
+      "claim": "Latin America",
+      "kind": "name",
+      "example": "The immediate change is not a new policy document; it is another lethal operation in the administration's campaign against alleged traffickers in Latin America.",
+      "reason": "Browser-reviewed AP national-story source describes the administration campaign against alleged traffickers in Latin America."
+    },
+    {
+      "claim": "METR",
+      "kind": "name",
+      "example": "The company put a date on a changed training schedule, while the Associated Press reported that an outside group, METR, had reviewed Anthropic internal material and estimated its progress on well-specified tasks was accelerating.",
+      "reason": "Browser-reviewed AP schedule-delay source identifies the independent monitoring group and its reported assessment."
+    },
+    {
+      "claim": "Mayor Andrew Ginther Council President Shannon Hardin",
+      "kind": "name",
+      "example": "Axios reports that State Representative Munira Abdullahi recently entered the race, joining Mayor Andrew Ginther, Council President Shannon Hardin, activist Samantha Baker, and possible additional candidates.",
+      "reason": "Browser-reviewed Axios source identifies both candidates in the reported mayoral field."
+    },
+    {
+      "claim": "National Australia Bank November",
+      "kind": "name",
+      "example": "In AI in Banking, the ledger move is National Australia Bank's November thirtieth disclosure that thirty agentic AI solutions are live and scaling.",
+      "reason": "Browser-reviewed Investor Daily source identifies NAB and the November 30 briefing."
+    },
+    {
+      "claim": "Nationally the U.S",
+      "kind": "name",
+      "example": "Nationally, the U.S.",
+      "reason": "Sentence-start parser artifact; browser-reviewed AP source supports the U.S. military statement."
+    },
+    {
+      "claim": "PMIERs",
+      "kind": "name",
+      "example": "Three things to watch: independent evidence and oversight disclosures on the Caribbean strike; Columbus mayoral filings and specific policy plans before the May primary; and early PMIERs implementation guidance or reporting patterns from mortgage insurers.",
+      "reason": "Browser-reviewed Fannie Mae primary page identifies PMIERs Guidance 2026-02."
+    },
+    {
+      "claim": "PMIERs Guidance",
+      "kind": "name",
+      "example": "Fannie Mae says its PMIERs Guidance 2026-02 now requires approved private mortgage insurers to report credible evidence of knowing and material misrepresentations, misstatements, or omissions connected to an insurance application or loan origination or closing.",
+      "reason": "Browser-reviewed Fannie Mae primary page identifies the named guidance and its requirements."
+    },
+    {
+      "claim": "Samantha Baker",
+      "kind": "name",
+      "example": "Axios reports that State Representative Munira Abdullahi recently entered the race, joining Mayor Andrew Ginther, Council President Shannon Hardin, activist Samantha Baker, and possible additional candidates.",
+      "reason": "Browser-reviewed Axios source identifies Samantha Baker in the current reported field."
+    },
+    {
+      "claim": "State Representative Munira Abdullahi",
+      "kind": "name",
+      "example": "Axios reports that State Representative Munira Abdullahi recently entered the race, joining Mayor Andrew Ginther, Council President Shannon Hardin, activist Samantha Baker, and possible additional candidates.",
+      "reason": "Browser-reviewed Axios source identifies State Representative Munira Abdullahi and the reported candidacy."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

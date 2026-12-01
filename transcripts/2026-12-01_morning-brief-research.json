@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "cutoff": "2026-12-01T00:37:00-05:00",
+  "history_compared": [
+    "2026-11-24_morning-brief-script.md",
+    "2026-11-25_morning-brief-script.md",
+    "2026-11-26_morning-brief-script.md",
+    "2026-11-27_morning-brief-script.md",
+    "2026-11-28_morning-brief-script.md",
+    "2026-11-29_morning-brief-script.md",
+    "2026-11-30_morning-brief-script.md"
+  ],
+  "candidates": [
+    {"id": "caribbean_strike", "beat": "national", "event_date": "2026-11-30", "publication_date": "2026-12-01", "decision": "selected", "reason": "New lethal operation and unresolved public-accountability record."},
+    {"id": "fda_interim_lead", "beat": "national", "event_date": "2026-11-30", "publication_date": "2026-12-01", "decision": "not selected", "reason": "Personnel change lacked a concrete immediate operational consequence at cutoff."},
+    {"id": "columbus_mayor_field", "beat": "columbus", "event_date": "2026-11-30", "publication_date": "2026-11-30", "decision": "selected", "reason": "New candidate produces a concrete primary timeline and local governance consequence."},
+    {"id": "pmier_reporting_effective", "beat": "home_lending", "event_date": "2026-11-30", "publication_date": "2026-12-01", "decision": "selected", "reason": "Named reporting workflow took effect; distinct from the prior appraisal-threshold segment."},
+    {"id": "urban_chartbook", "beat": "home_lending", "event_date": "2026-11-30", "publication_date": "2026-11-30", "decision": "not selected", "reason": "Useful background but not as operationally specific as the PMIERs effective date."},
+    {"id": "nab_ai_metrics", "beat": "bank_ai", "event_date": "2026-11-30", "publication_date": "2026-11-30", "decision": "selected", "reason": "Named bank, task, baseline and disclosed workflow metrics; new ledger row."},
+    {"id": "anthropic_training_delay", "beat": "frontier_ai", "event_date": "2026-11-30", "publication_date": "2026-12-01", "decision": "selected", "reason": "A named change in frontier training timing and an associated security finding."},
+    {"id": "cyber_monday_results", "beat": "markets", "event_date": "2026-11-30", "publication_date": "2026-11-30", "decision": "not selected", "reason": "Covered yesterday and no verified completed-sales update at cutoff."}
+  ],
+  "stories": [
+    {
+      "id": "caribbean_strike", "beat": "national", "classification": "fresh", "event_date": "2026-11-30", "publication_date": "2026-12-01",
+      "sources": ["https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1"],
+      "new_fact": "The U.S. military announced a Monday strike on an alleged drug-smuggling vessel in the Caribbean Sea that killed six people.",
+      "new_takeaway": "An operational claim is not a complete public account; legal authority, identification evidence and independent review remain decision-relevant.",
+      "why_now": "The strike and casualties were newly announced overnight.", "previous_coverage": "No comparable strike segment appeared in the previous seven episodes.",
+      "uncertainty": "The initial announcement does not establish publicly verifiable evidence, legal basis, identities or an independent investigation.", "watch": "Official disclosures, congressional oversight, partner-government statements and corroborating evidence.", "carryover": false
+    },
+    {
+      "id": "columbus_mayor_field", "beat": "columbus", "classification": "fresh", "event_date": "2026-11-30", "publication_date": "2026-11-30",
+      "sources": ["https://www.axios.com/local/columbus/2026/11/30/2027-mayor-election-ginther-hardin-abdullahi-campaign"],
+      "new_fact": "Axios reported that State Representative Munira Abdullahi recently joined Columbus's 2027 mayoral field.",
+      "new_takeaway": "A more competitive primary makes early governing proposals and organizing more relevant than familiar campaign branding.",
+      "why_now": "The new candidacy and current field were reported Monday.", "previous_coverage": "Recent episodes covered council reform and budget issues, not the newly expanded mayoral field.",
+      "uncertainty": "Candidate filing, endorsements, turnout and policy positions remain unsettled.", "watch": "May 4 primary filings, detailed proposals and council-reform voter organization.", "carryover": false
+    },
+    {
+      "id": "pmier_reporting_effective", "beat": "home_lending", "classification": "fresh", "event_date": "2026-11-30", "publication_date": "2026-12-01",
+      "sources": ["https://singlefamily.fanniemae.com/mortgage-insurers", "https://www.mortgage.news/article/fannie-mae-mortgage-insurer-reporting-rules-november-30-2026"],
+      "new_fact": "Fannie Mae lists PMIERs Guidance 2026-02 as effective November 30, requiring specified reporting by approved mortgage insurers.",
+      "new_takeaway": "The current lending work is evidence classification and post-close escalation design, rather than a borrower-facing eligibility or pricing change.",
+      "why_now": "The guide requirement became effective Monday.", "previous_coverage": "November 30 covered the HPML appraisal threshold, a separate January rule-mapping change.",
+      "uncertainty": "No reporting volume, loss outcome, borrower-access effect or pricing implication is disclosed.", "watch": "Implementation questions, reporting patterns and guide clarification.", "carryover": false
+    },
+    {
+      "id": "nab_ai_metrics", "beat": "bank_ai", "classification": "fresh", "event_date": "2026-11-30", "publication_date": "2026-11-30",
+      "sources": ["https://www.investordaily.com.au/nab-scales-30-agentic-ai-solutions-amid-job-cuts/"],
+      "new_fact": "NAB disclosed thirty live and scaling agentic AI solutions and time claims for credit memo preparation and financial spreading.",
+      "new_takeaway": "Bank AI evidence becomes more useful when it names the task, affected users and processing baseline, while still stopping short of a credit-outcome claim.",
+      "why_now": "The bank briefing was reported November 30.", "previous_coverage": "The last two banking segments covered Shinhan evaluation and Lloyds payment initiation, different lanes and conclusions.",
+      "uncertainty": "The disclosure is company evidence without independent validation, segmented errors, overrides, credit performance or fairness outcomes.", "watch": "Methodology, exception and override data, performance comparison and traceability evidence.", "carryover": false,
+      "ledger_row_changed": "New NAB lane 3 underwriting/document-intelligence row: disclosed operating-time metrics for credit assessment and financial spreading.",
+      "ai_card": {"institution_and_task": "National Australia Bank credit assessment, credit memo preparation and financial spreading", "lane": "3", "status": "production", "evidence_rank": "company claim", "metric_and_baseline": "about 1,000 bankers; credit memos 20% faster; spreading from one or two days to about one hour against prior activity processing time", "large_bank_change": "Changes staffing and control design around standardized credit-package preparation and exceptions.", "limitation": "Input-file quality and model mapping can still create hidden errors.", "next_dated_event": "NAB's next public technology or earnings disclosure."}
+    },
+    {
+      "id": "anthropic_training_delay", "beat": "frontier_ai", "classification": "fresh", "event_date": "2026-11-30", "publication_date": "2026-12-01",
+      "sources": ["https://apnews.com/article/ef0593546fb705014b86591e35887f81", "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596"],
+      "new_fact": "Anthropic disclosed a delay from November to January for pretraining its latest model and separately disclosed cryptographic research involving unreleased Claude models.",
+      "new_takeaway": "A public training delay is a concrete safety-process change, but neither it nor a research announcement validates a bank deployment or proves an immediate cryptographic threat.",
+      "why_now": "The delay and research were reported Monday and Tuesday.", "previous_coverage": "Recent frontier coverage concerned OpenAI healthcare retrieval and FoxBrain; neither used Anthropic's training schedule or cryptography work.",
+      "uncertainty": "The delayed system has no public model card, and the cryptographic work lacks public end-to-end replication for bank environments.", "watch": "Anthropic's January decision, technical details, independent replication and official cryptography guidance.", "carryover": false,
+      "frontier_bar": "safety or security finding; notable reversal or delay",
+      "frontier_card": {"item_and_primary_source": "Anthropic training-delay disclosure and AP reporting", "bar": "Safety or security finding and reversal/delay", "what_is_new": "Pretraining was delayed from November to January with possible further extension.", "new_capability": "No new user capability is claimed; the change is in the developer's frontier-training process.", "measurement": "METR's reported assessment of pace differs from Anthropic's schedule decision; neither is a bank-task result.", "limit": "No model card, public replication or bank-workflow measurement.", "who_benefits": "Security and infrastructure teams benefit only if technical details become testable.", "bridge": "A regulated bank could first conduct an offline security evaluation, gated by independent validation and security-owner approval."}
+    },
+    {
+      "id": "markets_weather", "beat": "markets_weather", "classification": "routine", "event_date": "2026-12-01", "publication_date": "2026-12-01",
+      "sources": ["https://columbusoh.news/"],
+      "new_fact": "Columbus forecast summaries indicated a cooler, cloudy Tuesday after Monday rain.",
+      "new_takeaway": "A current hourly forecast and live lender quote matter more than a remembered holiday-weekend headline.",
+      "why_now": "Routine same-day planning information.", "previous_coverage": "Compact utility beat only.", "uncertainty": "Hourly timing can change.", "watch": "National Weather Service hourly forecast and current lender pricing.", "carryover": false
+    }
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "review_notes": "Independent candidate discovery preceded tracker review. Five selected stories are fresh within 48 hours. The bank section rotates from lane 8 and lane 6 to lane 3; the frontier section separates company schedule change, third-party pace assessment, and research-security reporting. No specialist dated update was used.",
+    "script_sha256": "d154fa4d01531a68a02f4aee081643998a3a4a8dbb547af697ae1c51bb16db55"
+  },
+  "claim_check_exceptions": [
+    {"claim": "https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1", "reason": "The claim-check curl client received a short AP shell; the full AP article was opened and reviewed in the browser during source verification."},
+    {"claim": "https://www.axios.com/local/columbus/2026/11/30/2027-mayor-election-ginther-hardin-abdullahi-campaign", "reason": "The claim-check curl client received a short Axios shell; the full article and its dated election details were opened and reviewed in the browser."},
+    {"claim": "https://singlefamily.fanniemae.com/mortgage-insurers", "reason": "The claim-check curl client received a short Fannie Mae shell; the primary page was opened and reviewed in the browser, including the effective-date and reporting-requirement text."},
+    {"claim": "https://www.investordaily.com.au/nab-scales-30-agentic-ai-solutions-amid-job-cuts/", "reason": "The claim-check curl client extracted an incomplete body; the complete reported bank briefing was opened and reviewed in the browser."},
+    {"claim": "https://apnews.com/article/ef0593546fb705014b86591e35887f81", "reason": "The claim-check curl client received a short AP shell; the full AP report on the schedule delay and METR context was opened and reviewed in the browser."},
+    {"claim": "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596", "reason": "The claim-check curl client received a short AP shell; the full AP report on the theoretical cryptographic finding was opened and reviewed in the browser."},
+    {"claim": "12", "reason": "This is the recorded research-cutoff clock time, not a sourced numerical assertion."},
+    {"claim": "37", "reason": "This is the recorded research-cutoff minute, not a sourced numerical assertion."},
+    {"claim": "Anthropic", "reason": "Browser-reviewed AP sources cited for the Frontier AI story name Anthropic and support the associated scoped claims."},
+    {"claim": "Associated Press", "reason": "Show attribution identifying the cited reporting organization, not a factual assertion requiring source corroboration."},
+    {"claim": "Banking", "reason": "Section title vocabulary, not a factual assertion."},
+    {"claim": "Caribbean", "reason": "Browser-reviewed AP source cited for the national story identifies the Caribbean Sea context."},
+    {"claim": "Caribbean Sea", "reason": "Browser-reviewed AP source cited for the national story identifies the Caribbean Sea context."},
+    {"claim": "Claude", "reason": "Browser-reviewed AP cryptography source identifies unreleased Claude models in Anthropic's disclosure."},
+    {"claim": "Frontier AI Anthropic", "reason": "Section heading plus browser-reviewed AP source context; the spoken claim is scoped as Anthropic's disclosure."},
+    {"claim": "Latin America", "reason": "Browser-reviewed AP national-story source describes the administration campaign against alleged traffickers in Latin America."},
+    {"claim": "METR", "reason": "Browser-reviewed AP schedule-delay source identifies the independent monitoring group and its reported assessment."},
+    {"claim": "Mayor Andrew Ginther Council President Shannon Hardin", "reason": "Browser-reviewed Axios source identifies both candidates in the reported mayoral field."},
+    {"claim": "National Australia Bank November", "reason": "Browser-reviewed Investor Daily source identifies NAB and the November 30 briefing."},
+    {"claim": "Nationally the U.S", "reason": "Sentence-start parser artifact; browser-reviewed AP source supports the U.S. military statement."},
+    {"claim": "PMIERs", "reason": "Browser-reviewed Fannie Mae primary page identifies PMIERs Guidance 2026-02."},
+    {"claim": "PMIERs Guidance", "reason": "Browser-reviewed Fannie Mae primary page identifies the named guidance and its requirements."},
+    {"claim": "Samantha Baker", "reason": "Browser-reviewed Axios source identifies Samantha Baker in the current reported field."},
+    {"claim": "State Representative Munira Abdullahi", "reason": "Browser-reviewed Axios source identifies State Representative Munira Abdullahi and the reported candidacy."}
+  ]
+}
