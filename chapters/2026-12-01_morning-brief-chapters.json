@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.05
+    },
+    {
+      "title": "Caribbean strike",
+      "start": 34.05,
+      "end": 162.0
+    },
+    {
+      "title": "Columbus mayoral field",
+      "start": 162.0,
+      "end": 283.425
+    },
+    {
+      "title": "Mortgage insurer reporting",
+      "start": 283.425,
+      "end": 417.6
+    },
+    {
+      "title": "AI in Banking",
+      "start": 417.6,
+      "end": 576.85
+    },
+    {
+      "title": "Frontier AI",
+      "start": 576.85,
+      "end": 725.375
+    },
+    {
+      "title": "Markets and weather",
+      "start": 725.375,
+      "end": 769.625
+    },
+    {
+      "title": "Watch next",
+      "start": 769.625,
+      "end": 790.325
+    }
+  ]
+}
