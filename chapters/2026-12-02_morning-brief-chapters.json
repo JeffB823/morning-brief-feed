@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.625
+    },
+    {
+      "title": "National",
+      "start": 34.625,
+      "end": 177.025
+    },
+    {
+      "title": "Columbus health costs",
+      "start": 177.025,
+      "end": 313.425
+    },
+    {
+      "title": "Home lending",
+      "start": 313.425,
+      "end": 463.7
+    },
+    {
+      "title": "AI in Banking",
+      "start": 463.7,
+      "end": 617.825
+    },
+    {
+      "title": "Frontier AI",
+      "start": 617.825,
+      "end": 770.925
+    },
+    {
+      "title": "Markets and weather",
+      "start": 770.925,
+      "end": 810.3
+    },
+    {
+      "title": "Watch next",
+      "start": 810.3,
+      "end": 831.15
+    }
+  ]
+}
