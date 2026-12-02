@@ -1,7 +1,7 @@
 {
   "script": "2026-12-02_morning-brief-script.md",
-  "script_sha256": "b4119c1e95ee0701758b3f7807340187f5db1a21757a2e58d32883caec6580e9",
-  "checked_at": "2026-12-02T00:44:45-0500",
+  "script_sha256": "1dcd1c4f9ad930ccb05dab93c1166779b47abf2201589894137e981e20c91d96",
+  "checked_at": "2026-12-02T00:51:40-0500",
   "sources_fetched": [
     {
       "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
@@ -55,7 +55,7 @@
     {
       "claim": "1990",
       "kind": "number",
-      "example": "The article says Ohio has its highest count since 1990 but no clear geographic epicenter.",
+      "example": "Ohio has its highest count since 1990 but no clear geographic epicenter.",
       "reason": "Browser-reviewed Axios reporting supports the historical Ohio case-count comparison."
     },
     {
@@ -121,7 +121,7 @@
     {
       "claim": "Court",
       "kind": "name",
-      "example": "Those arguments make the case larger than a technical dispute over one statute: the Court is being asked how its modern Second Amendment framework applies when a firearm is both widely owned and the target of public-safety regulation.",
+      "example": "The Court is being asked how its Second Amendment framework applies when a firearm is widely owned and also targeted by public-safety regulation.",
       "reason": "Generic institutional reference in the browser-reviewed AP Supreme Court report."
     },
     {
@@ -181,7 +181,7 @@
     {
       "claim": "Second Amendment",
       "kind": "name",
-      "example": "Those arguments make the case larger than a technical dispute over one statute: the Court is being asked how its modern Second Amendment framework applies when a firearm is both widely owned and the target of public-safety regulation.",
+      "example": "The Court is being asked how its Second Amendment framework applies when a firearm is widely owned and also targeted by public-safety regulation.",
       "reason": "Browser-reviewed AP report identifies the constitutional issue."
     },
     {
