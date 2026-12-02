@@ -9,37 +9,37 @@
     {
       "title": "National",
       "start": 34.625,
-      "end": 177.025
+      "end": 163.875
     },
     {
       "title": "Columbus health costs",
-      "start": 177.025,
-      "end": 313.425
+      "start": 163.875,
+      "end": 287.5
     },
     {
       "title": "Home lending",
-      "start": 313.425,
-      "end": 463.7
+      "start": 287.5,
+      "end": 426.775
     },
     {
       "title": "AI in Banking",
-      "start": 463.7,
-      "end": 617.825
+      "start": 426.775,
+      "end": 574.125
     },
     {
       "title": "Frontier AI",
-      "start": 617.825,
-      "end": 770.925
+      "start": 574.125,
+      "end": 720.725
     },
     {
       "title": "Markets and weather",
-      "start": 770.925,
-      "end": 810.3
+      "start": 720.725,
+      "end": 760.1
     },
     {
       "title": "Watch next",
-      "start": 810.3,
-      "end": 831.15
+      "start": 760.1,
+      "end": 780.95
     }
   ]
 }
