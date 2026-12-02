@@ -1,0 +1,196 @@
+{
+  "script": "2026-12-02_morning-brief-script.md",
+  "script_sha256": "b4119c1e95ee0701758b3f7807340187f5db1a21757a2e58d32883caec6580e9",
+  "checked_at": "2026-12-02T00:44:45-0500",
+  "sources_fetched": [
+    {
+      "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
+      "characters": 12239
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "characters": 6316
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "characters": 8628
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988",
+      "characters": 4002
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/supreme-court-assault-weapons-bans-trump-administration-7371d9a97111adb88f681d051bdff427",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received a short AP shell; the dated full AP article was opened and reviewed in the browser during source verification."
+    },
+    {
+      "url": "https://www.axios.com/local/columbus/2026/12/01/ohio-measles-outbreak-cost-2026",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received a short Axios shell; the dated full article and its Ohio, Franklin County, and cost details were opened and reviewed in the browser."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/originating-underwriting/income-assessment-simplified",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received a short Fannie Mae shell; the primary page was opened and reviewed, including the December 2 mandatory date."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/media/48216/display",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received a short Fannie Mae shell; the primary Selling Guide announcement was browser-reviewed for the rental-income update context."
+    }
+  ],
+  "claims_checked": 50,
+  "claims_supported": 26,
+  "claims_excepted": [
+    {
+      "claim": "15",
+      "kind": "number",
+      "example": "The immediate change is not a nationwide rule; it is a direct constitutional test of restrictions commonly applied to AR-15-style rifles.",
+      "reason": "AR-15 is a model designation in the browser-reviewed AP article, not an unsupported numerical claim."
+    },
+    {
+      "claim": "1990",
+      "kind": "number",
+      "example": "The article says Ohio has its highest count since 1990 but no clear geographic epicenter.",
+      "reason": "Browser-reviewed Axios reporting supports the historical Ohio case-count comparison."
+    },
+    {
+      "claim": "2022",
+      "kind": "number",
+      "example": "Columbus Public Health spent about 250 thousand dollars responding to 90 Central Ohio cases in 2022.",
+      "reason": "Browser-reviewed Axios reporting supports the cited Columbus Public Health response year."
+    },
+    {
+      "claim": "250",
+      "kind": "number",
+      "example": "Columbus Public Health spent about 250 thousand dollars responding to 90 Central Ohio cases in 2022.",
+      "reason": "Browser-reviewed Axios reporting supports the approximate Columbus Public Health response-cost figure."
+    },
+    {
+      "claim": "400",
+      "kind": "number",
+      "example": "In Central Ohio, a new estimate puts the statewide measles outbreak's cost at about 6.2 million dollars, based on Ohio's 400 cases as of last Thursday and a Johns Hopkins analysis cited by Axios Columbus.",
+      "reason": "Browser-reviewed Axios reporting supports the stated Ohio case count as of the article's stated date."
+    },
+    {
+      "claim": "AI-agent",
+      "kind": "name",
+      "example": "In AI in Banking, today's ledger change is a new MUFG lane-four row: the bank says it built an AI-agent architecture to streamline transaction-banking administrative tasks across global offices.",
+      "reason": "Descriptive vocabulary for the named architecture in the cited MUFG/AWS announcement."
+    },
+    {
+      "claim": "AR-15-style",
+      "kind": "name",
+      "example": "The immediate change is not a nationwide rule; it is a direct constitutional test of restrictions commonly applied to AR-15-style rifles.",
+      "reason": "Browser-reviewed AP reporting uses this firearm description."
+    },
+    {
+      "claim": "Axios Columbus",
+      "kind": "name",
+      "example": "In Central Ohio, a new estimate puts the statewide measles outbreak's cost at about 6.2 million dollars, based on Ohio's 400 cases as of last Thursday and a Johns Hopkins analysis cited by Axios Columbus.",
+      "reason": "Show attribution identifying the cited reporting outlet."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "In Central Ohio, a new estimate puts the statewide measles outbreak's cost at about 6.2 million dollars, based on Ohio's 400 cases as of last Thursday and a Johns Hopkins analysis cited by Axios Columbus.",
+      "reason": "Browser-reviewed Axios reporting identifies the Ohio and Franklin County context."
+    },
+    {
+      "claim": "Challengers and the Trump",
+      "kind": "name",
+      "example": "Challengers and the Trump administration say arms in common lawful use receive constitutional protection.",
+      "reason": "Browser-reviewed AP reporting describes the challengers' and administration's positions."
+    },
+    {
+      "claim": "Columbus Public Health",
+      "kind": "name",
+      "example": "Columbus Public Health spent about 250 thousand dollars responding to 90 Central Ohio cases in 2022.",
+      "reason": "Browser-reviewed Axios reporting identifies the agency in the historical response-cost example."
+    },
+    {
+      "claim": "Connecticut and Cook County Illinois",
+      "kind": "name",
+      "example": "Nationally, the Supreme Court hears arguments today over state and local bans on certain semiautomatic rifles, including laws in Connecticut and Cook County, Illinois.",
+      "reason": "Browser-reviewed AP reporting identifies the challenged jurisdictions."
+    },
+    {
+      "claim": "Court",
+      "kind": "name",
+      "example": "Those arguments make the case larger than a technical dispute over one statute: the Court is being asked how its modern Second Amendment framework applies when a firearm is both widely owned and the target of public-safety regulation.",
+      "reason": "Generic institutional reference in the browser-reviewed AP Supreme Court report."
+    },
+    {
+      "claim": "Fannie",
+      "kind": "name",
+      "example": "Fannie says the update reorganizes Rental Income and includes policy changes and clarifications.",
+      "reason": "Short form of the cited Fannie Mae primary source."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "The Supreme Court is hearing a consequential gun-rights case, Ohio has a new estimate for the public cost of its measles outbreak, and a Fannie Mae income-policy deadline arrives today.",
+      "reason": "Cited primary source organization; the research record includes both primary Fannie URLs."
+    },
+    {
+      "claim": "Federal Reserve",
+      "kind": "name",
+      "example": "Markets are watching labor data and next week's Federal Reserve meeting, but a borrower should not turn that calendar into a lock recommendation.",
+      "reason": "Generic calendar context, not a claim about a policy decision or market outcome."
+    },
+    {
+      "claim": "GPT-5.6 Cyber-a",
+      "kind": "name",
+      "example": "AWS says GPT-6 Cyber scored 48.5 percent on ExploitGym, compared with 32.1 percent for GPT-5.6 Cyber-a 51 percent relative improvement.",
+      "reason": "Parser artifact from the dash between cited AWS benchmark values; the AWS primary page supports both values."
+    },
+    {
+      "claim": "Johns Hopkins",
+      "kind": "name",
+      "example": "In Central Ohio, a new estimate puts the statewide measles outbreak's cost at about 6.2 million dollars, based on Ohio's 400 cases as of last Thursday and a Johns Hopkins analysis cited by Axios Columbus.",
+      "reason": "Browser-reviewed Axios reporting attributes the estimate to a Johns Hopkins analysis."
+    },
+    {
+      "claim": "Nationally the Supreme Court",
+      "kind": "name",
+      "example": "Nationally, the Supreme Court hears arguments today over state and local bans on certain semiautomatic rifles, including laws in Connecticut and Cook County, Illinois.",
+      "reason": "Sentence-start parser artifact; browser-reviewed AP reporting supports the hearing description."
+    },
+    {
+      "claim": "Ohio",
+      "kind": "name",
+      "example": "The Supreme Court is hearing a consequential gun-rights case, Ohio has a new estimate for the public cost of its measles outbreak, and a Fannie Mae income-policy deadline arrives today.",
+      "reason": "Browser-reviewed Axios source supports the Ohio outbreak context."
+    },
+    {
+      "claim": "Ohio and Franklin County",
+      "kind": "name",
+      "example": "Three things to watch: the Supreme Court's eventual scope and reasoning on the rifle-ban case; Ohio and Franklin County's next measles counts and response-cost accounting; and lender quality-control evidence after Fannie Mae's rental-income changes become mandatory.",
+      "reason": "Browser-reviewed Axios source supports the Ohio and Franklin County context."
+    },
+    {
+      "claim": "Rental Income",
+      "kind": "name",
+      "example": "Fannie says the update reorganizes Rental Income and includes policy changes and clarifications.",
+      "reason": "Name of a section in the browser-reviewed Fannie Mae primary source."
+    },
+    {
+      "claim": "Second Amendment",
+      "kind": "name",
+      "example": "Those arguments make the case larger than a technical dispute over one statute: the Court is being asked how its modern Second Amendment framework applies when a firearm is both widely owned and the target of public-safety regulation.",
+      "reason": "Browser-reviewed AP report identifies the constitutional issue."
+    },
+    {
+      "claim": "Supreme Court",
+      "kind": "name",
+      "example": "The Supreme Court is hearing a consequential gun-rights case, Ohio has a new estimate for the public cost of its measles outbreak, and a Fannie Mae income-policy deadline arrives today.",
+      "reason": "Browser-reviewed AP report identifies the Court and hearing."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
