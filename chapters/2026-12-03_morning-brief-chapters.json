@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 35.1
+    },
+    {
+      "title": "National",
+      "start": 35.1,
+      "end": 164.85
+    },
+    {
+      "title": "Ohio ballot audit",
+      "start": 164.85,
+      "end": 285.25
+    },
+    {
+      "title": "Columbus energy aid",
+      "start": 285.25,
+      "end": 402.45
+    },
+    {
+      "title": "Home lending",
+      "start": 402.45,
+      "end": 543.075
+    },
+    {
+      "title": "AI in Banking",
+      "start": 543.075,
+      "end": 671.05
+    },
+    {
+      "title": "Frontier AI",
+      "start": 671.05,
+      "end": 791.9
+    },
+    {
+      "title": "Markets and weather",
+      "start": 791.9,
+      "end": 833.0
+    },
+    {
+      "title": "Watch next",
+      "start": 833.0,
+      "end": 853.675
+    }
+  ]
+}
