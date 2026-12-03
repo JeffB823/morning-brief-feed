@@ -1,0 +1,161 @@
+{
+  "script": "2026-12-03_morning-brief-script.md",
+  "script_sha256": "92eba6a9d21b8a97b7ac7ec6f9c75d4ef1b528cb98dfbb8a749915a6aea6f5fc",
+  "checked_at": "2026-12-03T03:08:59-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.uwm.com/trending-now",
+      "characters": 6149
+    },
+    {
+      "url": "https://www.bankingnewsai.com/issues/2026-11-29",
+      "characters": 9890
+    },
+    {
+      "url": "https://www.anthropic.com/responsible-scaling-policy?cam=claude",
+      "characters": 24717
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988",
+      "characters": 4033
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/energy-permitting-power-grid-trump-environment-830611425541bbeb24a71aff2e244df4",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received a 16-character AP shell; the full dated AP report was opened and reviewed during source verification."
+    },
+    {
+      "url": "https://apnews.com/article/election-2026-toledo-ohio-early-voting-28c6306b4281370ea1271ea31769031a",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received a 16-character AP shell; the full dated AP report was opened and reviewed during source verification."
+    },
+    {
+      "url": "https://www.axios.com/local/columbus/2026/12/02/google-sends-10m-to-data-center-communities-amid-backlash",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received a 16-character Axios shell; the dated full article was opened and reviewed during source verification."
+    }
+  ],
+  "claims_checked": 33,
+  "claims_supported": 14,
+  "claims_excepted": [
+    {
+      "claim": "2567",
+      "kind": "number",
+      "example": "Lucas County found that 2567 early in-person ballots were never imported after staff rebuilt an election database, and the updated tally appears to reverse the winner in the state's 44 House District.",
+      "reason": "Browser-reviewed AP reporting supports the Lucas County early in-person ballot total."
+    },
+    {
+      "claim": "35",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 6:35 a.m.",
+      "reason": "This is the research cutoff minute, recorded from the production run rather than a source claim."
+    },
+    {
+      "claim": "Axios",
+      "kind": "name",
+      "example": "Google's Ohio energy-market lead told Axios the program was part of community-development planning, not a response to backlash.",
+      "reason": "Show attribution naming the browser-reviewed source."
+    },
+    {
+      "claim": "Bipartisan American Affordability and Jobs Act",
+      "kind": "name",
+      "example": "Nationally, Congress has passed the Bipartisan American Affordability and Jobs Act, a broad rewrite of federal permitting for major energy and infrastructure projects.",
+      "reason": "Browser-reviewed AP reporting supplies the legislation\u2019s name and passage context."
+    },
+    {
+      "claim": "CBX-core",
+      "kind": "name",
+      "example": "Their CBX-core integration can send account-data text messages for delinquent payments or paid-off loans; Eltropy's AI Voice is described as beta for balance and loan-payoff calls.",
+      "reason": "The dated banking-industry report identifies the CBX core integration and beta voice workflow."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "Congress has cleared a large permitting overhaul with consequences for power projects and data centers; Ohio election officials are recounting a race after missed ballots; and Central Ohio gets new energy-aid money.",
+      "reason": "Geographic show context, not a distinct sourced assertion."
+    },
+    {
+      "claim": "Columbus New Albany and Lancaster",
+      "kind": "name",
+      "example": "Closer to home, Google announced ten million dollars for energy-assistance programs in five Ohio communities where it has operating or planned data centers, including Columbus, New Albany, and Lancaster.",
+      "reason": "Browser-reviewed Axios reporting identifies these Ohio data-center communities."
+    },
+    {
+      "claim": "Congress",
+      "kind": "name",
+      "example": "Congress has cleared a large permitting overhaul with consequences for power projects and data centers; Ohio election officials are recounting a race after missed ballots; and Central Ohio gets new energy-aid money.",
+      "reason": "Browser-reviewed AP reporting establishes congressional passage."
+    },
+    {
+      "claim": "Democrat David Fournier",
+      "kind": "name",
+      "example": "AP says the revised numbers put Democrat David Fournier ahead after Republican Edward Schimmel had initially led by 40 votes, but AP had not called the contest.",
+      "reason": "Browser-reviewed AP reporting identifies Fournier and the revised preliminary result."
+    },
+    {
+      "claim": "Google",
+      "kind": "name",
+      "example": "Closer to home, Google announced ten million dollars for energy-assistance programs in five Ohio communities where it has operating or planned data centers, including Columbus, New Albany, and Lancaster.",
+      "reason": "Browser-reviewed Axios reporting identifies Google and the announced Ohio program."
+    },
+    {
+      "claim": "Google Ohio",
+      "kind": "name",
+      "example": "Google's Ohio energy-market lead told Axios the program was part of community-development planning, not a response to backlash.",
+      "reason": "Browser-reviewed Axios reporting identifies Google\u2019s Ohio representative and program."
+    },
+    {
+      "claim": "House District",
+      "kind": "name",
+      "example": "Lucas County found that 2567 early in-person ballots were never imported after staff rebuilt an election database, and the updated tally appears to reverse the winner in the state's 44 House District.",
+      "reason": "Browser-reviewed AP reporting identifies Ohio\u2019s 44th House District."
+    },
+    {
+      "claim": "Lucas County",
+      "kind": "name",
+      "example": "Lucas County found that 2567 early in-person ballots were never imported after staff rebuilt an election database, and the updated tally appears to reverse the winner in the state's 44 House District.",
+      "reason": "Browser-reviewed AP reporting identifies the county and result-import failure."
+    },
+    {
+      "claim": "Mid-Ohio Regional Planning Commission the Columbus Region Green Fund and Impact Community Action",
+      "kind": "name",
+      "example": "Recipients include the Mid-Ohio Regional Planning Commission, the Columbus Region Green Fund, and Impact Community Action.",
+      "reason": "Browser-reviewed Axios reporting names these partners."
+    },
+    {
+      "claim": "Nationally Congress",
+      "kind": "name",
+      "example": "Nationally, Congress has passed the Bipartisan American Affordability and Jobs Act, a broad rewrite of federal permitting for major energy and infrastructure projects.",
+      "reason": "Sentence parser artifact; browser-reviewed AP reporting establishes the national legislative development."
+    },
+    {
+      "claim": "Ohio",
+      "kind": "name",
+      "example": "Congress has cleared a large permitting overhaul with consequences for power projects and data centers; Ohio election officials are recounting a race after missed ballots; and Central Ohio gets new energy-aid money.",
+      "reason": "Geographic context supported by the browser-reviewed AP and Axios reports."
+    },
+    {
+      "claim": "Republican Edward Schimmel",
+      "kind": "name",
+      "example": "AP says the revised numbers put Democrat David Fournier ahead after Republican Edward Schimmel had initially led by 40 votes, but AP had not called the contest.",
+      "reason": "Browser-reviewed AP reporting identifies Schimmel and the prior preliminary lead."
+    },
+    {
+      "claim": "Secretary of State",
+      "kind": "name",
+      "example": "The Secretary of State sent a bipartisan team to observe an expanded audit and a recount ordered for Thursday.",
+      "reason": "Browser-reviewed AP reporting describes state oversight of the audit and recount."
+    },
+    {
+      "claim": "Toledo",
+      "kind": "name",
+      "example": "What happens next, and why does this belong in a Central Ohio briefing when it happened in Toledo?",
+      "reason": "Browser-reviewed AP reporting locates the Lucas County election story."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

@@ -1,6 +1,30 @@
-# Story Tracker — updated 2026-12-02
+# Story Tracker — updated 2026-12-03
 
 Only active stories likely to move within five days.
+
+## Federal permitting overhaul
+- Last verified development: Congress passed the Bipartisan American Affordability and Jobs Act; AP reported the president planned to sign December 3.
+- Last takeaway: Passage shifts attention to implementation, project-level cost allocation, local approval, and litigation rather than a blanket claim of faster construction.
+- Source: https://apnews.com/article/energy-permitting-power-grid-trump-environment-830611425541bbeb24a71aff2e244df4
+- Revisit trigger: Signature, agency implementation, a first project filing, utility cost allocation, or legal challenge.
+
+## Lucas County ballot reconciliation
+- Last verified development: Lucas County disclosed on December 2 that 2,567 early in-person ballots were not imported after a database rebuild; the state ordered a December 3 recount and expanded audit observation.
+- Last takeaway: A recovery procedure needs reconciliation among secured ballot records, imported results, and certification totals.
+- Source: https://apnews.com/article/election-2026-toledo-ohio-early-voting-28c6306b4281370ea1271ea31769031a
+- Revisit trigger: Recount result, audit root cause, scope expansion, procedural remedy, or legal challenge.
+
+## Ohio data-center energy aid
+- Last verified development: Google announced $10 million on December 2 for energy-assistance partners in five Ohio data-center communities, including Columbus-area organizations.
+- Last takeaway: Household assistance should be evaluated separately from long-term large-load cost allocation and siting decisions.
+- Source: https://www.axios.com/local/columbus/2026/12/02/google-sends-10m-to-data-center-communities-amid-backlash
+- Revisit trigger: Enrollment rules, disbursement data, delivered household benefit, utility filing, or regulator action.
+
+## UWM virtual-closing expansion
+- Last verified development: UWM dated expanded TRAC+ alternatives and selected non-agency virtual-closing eligibility December 2.
+- Last takeaway: Product, jurisdiction, settlement, disclosure, and post-close controls determine whether convenience can be used safely on a file.
+- Source: https://www.uwm.com/trending-now
+- Revisit trigger: Detailed eligibility, adoption, close-time, document-cure, rescission, or borrower-experience data.
 
 ## Supreme Court rifle-ban case
 - Last verified development: The Supreme Court heard December 2 arguments over state and local restrictions on certain semiautomatic rifles.
