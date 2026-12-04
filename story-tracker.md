@@ -1,6 +1,24 @@
-# Story Tracker — updated 2026-12-03
+# Story Tracker — updated 2026-12-04
 
 Only active stories likely to move within five days.
+
+## Los Angeles election-worker subpoenas
+- Last verified development: AP reported December 3 that the Justice Department withdrew subpoenas seeking Los Angeles County election workers' grand-jury appearances in a criminal inquiry.
+- Last takeaway: A withdrawn subpoena ends one compulsory step, not necessarily record-preservation duties or the inquiry; public claims about motive need a filing or statement.
+- Source: https://apnews.com/article/7b0090863e8f372427ee8d029b6900ef
+- Revisit trigger: Court filing, reissued subpoena, Justice Department statement, county disclosure, or formal closure.
+
+## Heer Park camp deadline
+- Last verified development: WOSU reported December 2 that a south-side camp near Heer Park faced a December 1 departure deadline; it said teardown had not yet happened, an advocate sought delay, and the city cited cold weather, safety, and a land-development plan.
+- Last takeaway: Enforcement is evaluable through outreach, placement, transportation, accommodation, property procedures, and development sequencing—not a notice alone.
+- Source: https://www.wosu.org/2026-12-02/south-columbus-homeless-activist-fights-to-delay-camp-sweep-criticizes-citys-plans
+- Revisit trigger: Enforcement date, documented placement capacity, development action, service-provider notice, or court filing.
+
+## HSBC KYC and financial-crime AI claims
+- Last verified development: HSBC's December 1 conference transcript reports management claims of 50% cheaper and faster KYC onboarding and four-times-faster financial-crime detection with 70% fewer false positives.
+- Last takeaway: Speed and alert reduction require matched quality evidence on false negatives, escalations, investigations, remediation, and customer outcomes.
+- Source: https://www.hsbc.com/-/files/hsbc/investors/investing-in-hsbc/investor-events-and-presentations/2026/261201-rothschild-co-14th-annual-ceo-conference-transcript.pdf
+- Revisit trigger: Methodology, quality metrics, next results disclosure, regulator evidence, or independent evaluation.
 
 ## Federal permitting overhaul
 - Last verified development: Congress passed the Bipartisan American Affordability and Jobs Act; AP reported the president planned to sign December 3.

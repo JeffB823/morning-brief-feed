@@ -1,0 +1,103 @@
+{
+  "script": "2026-12-04_morning-brief-script.md",
+  "script_sha256": "5008420437e32780a5764737a8106f10b6ee60fd58b33dcfcb442d85a9c6cb8a",
+  "checked_at": "2026-12-04T06:18:32-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.wosu.org/2026-12-02/south-columbus-homeless-activist-fights-to-delay-camp-sweep-criticizes-citys-plans",
+      "characters": 10922
+    },
+    {
+      "url": "https://www.freddiemac.com/pmms?stream=top",
+      "characters": 10870
+    },
+    {
+      "url": "https://www.freddiemac.com/pmms/archive",
+      "characters": 9073
+    },
+    {
+      "url": "https://www.hsbc.com/-/files/hsbc/investors/investing-in-hsbc/investor-events-and-presentations/2026/261201-rothschild-co-14th-annual-ceo-conference-transcript.pdf",
+      "characters": 42123
+    },
+    {
+      "url": "https://www.anthropic.com/responsible-scaling-policy?cam=claude",
+      "characters": 24717
+    },
+    {
+      "url": "https://www.bnz.co.nz/assets/markets/research/BNZ-Markets-Today-04-December-2026.pdf",
+      "characters": 299420
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988",
+      "characters": 4564
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/7b0090863e8f372427ee8d029b6900ef",
+      "error": "page body was only 16 characters",
+      "reason": "The claim-check client received AP's 16-character access shell; the full dated report was opened and reviewed in browser search during source verification."
+    }
+  ],
+  "claims_checked": 28,
+  "claims_supported": 19,
+  "claims_excepted": [
+    {
+      "claim": "AI-reengineered KYC",
+      "kind": "name",
+      "example": "At an investor conference, the group chief executive said AI-reengineered KYC onboarding was 50 percent cheaper and 50 percent faster, while financial-crime detection was four times faster with 70 percent fewer false positives.",
+      "reason": "The exact wording and claims appear in HSBC's December 1 primary investor-conference transcript."
+    },
+    {
+      "claim": "AML",
+      "kind": "name",
+      "example": "In AI in Banking, today's ledger move is a December first HSBC management disclosure in lane two: fraud, AML, and financial crime.",
+      "reason": "Used as the standard abbreviation for anti-money laundering in the chapter label; the HSBC source describes financial-crime detection."
+    },
+    {
+      "claim": "Banking",
+      "kind": "name",
+      "example": "In AI in Banking, today's ledger move is a December first HSBC management disclosure in lane two: fraud, AML, and financial crime.",
+      "reason": "Program chapter label, not a factual assertion beyond the cited bank-AI section."
+    },
+    {
+      "claim": "Justice Department",
+      "kind": "name",
+      "example": "Watch for a court docket entry, a new subpoena, a Justice Department statement, or a county disclosure explaining what records remain at issue.",
+      "reason": "The browser-reviewed AP report identifies the department as the withdrawing party."
+    },
+    {
+      "claim": "KYC",
+      "kind": "name",
+      "example": "The bank should separate speed and alert reduction from the quality of a completed KYC decision, a true-positive investigation, escalation, and remediation.",
+      "reason": "The primary HSBC transcript names KYC onboarding and the claimed process results."
+    },
+    {
+      "claim": "Los Angeles",
+      "kind": "name",
+      "example": "Why is that distinction useful outside Los Angeles?",
+      "reason": "The browser-reviewed AP report locates the subpoena withdrawal in Los Angeles County."
+    },
+    {
+      "claim": "Los Angeles County",
+      "kind": "name",
+      "example": "Nationally, the Justice Department has withdrawn subpoenas that sought Los Angeles County election workers' appearances before a criminal grand jury.",
+      "reason": "The browser-reviewed AP report identifies the county and affected election workers."
+    },
+    {
+      "claim": "Nationally the Justice Department",
+      "kind": "name",
+      "example": "Nationally, the Justice Department has withdrawn subpoenas that sought Los Angeles County election workers' appearances before a criminal grand jury.",
+      "reason": "Sentence-parser artifact; the browser-reviewed AP report supports the underlying department and withdrawal statement."
+    },
+    {
+      "claim": "the AI-supported",
+      "kind": "name",
+      "example": "Compare the AI-supported path with the prior workflow on equivalent cases, then review false negatives, overrides, investigations reopened, resolution time, and material customer errors.",
+      "reason": "Generic descriptive phrase for a controlled comparison, not a distinct external entity or unsupported named claim."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
