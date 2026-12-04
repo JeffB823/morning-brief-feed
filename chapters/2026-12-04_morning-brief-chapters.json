@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 36.875
+    },
+    {
+      "title": "National inquiry",
+      "start": 36.875,
+      "end": 174.8
+    },
+    {
+      "title": "Columbus housing",
+      "start": 174.8,
+      "end": 309.675
+    },
+    {
+      "title": "Home lending",
+      "start": 309.675,
+      "end": 449.4
+    },
+    {
+      "title": "AI in Banking",
+      "start": 449.4,
+      "end": 592.325
+    },
+    {
+      "title": "Frontier AI",
+      "start": 592.325,
+      "end": 723.225
+    },
+    {
+      "title": "Markets and weather",
+      "start": 723.225,
+      "end": 762.325
+    },
+    {
+      "title": "Watch next",
+      "start": 762.325,
+      "end": 784.4
+    }
+  ]
+}
