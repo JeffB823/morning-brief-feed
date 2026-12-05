@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 36.375
+    },
+    {
+      "title": "November jobs report",
+      "start": 36.375,
+      "end": 164.3
+    },
+    {
+      "title": "Ohio election certification",
+      "start": 164.3,
+      "end": 301.325
+    },
+    {
+      "title": "Home Lending",
+      "start": 301.325,
+      "end": 439.975
+    },
+    {
+      "title": "AI in Banking",
+      "start": 439.975,
+      "end": 592.7
+    },
+    {
+      "title": "Frontier AI",
+      "start": 592.7,
+      "end": 755.625
+    },
+    {
+      "title": "Markets and weather",
+      "start": 755.625,
+      "end": 774.7
+    },
+    {
+      "title": "Watch next",
+      "start": 774.7,
+      "end": 798.5
+    }
+  ]
+}
