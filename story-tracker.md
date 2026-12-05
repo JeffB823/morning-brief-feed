@@ -1,6 +1,24 @@
-# Story Tracker — updated 2026-12-04
+# Story Tracker — updated 2026-12-05
 
 Only active stories likely to move within five days.
+
+## Ohio election certification and audit
+- Last verified development: Ohio certified November 3 statewide results on December 4; the Secretary of State said post-election audits continue and an amended certification can be filed if audit or recount work changes totals.
+- Last takeaway: Certification closes the canvass, while reconciled audit evidence and a root-cause correction determine whether an identified data-transfer problem is resolved.
+- Source: https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04
+- Revisit trigger: Statewide audit findings, Lucas County root-cause report, amended certification, recount result, or court filing.
+
+## New York DFS consumer-agentic-AI request
+- Last verified development: DFS issued a December 3 request for information on consumer-facing agentic AI, seeking responses by February 16, 2027.
+- Last takeaway: The operating unit is a bounded consumer action with visible source, authorization, correction, reversal, and complaint paths, not an agent count.
+- Source: https://chriscouch.ai/briefs/ny-dfs-agentic-ai-rfi-2026/
+- Revisit trigger: Published submissions, DFS follow-up, concrete incident pattern, supervisory proposal, or final guidance.
+
+## Qwen4 open-weight availability
+- Last verified development: Qwen's repository dated Qwen4-35B-A3B availability December 4 via Hugging Face Hub and ModelScope.
+- Last takeaway: Open access expands controlled evaluation but shifts model operations and proof obligations to the deployer.
+- Source: https://github.com/QwenLM/Qwen4/blob/main/README.md
+- Revisit trigger: Model card update, independent replication, security finding, supported-hardware data, licensing change, or regulated deployment evidence.
 
 ## Los Angeles election-worker subpoenas
 - Last verified development: AP reported December 3 that the Justice Department withdrew subpoenas seeking Los Angeles County election workers' grand-jury appearances in a criminal inquiry.

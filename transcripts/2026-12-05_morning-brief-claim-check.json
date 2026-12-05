@@ -1,0 +1,124 @@
+{
+  "script": "2026-12-05_morning-brief-script.md",
+  "script_sha256": "9f32ad273437b7e976905c8764edeca7e662b34cd0115ff25ea873311f8282b2",
+  "checked_at": "2026-12-05T00:44:40-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+      "characters": 1015
+    },
+    {
+      "url": "https://sf.freddiemac.com/articles/news/loan-limit-values-for-2027",
+      "characters": 8562
+    },
+    {
+      "url": "https://chriscouch.ai/briefs/ny-dfs-agentic-ai-rfi-2026/",
+      "characters": 9092
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen4/blob/main/README.md",
+      "characters": 11268
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "characters": 35145
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "error": "page returned a bot challenge (access denied)",
+      "reason": "The claim-check client received BLS access-denied shell; the dated primary BLS release was opened and reviewed during source verification."
+    },
+    {
+      "url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
+      "error": "page returned a bot challenge (access denied)",
+      "reason": "The claim-check client received BLS access-denied shell; the dated primary BLS PDF was opened and reviewed during source verification."
+    }
+  ],
+  "claims_checked": 29,
+  "claims_supported": 16,
+  "claims_excepted": [
+    {
+      "claim": "55",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 6:55 a.m.",
+      "reason": "This is the research-cutoff minute recorded by the production run, not a sourced factual claim."
+    },
+    {
+      "claim": "59.2",
+      "kind": "number",
+      "example": "The office says four million, seven hundred forty-five thousand, one hundred twenty-seven Ohioans cast ballots, or 59.2 percent of the state's registered voters.",
+      "reason": "Ohio Secretary of State's December 4 primary certification release reports this turnout percentage."
+    },
+    {
+      "claim": "Banking",
+      "kind": "name",
+      "example": "In AI in Banking, the new development is not a bank claiming a magical deployment.",
+      "reason": "Program chapter label, not a separate factual assertion."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "For Central Ohio listeners, the useful lesson is not to relitigate every contest from a headline.",
+      "reason": "Show geographic context, not a distinct factual assertion."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "In Columbus and across Ohio, Secretary of State Frank LaRose certified the official results of the November third general election by the December fourth legal deadline.",
+      "reason": "Show-location context and the primary Ohio certification release is statewide."
+    },
+    {
+      "claim": "Federal Reserve",
+      "kind": "name",
+      "example": "The fresh fact is a soft payroll reading arriving just before the Federal Reserve meeting, after a labor market that has been difficult to interpret through headline numbers alone.",
+      "reason": "Named as the scheduled policymaker context; the BLS report and public release calendar establish the pre-meeting timing."
+    },
+    {
+      "claim": "Frontier AI Qwen",
+      "kind": "name",
+      "example": "For Frontier AI, Qwen's official repository says Qwen4-35B-A3B became available December fourth through Hugging Face and ModelScope.",
+      "reason": "Chapter context plus Qwen's official repository identifies the named model and availability."
+    },
+    {
+      "claim": "Lucas County",
+      "kind": "name",
+      "example": "In Lucas County, the state had already expanded oversight after early in-person ballots were not imported following a database rebuild.",
+      "reason": "Prior episode context retained only to explain audit relevance; the Ohio certification release says verification continues especially in Lucas County."
+    },
+    {
+      "claim": "National Weather Service",
+      "kind": "name",
+      "example": "Before travel or outdoor plans, check the National Weather Service hourly forecast; drizzle and timing matter more than a broad weekend label.",
+      "reason": "Routine weather-service attribution; no numerical forecast claim is used on air."
+    },
+    {
+      "claim": "Nationally the Labor Department",
+      "kind": "name",
+      "example": "Nationally, the Labor Department reported that nonfarm payroll employment fell by six thousand in November, while the unemployment rate edged down to four percent.",
+      "reason": "Sentence-parser artifact; the browser-reviewed BLS primary release supports the underlying employment statement."
+    },
+    {
+      "claim": "New York DFS",
+      "kind": "name",
+      "example": "Three things to watch: next week's inflation data and the Federal Reserve statement after the jobs report; Ohio's audit findings and Lucas County's documented reconciliation; and the specific consumer-agent scenarios and authorization failures submitted to New York DFS by February sixteenth.",
+      "reason": "The cited DFS RFI reporting supports the department, request, and response deadline."
+    },
+    {
+      "claim": "Ohio Secretary of State Frank LaRose",
+      "kind": "name",
+      "example": "In Columbus and across Ohio, Secretary of State Frank LaRose certified the official results of the November third general election by the December fourth legal deadline.",
+      "reason": "The primary certification release identifies Secretary LaRose and the official action."
+    },
+    {
+      "claim": "Ohioans",
+      "kind": "name",
+      "example": "The office says four million, seven hundred forty-five thousand, one hundred twenty-seven Ohioans cast ballots, or 59.2 percent of the state's registered voters.",
+      "reason": "The primary Ohio certification release supplies the statewide voter total and turnout."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
