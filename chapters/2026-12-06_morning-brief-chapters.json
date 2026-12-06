@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.35
+    },
+    {
+      "title": "Hormuz shipping risk",
+      "start": 34.35,
+      "end": 158.5
+    },
+    {
+      "title": "Ukraine winter outlook",
+      "start": 158.5,
+      "end": 274.275
+    },
+    {
+      "title": "Columbus Crew season",
+      "start": 274.275,
+      "end": 380.6
+    },
+    {
+      "title": "Home lending",
+      "start": 380.6,
+      "end": 510.65
+    },
+    {
+      "title": "AI in Banking",
+      "start": 510.65,
+      "end": 638.55
+    },
+    {
+      "title": "Frontier AI",
+      "start": 638.55,
+      "end": 762.65
+    },
+    {
+      "title": "Markets and weather",
+      "start": 762.65,
+      "end": 784.875
+    },
+    {
+      "title": "Watch next",
+      "start": 784.875,
+      "end": 808.725
+    }
+  ]
+}
