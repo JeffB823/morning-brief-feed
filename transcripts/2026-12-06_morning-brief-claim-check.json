@@ -1,0 +1,120 @@
+{
+  "script": "2026-12-06_morning-brief-script.md",
+  "script_sha256": "ceeb0a352784dd63b3ee26b534090b2f8457ecf2f878822e1353137065ad48ad",
+  "checked_at": "2026-12-06T06:06:24-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+      "characters": 5343
+    },
+    {
+      "url": "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-semifinals",
+      "characters": 9595
+    },
+    {
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_department-of-the-treasury_202611.pdf",
+      "characters": 98479
+    },
+    {
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+      "characters": 5239
+    },
+    {
+      "url": "https://themodelgap.com/new-ai-models",
+      "characters": 43642
+    },
+    {
+      "url": "https://ai-oriens.com/en/news/minimax-m4-official/",
+      "characters": 9957
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "error": "page body was only 16 characters",
+      "reason": "AP's curl response was a short access shell; the dated AP result was opened and reviewed in the browser, and the on-air copy retains AP's explicit lack of independent verification."
+    },
+    {
+      "url": "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247",
+      "error": "page body was only 16 characters",
+      "reason": "AP's curl response was a short access shell; the dated AP result was opened and reviewed in the browser for the attributed Ratcliffe remarks."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OGXJm-oIkSM",
+      "error": "page body was only 268 characters",
+      "reason": "The official MLS video page returned too little text to curl, while the verified official result title and date were reviewed in the browser."
+    },
+    {
+      "url": "https://proxy.goincop1.workers.dev/https/www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "error": "page body was only 16 characters",
+      "reason": "The proxy's curl body was short, but the UK AISI primary text was browser-reviewed and its experimental conditions are stated in the script."
+    }
+  ],
+  "claims_checked": 35,
+  "claims_supported": 25,
+  "claims_excepted": [
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "The Associated Press reported the claim and said it could not independently verify the footage or Iran's account.",
+      "reason": "Attribution only; the AP source is listed and browser-reviewed, with its verification limitation stated on air."
+    },
+    {
+      "claim": "Banking",
+      "kind": "name",
+      "example": "In AI in Banking, the dated implementation evidence is a cyber-defense warning rather than a sales pitch.",
+      "reason": "Program chapter label, not an independent factual assertion."
+    },
+    {
+      "claim": "CIA Director John Ratcliffe",
+      "kind": "name",
+      "example": "A second national development came from CIA Director John Ratcliffe, who said Saturday that Russia is unlikely to end its war against Ukraine this winter and described the conflict as a strategic stalemate.",
+      "reason": "The browser-reviewed AP report attributes the December 5 assessment to Ratcliffe."
+    },
+    {
+      "claim": "CPI-W",
+      "kind": "name",
+      "example": "It is a regulatory threshold adjustment based on CPI-W, not a pricing promotion or underwriting expansion.",
+      "reason": "The cited joint-agency final rule says the annual adjustment is based on CPI-W in effect on June 1, 2026."
+    },
+    {
+      "claim": "Central Ohio the Columbus Crew",
+      "kind": "name",
+      "example": "In Central Ohio, the Columbus Crew's season ended Saturday with a two-to-one loss to New England in the Eastern Conference semifinal.",
+      "reason": "Show-location context plus team name; the official MLS result is cited separately."
+    },
+    {
+      "claim": "Consumer Financial Protection Bureau",
+      "kind": "name",
+      "example": "The federal banking agencies and Consumer Financial Protection Bureau finalized the annual higher-priced mortgage loan appraisal exemption adjustment: the threshold rises from thirty-four thousand, two hundred dollars to thirty-five thousand, five hundred dollars on January first.",
+      "reason": "The cited joint-agency final rule identifies the CFPB alongside the OCC and Federal Reserve."
+    },
+    {
+      "claim": "National Weather Service",
+      "kind": "name",
+      "example": "For Columbus weather and travel, use the National Weather Service hourly forecast before leaving; the useful question is timing and road conditions, not a broad seasonal label.",
+      "reason": "Routine weather-service attribution with no numerical forecast assertion."
+    },
+    {
+      "claim": "Nationally Iran Revolutionary Guard Navy",
+      "kind": "name",
+      "example": "Nationally, Iran's Revolutionary Guard Navy said Saturday that five oil tankers suffered explosions and fires while trying to move through waters near the Strait of Hormuz.",
+      "reason": "The browser-reviewed AP report attributes the tanker statement to the IRGC Navy; the script preserves that attribution and uncertainty."
+    },
+    {
+      "claim": "U.K",
+      "kind": "name",
+      "example": "The U.K.",
+      "reason": "The cited UK AI Security Institute is the named government evaluator in the browser-reviewed primary report."
+    },
+    {
+      "claim": "Ukraine",
+      "kind": "name",
+      "example": "Five tanker explosions reported near the Strait of Hormuz put shipping risk back in focus, while a new intelligence assessment narrows expectations for Ukraine this winter.",
+      "reason": "The browser-reviewed AP report is the source for the attributed assessment about the Russia-Ukraine war."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
