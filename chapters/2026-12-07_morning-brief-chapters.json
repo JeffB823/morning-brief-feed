@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.2
+    },
+    {
+      "title": "Farm bill agreement",
+      "start": 34.2,
+      "end": 141.225
+    },
+    {
+      "title": "Columbus Council agenda",
+      "start": 141.225,
+      "end": 247.15
+    },
+    {
+      "title": "Home lending",
+      "start": 247.15,
+      "end": 363.625
+    },
+    {
+      "title": "AI in Banking",
+      "start": 363.625,
+      "end": 510.9
+    },
+    {
+      "title": "Frontier AI",
+      "start": 510.9,
+      "end": 651.8
+    },
+    {
+      "title": "Markets and weather",
+      "start": 651.8,
+      "end": 736.575
+    },
+    {
+      "title": "Watch next",
+      "start": 736.575,
+      "end": 757.325
+    }
+  ]
+}
