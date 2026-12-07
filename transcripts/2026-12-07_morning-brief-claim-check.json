@@ -1,0 +1,168 @@
+{
+  "script": "2026-12-07_morning-brief-script.md",
+  "script_sha256": "20c3ac7040de5803e4a6bf8dabc3f1bd04fe02988181de7596373f5aa04e0307",
+  "checked_at": "2026-12-07T00:45:28-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.truist.com/digital-banking/service-agreement-updates",
+      "characters": 14814
+    },
+    {
+      "url": "https://www.truist.com/content/dam/truist-bank/us/en/documents/agreement/online-and-mobile-banking-service-agreement-1-14-2027.pdf",
+      "characters": 365675
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "characters": 2823
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bset%2Bfor%2Bfirst%2Bmonthly%2Bloss%2Bin%2Bsix%2Bas%2Bbond%2Byields%2Bweigh/x",
+      "error": "page body was only 16 characters",
+      "reason": "The Reuters item was opened in the browser search result and independently reviewed there; the publisher\u2019s curl response is a short shell."
+    },
+    {
+      "url": "https://columbus.legistar.com/MeetingDetail.aspx?GUID=7287ADFB-82A5-441F-AA0A-9C045BC9DA5D&ID=1469685&Options=info%7C&Search=",
+      "error": "curl exit 56: curl: (56) Recv failure: Connection reset by peer",
+      "reason": "The official agenda was browser-reviewed; the Legistar server reset the noninteractive curl request."
+    },
+    {
+      "url": "https://multifamily.fanniemae.com/media/46086/display",
+      "error": "page body was only 16 characters",
+      "reason": "The Fannie PDF was browser-reviewed, including its December 8 effective-date text; curl received a short PDF delivery shell."
+    },
+    {
+      "url": "https://www.nsa.gov/",
+      "error": "page body was only 203 characters",
+      "reason": "The NSA home page is background corroboration only; the specific migration statements are carried by the Anthropic/OpenAI primary statement."
+    }
+  ],
+  "claims_checked": 27,
+  "claims_supported": 7,
+  "claims_excepted": [
+    {
+      "claim": "AI-agent",
+      "kind": "name",
+      "example": "We'll also examine what Truist's new AI-agent terms actually permit and why two leading labs moved their cryptography timetable forward.",
+      "reason": "Generic hyphenated workflow term used to describe the cited Truist agreement\u2019s Customer AI Agents section."
+    },
+    {
+      "claim": "Alcohol Drug and Mental Health Board",
+      "kind": "name",
+      "example": "In Columbus, City Council meets at five o'clock this evening with two operational grants on its published agenda: a proposed roughly one-point-eight-million-dollar Alcohol, Drug and Mental Health Board service contract for the Health Department, and a proposed forty-seven-thousand-dollar forensic-science subgrant for the Division of Police.",
+      "reason": "Official Council agenda was browser-reviewed and names the ADAMH grant service contract."
+    },
+    {
+      "claim": "Alcohol and Drug Services and Neighborhood Social Services",
+      "kind": "name",
+      "example": "The health item covers Alcohol and Drug Services and Neighborhood Social Services grant programs; the police item is tied to the federal Coverdell forensic-science program.",
+      "reason": "Official Council agenda was browser-reviewed for the named program areas."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "In Columbus, check the National Weather Service hourly forecast before the commute; early-week rain, wind, and road timing are more actionable than a single daily icon.",
+      "reason": "Local place reference; Council agenda and local weather advice are separately sourced."
+    },
+    {
+      "claim": "Columbus City Council",
+      "kind": "name",
+      "example": "In Columbus, City Council meets at five o'clock this evening with two operational grants on its published agenda: a proposed roughly one-point-eight-million-dollar Alcohol, Drug and Mental Health Board service contract for the Health Department, and a proposed forty-seven-thousand-dollar forensic-science subgrant for the Division of Police.",
+      "reason": "Official Council agenda was browser-reviewed for the December 7 regular meeting."
+    },
+    {
+      "claim": "Columbus Council",
+      "kind": "name",
+      "example": "Congressional farm-bill negotiators have released a deal text, Columbus Council has money decisions on tonight's agenda, and a mortgage-document switch arrives tomorrow.",
+      "reason": "Short-form reference to the browser-reviewed official Council agenda."
+    },
+    {
+      "claim": "Congressional",
+      "kind": "name",
+      "example": "Congressional farm-bill negotiators have released a deal text, Columbus Council has money decisions on tonight's agenda, and a mortgage-document switch arrives tomorrow.",
+      "reason": "Generic institutional descriptor for the cited House and Senate committee action."
+    },
+    {
+      "claim": "Congressional Budget Office",
+      "kind": "name",
+      "example": "Use the released legislative text to identify exposure, then wait for votes, Congressional Budget Office analysis, and agency implementation guidance.",
+      "reason": "Named public scoring body referenced as a future watch item, not a claimed completed analysis."
+    },
+    {
+      "claim": "Council",
+      "kind": "name",
+      "example": "Council can authorize a grant, but the reported service result comes later.",
+      "reason": "Generic short-form reference to the browser-reviewed official agenda."
+    },
+    {
+      "claim": "Coverdell",
+      "kind": "name",
+      "example": "The health item covers Alcohol and Drug Services and Neighborhood Social Services grant programs; the police item is tied to the federal Coverdell forensic-science program.",
+      "reason": "Official Council agenda was browser-reviewed for the stated forensic-science subgrant."
+    },
+    {
+      "claim": "Division of Police",
+      "kind": "name",
+      "example": "In Columbus, City Council meets at five o'clock this evening with two operational grants on its published agenda: a proposed roughly one-point-eight-million-dollar Alcohol, Drug and Mental Health Board service contract for the Health Department, and a proposed forty-seven-thousand-dollar forensic-science subgrant for the Division of Police.",
+      "reason": "Official Council agenda was browser-reviewed for the specified ordinance."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Fannie Mae's multifamily Lender Letter 26-09 says updated loan documents must be used for mortgage loans, other than forward conversions, with a confirmed commitment date on or after December eighth; qualifying forward conversions also use them from that date when consistent with the forward commitment letter.",
+      "reason": "Primary Fannie Mae lender letter was browser-reviewed."
+    },
+    {
+      "claim": "Federal Reserve",
+      "kind": "name",
+      "example": "Markets open into a week with the Federal Reserve decision and inflation data ahead.",
+      "reason": "Named institution referenced as a scheduled market catalyst, not a claim of a completed decision."
+    },
+    {
+      "claim": "Frontier AI Anthropic and OpenAI",
+      "kind": "name",
+      "example": "For Frontier AI, Anthropic and OpenAI jointly said Friday that they are bringing migration of their own systems to post-quantum cryptography forward from several years away to the first half of twenty twenty-seven, with critical systems earlier.",
+      "reason": "The joint primary statement was browser-reviewed and names both labs."
+    },
+    {
+      "claim": "Health Department",
+      "kind": "name",
+      "example": "In Columbus, City Council meets at five o'clock this evening with two operational grants on its published agenda: a proposed roughly one-point-eight-million-dollar Alcohol, Drug and Mental Health Board service contract for the Health Department, and a proposed forty-seven-thousand-dollar forensic-science subgrant for the Division of Police.",
+      "reason": "Official Council agenda was browser-reviewed for the proposed service contract."
+    },
+    {
+      "claim": "Lender Letter",
+      "kind": "name",
+      "example": "Fannie Mae's multifamily Lender Letter 26-09 says updated loan documents must be used for mortgage loans, other than forward conversions, with a confirmed commitment date on or after December eighth; qualifying forward conversions also use them from that date when consistent with the forward commitment letter.",
+      "reason": "Primary Fannie PDF identifies Lender Letter 26-09."
+    },
+    {
+      "claim": "National Institute of Standards and Technology",
+      "kind": "name",
+      "example": "The labs say the weaknesses do not affect the National Institute of Standards and Technology's post-quantum standards and are not an immediate threat to the public.",
+      "reason": "The joint primary statement says the disclosed weaknesses do not affect NIST post-quantum standards."
+    },
+    {
+      "claim": "National Weather Service",
+      "kind": "name",
+      "example": "In Columbus, check the National Weather Service hourly forecast before the commute; early-week rain, wind, and road timing are more actionable than a single daily icon.",
+      "reason": "General operational weather guidance; no numerical forecast is claimed."
+    },
+    {
+      "claim": "Nationally the House and Senate",
+      "kind": "name",
+      "example": "Nationally, the House and Senate agriculture committees released agreed farm-bill text on Sunday and urged lawmakers to advance it before year-end.",
+      "reason": "Reuters result was browser-reviewed for the committee agreement announcement."
+    },
+    {
+      "claim": "Truist-built",
+      "kind": "name",
+      "example": "That is a status move in the customer-access boundary, not a deployment result from a Truist-built agent.",
+      "reason": "Descriptive distinction; the cited Truist terms describe external customer agents, not a bank-built agent deployment."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
