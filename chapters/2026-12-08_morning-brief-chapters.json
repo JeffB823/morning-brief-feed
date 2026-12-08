@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.45
+    },
+    {
+      "title": "Washington policy week",
+      "start": 34.45,
+      "end": 163.35
+    },
+    {
+      "title": "Columbus housing transition",
+      "start": 163.35,
+      "end": 286.65
+    },
+    {
+      "title": "Home lending",
+      "start": 286.65,
+      "end": 415.325
+    },
+    {
+      "title": "AI in Banking",
+      "start": 415.325,
+      "end": 557.9
+    },
+    {
+      "title": "Frontier AI",
+      "start": 557.9,
+      "end": 690.825
+    },
+    {
+      "title": "Markets and weather",
+      "start": 690.825,
+      "end": 747.4
+    },
+    {
+      "title": "Watch next",
+      "start": 747.4,
+      "end": 771.675
+    }
+  ]
+}
