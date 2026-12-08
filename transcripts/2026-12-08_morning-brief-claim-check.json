@@ -1,0 +1,120 @@
+{
+  "script": "2026-12-08_morning-brief-script.md",
+  "script_sha256": "af96862bb46d8fe984bdf929705bdeb02fa45fe70c4277f2678fd343594034c9",
+  "checked_at": "2026-12-08T00:42:14-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-dailydigest.pdf",
+      "characters": 145543
+    },
+    {
+      "url": "https://www.wosu.org/politics-government/2026-12-07/columbus-homeless-advocates-set-early-january-date-to-get-residents-out-of-south-side-camp",
+      "characters": 7942
+    },
+    {
+      "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm",
+      "characters": 9806
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "characters": 312281
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://multifamily.fanniemae.com/media/46086/display",
+      "error": "page body was only 16 characters",
+      "reason": "The primary Fannie Mae PDF was browser-reviewed, including the December 8 effective-date and form-use provisions; curl returned a short PDF delivery shell."
+    },
+    {
+      "url": "https://financialfilings.com/filings/national-bank-of-canada/annual-report/2026/77268844/",
+      "error": "page body was only 16 characters",
+      "reason": "The annual-report text was browser-reviewed, including the research chatbot and agentic-AI governance disclosure; curl returned a short delivery shell."
+    }
+  ],
+  "claims_checked": 32,
+  "claims_supported": 19,
+  "claims_excepted": [
+    {
+      "claim": "AI-control",
+      "kind": "name",
+      "example": "We'll also separate a bank's disclosed AI-control design from an outcome, and examine a revealing new robot-safety evaluation.",
+      "reason": "Generic descriptive term for the sourced AI governance design."
+    },
+    {
+      "claim": "AI-driven",
+      "kind": "name",
+      "example": "The report names an internal AI-driven research-intelligence chatbot in its capital-markets work, and describes the broader control framework for development, acquisition, deployment, and use.",
+      "reason": "The browser-reviewed National Bank annual report describes an internal AI-driven research-intelligence chatbot."
+    },
+    {
+      "claim": "Anthropic-affiliated",
+      "kind": "name",
+      "example": "The evidence is a research evaluation from an Anthropic-affiliated program, not an independent replication and not a bank deployment.",
+      "reason": "The cited study identifies work done through the Anthropic Fellows Program."
+    },
+    {
+      "claim": "Banking National Bank of Canada",
+      "kind": "name",
+      "example": "In AI in Banking, National Bank of Canada's annual report provides a dated implementation disclosure, not a new production-performance claim.",
+      "reason": "The cited annual report identifies National Bank of Canada and its banking operations."
+    },
+    {
+      "claim": "Congress",
+      "kind": "name",
+      "example": "A company with federal contracts, a state agency awaiting funds, or a nonprofit dependent on a grant cannot operate from a headline saying Congress is \"working on it.\" It needs to identify the actual deadline, the program authority at risk, and whether a vote advances a bill or merely opens debate.",
+      "reason": "Generic institutional reference to the cited Congressional Record."
+    },
+    {
+      "claim": "Fannie",
+      "kind": "name",
+      "example": "Fannie does not quantify rework, exceptions, or borrower impact.",
+      "reason": "Short-form reference to the browser-reviewed primary Fannie Mae letter."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Washington opens a policy-heavy week, Columbus now has a January deadline for moving people from a south-side encampment, and a Fannie Mae document change takes effect today.",
+      "reason": "The primary lender letter was browser-reviewed and identifies Fannie Mae."
+    },
+    {
+      "claim": "Frontier AI",
+      "kind": "name",
+      "example": "For Frontier AI, an Anthropic Fellows Program evaluation offers a useful safety finding rather than a product launch.",
+      "reason": "Program label, not a sourced factual claim."
+    },
+    {
+      "claim": "Lender Letter",
+      "kind": "name",
+      "example": "Fannie Mae's multifamily Lender Letter 26-09 requires updated loan documents for mortgage loans, other than forward conversions, with a confirmed commitment date on or after December eighth.",
+      "reason": "The browser-reviewed primary document is Fannie Mae Multifamily Lender Letter 26-09."
+    },
+    {
+      "claim": "Nationally the Senate",
+      "kind": "name",
+      "example": "Nationally, the Senate returned Monday with a procedural vote scheduled on moving to the Ukraine Support Act, while the House is back today and federal funding faces a December eleventh deadline.",
+      "reason": "Generic framing for the cited Congressional Record and scheduled Senate procedure."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "It is that congressional leverage is concentrated in the next few days: Senate procedure, House scheduling, and whatever vehicle lawmakers choose before the deadline.",
+      "reason": "The cited Congressional Record documents Senate procedure."
+    },
+    {
+      "claim": "Ukraine",
+      "kind": "name",
+      "example": "The immediate fact is not a finished spending package or a final Ukraine measure.",
+      "reason": "The cited Congressional Record identifies H.R. 2913 as the Ukraine Support Act."
+    },
+    {
+      "claim": "Ukraine Support Act",
+      "kind": "name",
+      "example": "Nationally, the Senate returned Monday with a procedural vote scheduled on moving to the Ukraine Support Act, while the House is back today and federal funding faces a December eleventh deadline.",
+      "reason": "The cited Congressional Record identifies H.R. 2913 as the Ukraine Support Act."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

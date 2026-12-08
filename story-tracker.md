@@ -1,18 +1,18 @@
-# Story Tracker — updated 2026-12-07
+# Story Tracker — updated 2026-12-08
 
 Only active stories likely to move within five days.
 
-## Farm-bill agreement text
-- Last verified development: House and Senate agriculture committee leaders released agreed farm-bill text on December 6 and urged action before year-end.
-- Last takeaway: Published negotiating text is useful for exposure mapping, but it is not enacted policy or an implementation instruction.
-- Source: https://www.streetinsider.com/Reuters/European%2Bshares%2Bset%2Bfor%2Bfirst%2Bmonthly%2Bloss%2Bin%2Bsix%2Bas%2Bbond%2Byields%2Bweigh/x
-- Revisit trigger: Floor schedule, CBO analysis, amendments, chamber votes, or agency implementation guidance.
+## Federal funding vehicle and Senate procedure
+- Last verified development: Senate business scheduled a December 7 procedural vote on moving to H.R. 2913, with federal funding facing a December 11 deadline.
+- Last takeaway: A procedural vote identifies timing and legislative leverage; it is not final funding authority or enacted program policy.
+- Source: https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-dailydigest.pdf
+- Revisit trigger: Recorded Senate action, released continuing-resolution text, House action, or enacted funding.
 
-## Columbus Council grants
-- Last verified development: The December 7 Council agenda includes proposed ADAMH health-service and Coverdell forensic-science grant actions.
-- Last takeaway: Authorization is an accountable start; capacity and outcome claims require execution and later performance reporting.
-- Source: https://columbus.legistar.com/MeetingDetail.aspx?GUID=7287ADFB-82A5-441F-AA0A-9C045BC9DA5D&ID=1469685&Options=info%7C&Search=
-- Revisit trigger: Vote record, executed agreement, staffing decision, fund transfer, or performance report.
+## Heer Park encampment transition
+- Last verified development: Columbus partners set January 8 as a target to move about 60 people from the south-side encampment, with proposed winter motel and housing-support funding.
+- Last takeaway: The meaningful measure is documented offers, placements, and durable housing paths, not merely an eventual site clearance.
+- Source: https://www.wosu.org/politics-government/2026-12-07/columbus-homeless-advocates-set-early-january-date-to-get-residents-out-of-south-side-camp
+- Revisit trigger: Council funding action, placement or capacity reporting, final clearing decision, or January transition outcome.
 
 ## Fannie Mae multifamily documents
 - Last verified development: Updated loan documents must be used for stated qualifying Fannie Mae multifamily commitments and forward conversions beginning December 8.
@@ -20,14 +20,8 @@ Only active stories likely to move within five days.
 - Source: https://multifamily.fanniemae.com/media/46086/display
 - Revisit trigger: Deal-team implementation question, updated template, amendment, or reported transition exception.
 
-## Truist customer-agent access terms
-- Last verified development: Truist published personal and business terms effective January 14 stating that no AI agent or third-party AI platform is an approved connection method at publication.
-- Last takeaway: External-agent use is a granular authentication and authorization question, not one generic AI category.
-- Source: https://www.truist.com/digital-banking/service-agreement-updates
-- Revisit trigger: Approved-method designation, customer notice, dispute pattern, measurable outcome, or regulatory response.
-
-## Anthropic and OpenAI post-quantum timetable
-- Last verified development: The labs said December 5 that critical systems would migrate earlier and their broader systems in the first half of 2027.
-- Last takeaway: A public lab timetable can prompt an inventory and vendor-timeline test; it cannot establish a bank’s exposure or readiness.
-- Source: https://www.anthropic.com/news/joint-statement-cryptography
-- Revisit trigger: Government technical guidance, vendor-support dates, independent replication, or verified migration results.
+## Fannie Mae multifamily document cutover
+- Last verified development: Revised loan documents became mandatory December 8 for stated qualifying multifamily commitments and forward conversions.
+- Last takeaway: Effective-date execution requires transaction classification and form-version control, not a general rate or borrower-eligibility response.
+- Source: https://multifamily.fanniemae.com/media/46086/display
+- Revisit trigger: Deal-team question, form revision, documented exception, or closing-quality-control issue.
