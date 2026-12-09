@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-09",
+  "cutoff": "2026-12-09T06:45:00-05:00",
+  "history_compared": [
+    "2026-12-01_morning-brief-script.md",
+    "2026-12-02_morning-brief-script.md",
+    "2026-12-03_morning-brief-script.md",
+    "2026-12-04_morning-brief-script.md",
+    "2026-12-05_morning-brief-script.md",
+    "2026-12-06_morning-brief-script.md",
+    "2026-12-07_morning-brief-script.md"
+  ],
+  "candidates": [
+    {
+      "id": "house_funding_bridge",
+      "event_date": "2026-12-08",
+      "decision": "selected",
+      "reason": "Fresh released House bill and planned vote are a substantive advance from Monday\u2019s Senate-procedure coverage."
+    },
+    {
+      "id": "columbus_water_rate",
+      "event_date": "2026-12-08",
+      "decision": "selected",
+      "reason": "Fresh local Council action with practical household and utility consequences; detailed schedule remains unverified."
+    },
+    {
+      "id": "fannie_weekly_apps",
+      "event_date": "2026-12-08",
+      "decision": "selected",
+      "reason": "Newly published weekly application data supplies a different lending-operating lens from the prior multifamily document cutover."
+    },
+    {
+      "id": "starling_ai_evidence",
+      "event_date": "2026-12-09",
+      "decision": "selected",
+      "reason": "A newly surfaced industry claim required an explicit evidence downgrade after primary-source review; it changes the ledger row, not a claimed production outcome."
+    },
+    {
+      "id": "anthropic_crypto_restriction",
+      "event_date": "2026-12-08",
+      "decision": "selected",
+      "reason": "Fresh policy restriction is a checkable safety/security development distinct from prior embodiment and cryptography-migration coverage."
+    },
+    {
+      "id": "fomc_decision",
+      "event_date": "2026-12-09",
+      "decision": "routine",
+      "reason": "Useful compact markets calendar context but no decision was available at cutoff."
+    },
+    {
+      "id": "heer_park",
+      "event_date": "2026-12-07",
+      "decision": "not selected",
+      "reason": "No independently verified new development after yesterday\u2019s full segment."
+    }
+  ],
+  "stories": [
+    {
+      "id": "house_funding_bridge",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c"
+      ],
+      "new_fact": "The House Appropriations chairman released a bill to fund most government operations through March 19 and leadership planned a Wednesday vote.",
+      "new_takeaway": "A temporary bridge can alter program administration without resolving the Senate\u2019s broader policy negotiations.",
+      "why_now": "The bill text and stated vote plan were reported Tuesday.",
+      "previous_coverage": "December 8 covered Senate procedure before a House bridge was released.",
+      "uncertainty": "Passage, Senate treatment, and enactment were unresolved at cutoff.",
+      "watch": "House roll call, Senate response, and enacted text."
+    },
+    {
+      "id": "columbus_water_rate",
+      "beat": "columbus",
+      "classification": "fresh",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://www.10tv.com/article/news/local/columbus-city-council-approves-water-rate-hike/530-1f6951b2-7503-4c3d-a936-5ce69596d095",
+        "https://www.columbus.gov/Government/City-Council/Council-Meeting-Resources/City-Council-Meeting-Calendar/Council-Meeting-120726"
+      ],
+      "new_fact": "Local reporting said City Council approved a water-rate increase after its December 7 meeting.",
+      "new_takeaway": "The next useful accountability document is the adopted rate schedule and effective date, not an unsupported citywide bill estimate.",
+      "why_now": "The approval was newly reported in the morning research cycle.",
+      "previous_coverage": "No water-rate segment appeared in the seven-script comparison.",
+      "uncertainty": "The complete official schedule, effective date, customer classes, and bill-level effects were not confirmed at cutoff.",
+      "watch": "Adopted ordinance, rate schedule, and utility implementation notice."
+    },
+    {
+      "id": "fannie_weekly_apps",
+      "beat": "home_lending",
+      "classification": "fresh",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "https://www.fanniemae.com/data-and-insights/surveys-indices/weekly-mortgage-applications-data"
+      ],
+      "new_fact": "Fannie Mae posted weekly mortgage-applications data for the week ending December 4.",
+      "new_takeaway": "A fresh aggregate application series should be reconciled to a lender\u2019s own lead, lock, pull-through, and funded-loan data before staffing or marketing changes.",
+      "why_now": "The weekly data was published Tuesday.",
+      "previous_coverage": "The prior episode covered multifamily document control, not a weekly pipeline-data release.",
+      "uncertainty": "The source page was accessible in a browser but not command-line fetch; aggregate applications do not identify local qualification or closing outcomes.",
+      "watch": "Next weekly release and lender-level conversion data."
+    },
+    {
+      "id": "starling_ai_evidence",
+      "beat": "bank_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://www.starlingbank.com/news/starling-launches-agentic-ai-assistant/",
+        "https://www.starlingbank.com/legal/privacy-notice/ai-privacy/",
+        "https://qa-financial.com/deutsche-bank-axa-and-starling-decembers-banking-qa-roundup/"
+      ],
+      "new_fact": "Primary Starling materials support a customer assistant and confirmation for certain money-moving tasks, but do not substantiate the newly repeated 17-second financial-crime investigator metric.",
+      "new_takeaway": "A named speed claim without task population, baseline, error rates, or decision authority belongs in due diligence rather than a deployment result.",
+      "why_now": "The December 9 roundup was reviewed against Starling\u2019s public primary materials and produced a documented ledger downgrade.",
+      "previous_coverage": "No Starling task or evidence-downgrade segment appeared in the seven-script comparison.",
+      "uncertainty": "The underlying investigator may exist, but its primary documentation and methodology were not available at cutoff.",
+      "watch": "Starling technical disclosure, regulator filing, or independent evaluation.",
+      "ledger_row_changed": "Starling Bank / lane 2 financial crime: downgraded unverified 17-second investigator metric; retained company-disclosed customer assistant and confirmation boundary."
+    },
+    {
+      "id": "anthropic_crypto_restriction",
+      "beat": "frontier_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc"
+      ],
+      "new_fact": "Anthropic restricted Claude use for developing or improving methods to break widely used cryptography or solve the underlying mathematical problems.",
+      "new_takeaway": "A vendor restriction can set a boundary on assistance but is not evidence of enforcement effectiveness or completed institutional cryptographic migration.",
+      "why_now": "The restriction was announced Tuesday.",
+      "previous_coverage": "December 7 discussed an accelerated post-quantum timetable; this covers a new product-use boundary and enforcement limitation.",
+      "uncertainty": "The cited reporting does not provide an independent benchmark or enforcement-rate evidence.",
+      "watch": "Published policy enforcement detail and independent evidence of misuse or migration progress.",
+      "frontier_bar": "safety or security finding"
+    },
+    {
+      "id": "fomc_calendar",
+      "beat": "markets_weather",
+      "classification": "routine",
+      "event_date": "2026-12-09",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.10tv.com/article/weather/forecast/columbus-ohio-weather-forecast-dec-8-2026/530-5ee8d17d-bb8b-4e42-bd81-896d7704a1bb"
+      ],
+      "new_fact": "The Federal Reserve decision is scheduled for Wednesday after the two-day meeting, and local forecast reporting called for a cold morning and temperatures in the forties.",
+      "new_takeaway": "The policy statement and hourly conditions matter more than pre-event expectations or a daily icon.",
+      "why_now": "Both are current-day practical context.",
+      "previous_coverage": "FOMC meeting opening was compact context December 8; no decision is claimed here.",
+      "uncertainty": "The decision and hourly conditions can change after cutoff.",
+      "watch": "Policy statement, press conference, and updated hourly forecast."
+    }
+  ],
+  "claim_check_exceptions": [
+    {"claim":"205","reason":"AP’s browser-reviewed December 8 report identifies the proposal as a 205-page bill; automated fetch returned a short shell."},
+    {"claim":"45","reason":"Research-cutoff timestamp, not a reported factual claim."},
+    {"claim":"Anthropic","reason":"Browser-reviewed AP report identifies Anthropic and its December 8 restriction; curl returned a short shell."},
+    {"claim":"Anthropic and OpenAI","reason":"Browser-reviewed AP report attributes the separate mathematics finding to both companies."},
+    {"claim":"Claude","reason":"Browser-reviewed AP report identifies Claude as the restricted product."},
+    {"claim":"Columbus","reason":"Place-name framing; linked City Council meeting record confirms the local government context."},
+    {"claim":"Columbus City Council","reason":"The cited local report identifies the Council action; City page confirmed the December 7 meeting but both command-line fetches returned short shells."},
+    {"claim":"Democrat","reason":"Browser-reviewed AP report identifies the top House Appropriations Democrat’s support."},
+    {"claim":"Fannie Mae","reason":"Browser-reviewed Fannie Mae data page identifies the December 8 weekly-applications release; curl returned a Cloudflare challenge."},
+    {"claim":"Frontier AI Anthropic","reason":"Program label combined with Anthropic’s browser-reviewed AP coverage."},
+    {"claim":"House Appropriations Chairman Tom Cole","reason":"Browser-reviewed AP report names Tom Cole and his released bill."},
+    {"claim":"House Appropriations Committee","reason":"Browser-reviewed AP report identifies the committee leadership."},
+    {"claim":"Senate","reason":"Browser-reviewed AP report describes Senate leaders’ broader package."},
+    {"claim":"WBNS","reason":"Attribution to the cited local-report outlet; command-line source returned an abbreviated page shell."},
+    {"claim":"https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c","reason":"The full AP article was browser-reviewed, including the bill, planned vote and support; curl received a short delivery shell."},
+    {"claim":"https://www.10tv.com/article/news/local/columbus-city-council-approves-water-rate-hike/530-1f6951b2-7503-4c3d-a936-5ce69596d095","reason":"The local report was reviewed in search results; curl returned only an abbreviated delivery page, so copy avoids rate amount and effective-date claims."},
+    {"claim":"https://www.columbus.gov/Government/City-Council/Council-Meeting-Resources/City-Council-Meeting-Calendar/Council-Meeting-120726","reason":"The City page was browser-reviewed to confirm the December 7 Council meeting; curl returned a short delivery shell."},
+    {"claim":"https://www.fanniemae.com/data-and-insights/surveys-indices/weekly-mortgage-applications-data","reason":"The Fannie Mae page was browser-reviewed to confirm the December 8 publication for the week ending December 4; curl returned a Cloudflare challenge."},
+    {"claim":"https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc","reason":"The full AP article was browser-reviewed for Anthropic’s restriction and its stated limits; curl received a short delivery shell."},
+    {"claim":"https://www.10tv.com/article/weather/forecast/columbus-ohio-weather-forecast-dec-8-2026/530-5ee8d17d-bb8b-4e42-bd81-896d7704a1bb","reason":"The weather forecast was browser-reviewed; it is compact, time-sensitive context and curl returned an abbreviated page shell."}
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "review_notes": "Compared facts and takeaways with the seven preceding scripts. Four fresh cards are the House funding text, Columbus utility vote reporting, Fannie weekly data publication, and Anthropic\u2019s restriction. The banking item is framed as an evidence downgrade; no unverified speed result is treated as a bank outcome.",
+    "script_sha256": "46ab1dfb5a138ba6be4772f9ab3c3a402f843d7c396686799249e3f4abb82761"
+  }
+}

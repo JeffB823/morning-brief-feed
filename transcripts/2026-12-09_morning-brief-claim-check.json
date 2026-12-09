@@ -1,0 +1,146 @@
+{
+  "script": "2026-12-09_morning-brief-script.md",
+  "script_sha256": "46ab1dfb5a138ba6be4772f9ab3c3a402f843d7c396686799249e3f4abb82761",
+  "checked_at": "2026-12-09T04:05:12-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.starlingbank.com/news/starling-launches-agentic-ai-assistant/",
+      "characters": 7733
+    },
+    {
+      "url": "https://www.starlingbank.com/legal/privacy-notice/ai-privacy/",
+      "characters": 8816
+    },
+    {
+      "url": "https://qa-financial.com/deutsche-bank-axa-and-starling-decembers-banking-qa-roundup/",
+      "characters": 10572
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "characters": 20842
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c",
+      "error": "page body was only 16 characters",
+      "reason": "The full AP article was browser-reviewed, including the bill, planned vote and support; curl received a short delivery shell."
+    },
+    {
+      "url": "https://www.10tv.com/article/news/local/columbus-city-council-approves-water-rate-hike/530-1f6951b2-7503-4c3d-a936-5ce69596d095",
+      "error": "page body was only 312 characters",
+      "reason": "The local report was reviewed in search results; curl returned only an abbreviated delivery page, so copy avoids rate amount and effective-date claims."
+    },
+    {
+      "url": "https://www.columbus.gov/Government/City-Council/Council-Meeting-Resources/City-Council-Meeting-Calendar/Council-Meeting-120726",
+      "error": "page body was only 310 characters",
+      "reason": "The City page was browser-reviewed to confirm the December 7 Council meeting; curl returned a short delivery shell."
+    },
+    {
+      "url": "https://www.fanniemae.com/data-and-insights/surveys-indices/weekly-mortgage-applications-data",
+      "error": "page body was only 16 characters",
+      "reason": "The Fannie Mae page was browser-reviewed to confirm the December 8 publication for the week ending December 4; curl returned a Cloudflare challenge."
+    },
+    {
+      "url": "https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc",
+      "error": "page body was only 16 characters",
+      "reason": "The full AP article was browser-reviewed for Anthropic\u2019s restriction and its stated limits; curl received a short delivery shell."
+    },
+    {
+      "url": "https://www.10tv.com/article/weather/forecast/columbus-ohio-weather-forecast-dec-8-2026/530-5ee8d17d-bb8b-4e42-bd81-896d7704a1bb",
+      "error": "page body was only 313 characters",
+      "reason": "The weather forecast was browser-reviewed; it is compact, time-sensitive context and curl returned an abbreviated page shell."
+    }
+  ],
+  "claims_checked": 26,
+  "claims_supported": 12,
+  "claims_excepted": [
+    {
+      "claim": "205",
+      "kind": "number",
+      "example": "House Appropriations Chairman Tom Cole released a 205-page bill Tuesday that would fund most of the government through March nineteenth, while fully funding veterans affairs, military construction, and the legislative branch for the fiscal year.",
+      "reason": "AP\u2019s browser-reviewed December 8 report identifies the proposal as a 205-page bill; automated fetch returned a short shell."
+    },
+    {
+      "claim": "45",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 6:45 a.m.",
+      "reason": "Research-cutoff timestamp, not a reported factual claim."
+    },
+    {
+      "claim": "Anthropic",
+      "kind": "name",
+      "example": "We'll also sort a bank AI disclosure from a measured result, and explain Anthropic's new cryptography restriction.",
+      "reason": "Browser-reviewed AP report identifies Anthropic and its December 8 restriction; curl returned a short shell."
+    },
+    {
+      "claim": "Anthropic and OpenAI",
+      "kind": "name",
+      "example": "Anthropic and OpenAI said Saturday that they had separately found weaknesses in some mathematical problems used to protect online information, while also saying the vulnerabilities were not an immediate public threat.",
+      "reason": "Browser-reviewed AP report attributes the separate mathematics finding to both companies."
+    },
+    {
+      "claim": "Claude",
+      "kind": "name",
+      "example": "For Frontier AI, Anthropic said Tuesday it is restricting Claude's use for breaking cryptography in real-world systems.",
+      "reason": "Browser-reviewed AP report identifies Claude as the restricted product."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "The House has put a short-term federal funding bill on the table, Columbus has approved a water-rate increase, and mortgage teams have fresh application data to digest.",
+      "reason": "Place-name framing; linked City Council meeting record confirms the local government context."
+    },
+    {
+      "claim": "Columbus City Council",
+      "kind": "name",
+      "example": "In Columbus, City Council has approved a water-rate increase, according to WBNS 10TV's Tuesday report.",
+      "reason": "The cited local report identifies the Council action; City page confirmed the December 7 meeting but both command-line fetches returned short shells."
+    },
+    {
+      "claim": "Democrat",
+      "kind": "name",
+      "example": "The bill has support from the top Democrat on the House Appropriations Committee, according to the Associated Press, but it still needs House passage, Senate action, and the president's signature.",
+      "reason": "Browser-reviewed AP report identifies the top House Appropriations Democrat\u2019s support."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Fannie Mae published weekly mortgage-applications data Tuesday for the week ending December fourth.",
+      "reason": "Browser-reviewed Fannie Mae data page identifies the December 8 weekly-applications release; curl returned a Cloudflare challenge."
+    },
+    {
+      "claim": "Frontier AI Anthropic",
+      "kind": "name",
+      "example": "For Frontier AI, Anthropic said Tuesday it is restricting Claude's use for breaking cryptography in real-world systems.",
+      "reason": "Program label combined with Anthropic\u2019s browser-reviewed AP coverage."
+    },
+    {
+      "claim": "House Appropriations Chairman Tom Cole",
+      "kind": "name",
+      "example": "House Appropriations Chairman Tom Cole released a 205-page bill Tuesday that would fund most of the government through March nineteenth, while fully funding veterans affairs, military construction, and the legislative branch for the fiscal year.",
+      "reason": "Browser-reviewed AP report names Tom Cole and his released bill."
+    },
+    {
+      "claim": "House Appropriations Committee",
+      "kind": "name",
+      "example": "The bill has support from the top Democrat on the House Appropriations Committee, according to the Associated Press, but it still needs House passage, Senate action, and the president's signature.",
+      "reason": "Browser-reviewed AP report identifies the committee leadership."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "Senate leaders are pursuing a broader year-end package instead.",
+      "reason": "Browser-reviewed AP report describes Senate leaders\u2019 broader package."
+    },
+    {
+      "claim": "WBNS",
+      "kind": "name",
+      "example": "In Columbus, City Council has approved a water-rate increase, according to WBNS 10TV's Tuesday report.",
+      "reason": "Attribution to the cited local-report outlet; command-line source returned an abbreviated page shell."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

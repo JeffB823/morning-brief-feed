@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 32.7
+    },
+    {
+      "title": "Federal funding bridge",
+      "start": 32.7,
+      "end": 155.975
+    },
+    {
+      "title": "Columbus water rates",
+      "start": 155.975,
+      "end": 285.425
+    },
+    {
+      "title": "Home lending",
+      "start": 285.425,
+      "end": 417.325
+    },
+    {
+      "title": "AI in Banking",
+      "start": 417.325,
+      "end": 553.925
+    },
+    {
+      "title": "Frontier AI",
+      "start": 553.925,
+      "end": 692.45
+    },
+    {
+      "title": "Markets and weather",
+      "start": 692.45,
+      "end": 736.2
+    },
+    {
+      "title": "Watch next",
+      "start": 736.2,
+      "end": 755.875
+    }
+  ]
+}
