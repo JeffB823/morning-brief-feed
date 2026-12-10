@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 32.65
+    },
+    {
+      "title": "Federal funding vote",
+      "start": 32.65,
+      "end": 153.95
+    },
+    {
+      "title": "Columbus school response",
+      "start": 153.95,
+      "end": 282.525
+    },
+    {
+      "title": "Home Lending",
+      "start": 282.525,
+      "end": 454.925
+    },
+    {
+      "title": "AI in Banking",
+      "start": 454.925,
+      "end": 606.725
+    },
+    {
+      "title": "Frontier AI",
+      "start": 606.725,
+      "end": 729.15
+    },
+    {
+      "title": "Markets and weather",
+      "start": 729.15,
+      "end": 804.9
+    }
+  ]
+}
