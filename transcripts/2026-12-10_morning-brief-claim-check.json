@@ -1,0 +1,180 @@
+{
+  "script": "2026-12-10_morning-brief-script.md",
+  "script_sha256": "8ecef47c9427c0ac4905813c0defec706ee4e28f72efdd88b0644b1b0c1a198d",
+  "checked_at": "2026-12-10T00:46:53-0500",
+  "sources_fetched": [
+    {
+      "url": "https://sphinxhq.com/blog-posts/axos-partnership",
+      "characters": 9062
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "characters": 13296
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "characters": 9568
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b",
+      "error": "page body was only 16 characters",
+      "reason": "Full AP article was browser-reviewed for vote and Senate status; automated delivery can return a short shell."
+    },
+    {
+      "url": "https://apnews.com/article/columbus-ohio-girls-shot-fight-school-8eb1da1277befba5de34af017cc783bd",
+      "error": "page body was only 16 characters",
+      "reason": "Full AP article was browser-reviewed; copy avoids motive claims."
+    },
+    {
+      "url": "https://apnews.com/article/housing-mortgage-rates-affordability-federal-reserve-d1d5d96195f629b9ad56930e832acea4",
+      "error": "page body was only 16 characters",
+      "reason": "Full AP article was browser-reviewed for ARM share, buydowns, and qualification; automated delivery can return a short shell."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Sm2HoC1no14",
+      "error": "page body was only 260 characters",
+      "reason": "Verified local-station forecast description was reviewed in search; direct opener is unavailable."
+    }
+  ],
+  "claims_checked": 39,
+  "claims_supported": 17,
+  "claims_excepted": [
+    {
+      "claim": "17",
+      "kind": "number",
+      "example": "Associated Press reporting says adjustable-rate mortgages reached 17 percent of home-loan volume in October, the highest share since 2019, as the average 30-year rate stayed above 7 percent.",
+      "reason": "Browser-reviewed cited AP mortgage report gives the October ARM share."
+    },
+    {
+      "claim": "2019",
+      "kind": "number",
+      "example": "Associated Press reporting says adjustable-rate mortgages reached 17 percent of home-loan volume in October, the highest share since 2019, as the average 30-year rate stayed above 7 percent.",
+      "reason": "Browser-reviewed cited AP mortgage report gives the comparison year."
+    },
+    {
+      "claim": "344",
+      "kind": "number",
+      "example": "The vote was 344 to 74, and it provides full-year funding for Veterans Affairs, military construction, and the legislative branch.",
+      "reason": "Browser-reviewed cited AP House report gives the recorded vote."
+    },
+    {
+      "claim": "35",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 12:35 a.m.",
+      "reason": "Part of the research-cutoff timestamp, not an external factual claim."
+    },
+    {
+      "claim": "4.25",
+      "kind": "number",
+      "example": "Markets have a new policy fact to digest: the Federal Reserve raised its target federal-funds range by a quarter point to 4 to 4.25 percent in a unanimous Wednesday decision.",
+      "reason": "Cited Federal Reserve statement gives the upper bound of the new target range."
+    },
+    {
+      "claim": "74",
+      "kind": "number",
+      "example": "The vote was 344 to 74, and it provides full-year funding for Veterans Affairs, military construction, and the legislative branch.",
+      "reason": "Browser-reviewed cited AP House report gives the recorded vote."
+    },
+    {
+      "claim": "AML-platform",
+      "kind": "name",
+      "example": "Sphinx, its AML-platform vendor, said Tuesday that Axos retired a legacy transaction-monitoring and case-management system and now routes every transaction-monitoring alert through Sphinx.",
+      "reason": "Descriptive phrase for the cited Sphinx source, not a named external assertion."
+    },
+    {
+      "claim": "ARM",
+      "kind": "name",
+      "example": "Is that a cleaner answer than an ARM?",
+      "reason": "Generic product acronym supported by the cited mortgage report."
+    },
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "The Associated Press reported that Senate Democrats blocked a broader Republican package and that Senate leaders then prepared votes on the House-passed measure.",
+      "reason": "Attribution to cited AP reporting, browser-reviewed at research time."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "The House passed a funding bridge but the shutdown risk is not gone; Columbus is responding to a school-area shooting; and mortgage teams face a product-mix shift as rates stay high.",
+      "reason": "Place-name framing supported by cited local AP reporting."
+    },
+    {
+      "claim": "Columbus Thursday",
+      "kind": "name",
+      "example": "For Columbus, Thursday brings clouds and a chance of a light shower late in the day into early Friday, with temperatures in the forties.",
+      "reason": "Time-sensitive forecast framing supported by the cited local-station forecast."
+    },
+    {
+      "claim": "Frontier AI Google",
+      "kind": "name",
+      "example": "In Frontier AI, Google released Nano Banana 3 on December eighth, an image-generation and editing model that it says can isolate an object, split an image into layers, preserve the rest of a scene during an edit, and create transparent backgrounds.",
+      "reason": "Program label combined with cited Google product announcement."
+    },
+    {
+      "claim": "House-passed",
+      "kind": "name",
+      "example": "The Associated Press reported that Senate Democrats blocked a broader Republican package and that Senate leaders then prepared votes on the House-passed measure.",
+      "reason": "Description of the cited House measure, browser-reviewed in AP reporting."
+    },
+    {
+      "claim": "Loan Estimate",
+      "kind": "name",
+      "example": "Product conversations now require sharper comparisons of the Loan Estimate, note terms, buydown funding, and the borrower's expected holding period.",
+      "reason": "Standard mortgage disclosure form named as workflow context; cited mortgage report supports the product discussion."
+    },
+    {
+      "claim": "Nationally the House",
+      "kind": "name",
+      "example": "Nationally, the House passed a short-term measure Wednesday to fund most of the federal government through March nineteenth.",
+      "reason": "Sentence framing for the cited House action."
+    },
+    {
+      "claim": "Precisely",
+      "kind": "name",
+      "example": "That means the right question for a finance team is narrower than, \"Is the government open?\" It is, \"Which payment, approval, or agency touchpoint matters to us if this exact bill becomes law?\" Precisely.",
+      "reason": "Conversational transition, not an external assertion."
+    },
+    {
+      "claim": "Republican",
+      "kind": "name",
+      "example": "The Associated Press reported that Senate Democrats blocked a broader Republican package and that Senate leaders then prepared votes on the House-passed measure.",
+      "reason": "Browser-reviewed AP House report identifies the broader package as Republican."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "Federal contractors, grantees, airport operators, cybersecurity vendors, and state agencies should map their work to the program actually funded in the House text and keep contingency steps ready until the Senate acts and the president signs.",
+      "reason": "Browser-reviewed AP House report describes pending Senate action."
+    },
+    {
+      "claim": "Senate Democrats",
+      "kind": "name",
+      "example": "The Associated Press reported that Senate Democrats blocked a broader Republican package and that Senate leaders then prepared votes on the House-passed measure.",
+      "reason": "Browser-reviewed AP House report identifies the Senate vote posture."
+    },
+    {
+      "claim": "Veterans Affairs",
+      "kind": "name",
+      "example": "The vote was 344 to 74, and it provides full-year funding for Veterans Affairs, military construction, and the legislative branch.",
+      "reason": "Browser-reviewed AP House report identifies the full-year appropriation category."
+    },
+    {
+      "claim": "Weinland Park Elementary School",
+      "kind": "name",
+      "example": "In Columbus, authorities charged a mother after two girls were killed near Weinland Park Elementary School following a fight involving her daughter.",
+      "reason": "Browser-reviewed cited AP local report identifies the school location."
+    },
+    {
+      "claim": "the House",
+      "kind": "name",
+      "example": "Does the House vote settle that disagreement?",
+      "reason": "Generic institutional reference in a discussion sourced to the House-vote report."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

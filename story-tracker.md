@@ -1,12 +1,18 @@
-# Story Tracker — updated 2026-12-09
+# Story Tracker — updated 2026-12-10
 
 Only active stories likely to move within five days.
 
 ## Federal funding bridge and Senate response
-- Last verified development: AP reported December 8 that the House Appropriations chairman released a bill to fund most government operations through March 19, with a House vote planned Wednesday and Senate leaders still pursuing a broader package.
-- Last takeaway: A House bridge changes the deadline posture but does not establish Senate agreement or enacted program authority.
-- Source: https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c
-- Revisit trigger: House roll call, Senate action, released compromise text, or enactment before the December 11 deadline.
+- Last verified development: AP reported December 9 that the House passed legislation funding most government operations through March 19 by 344-74, while Senate leaders prepared action on the House-passed measure.
+- Last takeaway: House passage gives the Senate a vehicle but does not create enacted authority or resolve every policy dispute.
+- Source: https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b
+- Revisit trigger: Senate roll call, amendment, final text, or presidential action before the December 11 deadline.
+
+## Axos AML-system replacement claim
+- Last verified development: Sphinx posted December 8 that Axos retired a legacy AML monitoring and case-management system and routes all transaction-monitoring alerts through its platform after phased parallel testing.
+- Last takeaway: This is vendor-reported production status, not an independent measure of alert quality, compliance outcome, or cost.
+- Source: https://sphinxhq.com/blog-posts/axos-partnership
+- Revisit trigger: Axos disclosure, regulator/examiner evidence, independent assessment, or disclosed before-and-after AML outcomes.
 
 ## Heer Park encampment transition
 - Last verified development: Columbus partners set January 8 as a target to move about 60 people from the south-side encampment, with proposed winter motel and housing-support funding.
