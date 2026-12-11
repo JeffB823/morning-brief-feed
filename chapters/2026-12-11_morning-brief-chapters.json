@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 35.475
+    },
+    {
+      "title": "Farm bill vote",
+      "start": 35.475,
+      "end": 177.175
+    },
+    {
+      "title": "Columbus zoning",
+      "start": 177.175,
+      "end": 313.35
+    },
+    {
+      "title": "Home Lending",
+      "start": 313.35,
+      "end": 474.125
+    },
+    {
+      "title": "AI in Banking",
+      "start": 474.125,
+      "end": 606.025
+    },
+    {
+      "title": "Frontier AI",
+      "start": 606.025,
+      "end": 745.025
+    },
+    {
+      "title": "Markets and weather",
+      "start": 745.025,
+      "end": 780.675
+    },
+    {
+      "title": "Watch next",
+      "start": 780.675,
+      "end": 796.575
+    }
+  ]
+}
