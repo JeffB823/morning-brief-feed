@@ -1,24 +1,24 @@
-# Story Tracker — updated 2026-12-10
+# Story Tracker — updated 2026-12-11
 
 Only active stories likely to move within five days.
 
-## Federal funding bridge and Senate response
-- Last verified development: AP reported December 9 that the House passed legislation funding most government operations through March 19 by 344-74, while Senate leaders prepared action on the House-passed measure.
-- Last takeaway: House passage gives the Senate a vehicle but does not create enacted authority or resolve every policy dispute.
-- Source: https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b
-- Revisit trigger: Senate roll call, amendment, final text, or presidential action before the December 11 deadline.
+## Farm bill vote and SNAP delay
+- Last verified development: AP reported December 11 that the House is set to vote on a five-year farm bill that would delay for two years the new SNAP state cost-sharing requirement tied to payment-error rates.
+- Last takeaway: A delay changes state budget and system-planning timing; it does not permanently settle the cost share or become operational until enacted.
+- Source: https://apnews.com/article/congress-farm-bill-snap-ethanol-776d9ada83725235ce650b4cb83e5e43
+- Revisit trigger: House roll call, Senate action on the same text, presidential action, or SNAP implementation guidance.
 
-## Axos AML-system replacement claim
-- Last verified development: Sphinx posted December 8 that Axos retired a legacy AML monitoring and case-management system and routes all transaction-monitoring alerts through its platform after phased parallel testing.
-- Last takeaway: This is vendor-reported production status, not an independent measure of alert quality, compliance outcome, or cost.
-- Source: https://sphinxhq.com/blog-posts/axos-partnership
-- Revisit trigger: Axos disclosure, regulator/examiner evidence, independent assessment, or disclosed before-and-after AML outcomes.
+## Columbus Zone In Phase II
+- Last verified development: The final public hearing on the revised Zone In Phase II proposal was set for December 9, with Council expected to consider adoption before year-end.
+- Last takeaway: The hearing is a process milestone; the final map and adopted ordinance, not a notice, determine permit rules.
+- Source: https://www.columbus.gov/files/sharedassets/city/v/1/city-council/documents/city-bulletins/2026/bulletin20261205.pdf
+- Revisit trigger: Publication of the final map or ordinance, Council agenda, adoption vote, or implementation guidance.
 
-## Heer Park encampment transition
-- Last verified development: Columbus partners set January 8 as a target to move about 60 people from the south-side encampment, with proposed winter motel and housing-support funding.
-- Last takeaway: The meaningful measure is documented offers, placements, and durable housing paths, not merely an eventual site clearance.
-- Source: https://www.wosu.org/politics-government/2026-12-07/columbus-homeless-advocates-set-early-january-date-to-get-residents-out-of-south-side-camp
-- Revisit trigger: Council funding action, placement or capacity reporting, final clearing decision, or January transition outcome.
+## Dubai Islamic Bank AI testing program
+- Last verified development: DIB announced December 9 that it will select, develop, test, and assess priority AI applications with Microsoft and HCLTech support, while retaining adoption authority.
+- Last takeaway: This is a bank-owned testing route with no named first task, baseline, or measured outcome yet.
+- Source: https://www.dib.ae/about-us/news/2026/12/09/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-and-hcltech?type=medialisting
+- Revisit trigger: Named pilot or production workflow, test protocol, baseline, independent review, or disclosed outcome.
 
 ## Columbus water-rate implementation
 - Last verified development: Local reporting on December 9 said City Council approved a water-rate increase after its December 7 meeting; the complete official schedule was not verified at cutoff.

@@ -1,0 +1,175 @@
+{
+  "script": "2026-12-11_morning-brief-script.md",
+  "script_sha256": "bfef5e1b03a4d5462d95d7cb7bef8957da6b1ddb3dc7496d8c9f83242d33bb3f",
+  "checked_at": "2026-12-11T06:22:43-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-deemed-issuance-ratio-for-2027",
+      "characters": 5921
+    },
+    {
+      "url": "https://www.dib.ae/about-us/news/2026/12/09/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-and-hcltech?type=medialisting",
+      "characters": 9903
+    },
+    {
+      "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+      "characters": 523997
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/congress-farm-bill-snap-ethanol-776d9ada83725235ce650b4cb83e5e43",
+      "error": "page body was only 16 characters",
+      "reason": "Full AP article was browser-reviewed for vote status, SNAP delay, state-cost estimates, and bill provisions; automated delivery returns a short shell."
+    },
+    {
+      "url": "https://www.columbus.gov/files/sharedassets/city/v/1/city-council/documents/city-bulletins/2026/bulletin20261205.pdf",
+      "error": "page body was only 297 characters",
+      "reason": "The relevant Bulletin pages were browser-reviewed for the hearing date, scope, comment period, and expected Council timing; checker PDF extraction is abbreviated."
+    },
+    {
+      "url": "https://apnews.com/article/federal-reserve-home-prices-mortgages-d59424125d18ad1aaad0fc9d27d41c09",
+      "error": "page body was only 16 characters",
+      "reason": "Full AP report was browser-reviewed for the Freddie Mac averages; automated delivery returns a short shell."
+    }
+  ],
+  "claims_checked": 50,
+  "claims_supported": 28,
+  "claims_excepted": [
+    {
+      "claim": "1370",
+      "kind": "number",
+      "example": "The document is large-1370 pages-but one practical fight has a crisp consequence: it would delay for two years a new requirement that can make states share some SNAP benefit costs when their payment-error rates are high.",
+      "reason": "The cited AP article was browser-reviewed and gives the bill's page count; its automated response is a short shell."
+    },
+    {
+      "claim": "15.3",
+      "kind": "number",
+      "example": "Using the authors' Anthropic Epoch Capabilities Index, it says the frontier trend rose from about 15.3 points a year before October twenty twenty-five to 32.3 points afterward.",
+      "reason": "The cited Anthropic-affiliated working paper gives this pre-October-2025 index trend."
+    },
+    {
+      "claim": "32.3",
+      "kind": "number",
+      "example": "Using the authors' Anthropic Epoch Capabilities Index, it says the frontier trend rose from about 15.3 points a year before October twenty twenty-five to 32.3 points afterward.",
+      "reason": "The cited Anthropic-affiliated working paper gives this later index trend."
+    },
+    {
+      "claim": "60",
+      "kind": "number",
+      "example": "In Columbus, the fourth public hearing on Zone In Phase II was scheduled Wednesday as the final review of a revised proposal after a 60-day public-comment period.",
+      "reason": "The cited City Bulletin states the comment period length; PDF extraction is abbreviated in the checker."
+    },
+    {
+      "claim": "7.21",
+      "kind": "number",
+      "example": "Markets have a live rate signal, not a reversal story: AP reports Freddie Mac's average 30-year fixed mortgage rate rose to 7.23 percent Thursday from 7.21 percent.",
+      "reason": "The cited AP mortgage report was browser-reviewed for the prior Freddie Mac average; automated AP delivery is a short shell."
+    },
+    {
+      "claim": "7.23",
+      "kind": "number",
+      "example": "Markets have a live rate signal, not a reversal story: AP reports Freddie Mac's average 30-year fixed mortgage rate rose to 7.23 percent Thursday from 7.21 percent.",
+      "reason": "The cited AP mortgage report was browser-reviewed for the current Freddie Mac average; automated AP delivery is a short shell."
+    },
+    {
+      "claim": "Anthropic",
+      "kind": "name",
+      "example": "It also estimates that AI now doubles Anthropic's overall rate of capability progress.",
+      "reason": "Named organization and attribution are supported by the cited working paper."
+    },
+    {
+      "claim": "Anthropic Epoch Capabilities Index",
+      "kind": "name",
+      "example": "Using the authors' Anthropic Epoch Capabilities Index, it says the frontier trend rose from about 15.3 points a year before October twenty twenty-five to 32.3 points afterward.",
+      "reason": "The cited working paper names and defines its proposed index."
+    },
+    {
+      "claim": "Anthropic-affiliated",
+      "kind": "name",
+      "example": "For Frontier AI, an Anthropic-affiliated working paper published Thursday makes an unusually consequential claim about the rate of research itself.",
+      "reason": "The cited paper's author affiliations identify Anthropic; wording is attribution, not independent validation."
+    },
+    {
+      "claim": "Claude",
+      "kind": "name",
+      "example": "The paper discusses recursive self-improvement as a possibility and says Claude is increasingly speeding research, but it does not demonstrate an autonomous system designing, training, evaluating, and releasing its own successor without people.",
+      "reason": "The cited working paper discusses Claude's reported research contribution."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "A farm-bill vote could postpone a state-budget burden, Columbus has reached a decisive zoning hearing, and FHFA has changed a secondary-market reporting ratio.",
+      "reason": "Place-name framing is supported by the cited City Bulletin."
+    },
+    {
+      "claim": "Democratic",
+      "kind": "name",
+      "example": "Those items create different winners and implementation work, but SNAP timing is the leverage point that helped bring Democratic leaders aboard.",
+      "reason": "The cited AP report identifies bipartisan leadership support and the SNAP-delay negotiation."
+    },
+    {
+      "claim": "E15",
+      "kind": "name",
+      "example": "The compromise also proposes permanent year-round E15 gasoline sales, more conservation and disaster assistance, and country-of-origin labels for beef.",
+      "reason": "The cited AP report describes the proposed year-round E15 authorization."
+    },
+    {
+      "claim": "Federal Reserve",
+      "kind": "name",
+      "example": "That rate follows bond-market expectations, not a mechanical one-for-one Federal Reserve setting.",
+      "reason": "General explanatory reference in compact markets context; no policy outcome is claimed."
+    },
+    {
+      "claim": "Frontier AI",
+      "kind": "name",
+      "example": "For Frontier AI, an Anthropic-affiliated working paper published Thursday makes an unusually consequential claim about the rate of research itself.",
+      "reason": "Program chapter label paired with the cited working paper."
+    },
+    {
+      "claim": "GSE",
+      "kind": "name",
+      "example": "The release does not change a borrower's income calculation, credit score, loan limit, rate lock, or the GSE's published underwriting guide.",
+      "reason": "General industry term used only to distinguish the FHFA ratio from underwriting; primary FHFA source names the Enterprises."
+    },
+    {
+      "claim": "National Governors Association",
+      "kind": "name",
+      "example": "The National Governors Association estimated the underlying change could cost an average state $218 million annually.",
+      "reason": "The cited AP report attributes the estimate to the National Governors Association."
+    },
+    {
+      "claim": "Nationally House",
+      "kind": "name",
+      "example": "Nationally, House lawmakers are set to vote today on a five-year farm bill after leaders of both parties urged support for the compromise.",
+      "reason": "Sentence framing for the cited AP report's described House vote."
+    },
+    {
+      "claim": "SNAP",
+      "kind": "name",
+      "example": "The document is large-1370 pages-but one practical fight has a crisp consequence: it would delay for two years a new requirement that can make states share some SNAP benefit costs when their payment-error rates are high.",
+      "reason": "The cited AP report describes the proposed SNAP cost-sharing delay."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "It would be a major legislative step, but the Senate must act and the president must sign before an agency rewrites its plan.",
+      "reason": "General enactment-process reference and cited AP report notes Senate action is required."
+    },
+    {
+      "claim": "Zone In",
+      "kind": "name",
+      "example": "Three things to watch: the House farm-bill roll call and Senate calendar; Columbus's published Zone In final map and Council vote; and DIB's first named AI test with a disclosed baseline or result.",
+      "reason": "The cited City Bulletin names Zone In and its final public hearing."
+    },
+    {
+      "claim": "Zone In Phase II",
+      "kind": "name",
+      "example": "In Columbus, the fourth public hearing on Zone In Phase II was scheduled Wednesday as the final review of a revised proposal after a 60-day public-comment period.",
+      "reason": "The cited City Bulletin names the proposal and final hearing."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
