@@ -1,7 +1,7 @@
 {
   "script": "2026-12-12_morning-brief-script.md",
-  "script_sha256": "dedd6d7ba4a8196347872a71d5b91307330348b5eda29507565475e0acb110d4",
-  "checked_at": "2026-12-12T00:42:06-0500",
+  "script_sha256": "b8ca9f657b613f253b736ac62e40b0b97e7b6395a799eaa1b50115d5d4775e20",
+  "checked_at": "2026-12-12T00:47:54-0500",
   "sources_fetched": [
     {
       "url": "https://www.capgemini.com/wp-content/uploads/2026/12/Capgemini-and-Bastion_new-agreement_.pdf",
@@ -34,8 +34,8 @@
       "reason": "The Fannie PDF display endpoint returned a short automated shell to curl; the PDF text was opened and reviewed in-browser at cutoff, including the December 11 and January 1 effective details."
     }
   ],
-  "claims_checked": 40,
-  "claims_supported": 19,
+  "claims_checked": 38,
+  "claims_supported": 18,
   "claims_excepted": [
     {
       "claim": "2024",
@@ -78,12 +78,6 @@
       "kind": "name",
       "example": "In AI in Banking, Bastion announced December ninth that it selected Capgemini to add AI-powered intelligent operations alongside experienced analysts for enterprise onboarding and regulated stablecoin account operations.",
       "reason": "The cited Capgemini joint release identifies Capgemini and the described workflow."
-    },
-    {
-      "claim": "Central Ohio",
-      "kind": "name",
-      "example": "Employers recruiting into Central Ohio, local transit planners, and cities measuring infrastructure demand all need a current view of completed units rather than only announcements.",
-      "reason": "Geographic framing, not a sourced numeric assertion; the local story\u2019s source is Columbus-metro specific."
     },
     {
       "claim": "Columbus Axios",
