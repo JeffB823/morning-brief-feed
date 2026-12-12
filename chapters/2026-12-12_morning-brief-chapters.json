@@ -9,32 +9,32 @@
     {
       "title": "Federal funding law",
       "start": 34.7,
-      "end": 170.925
+      "end": 145.4
     },
     {
       "title": "Columbus housing supply",
-      "start": 170.925,
-      "end": 304.525
+      "start": 145.4,
+      "end": 250.075
     },
     {
       "title": "Home Lending",
-      "start": 304.525,
-      "end": 446.625
+      "start": 250.075,
+      "end": 392.175
     },
     {
       "title": "AI in Banking",
-      "start": 446.625,
-      "end": 584.65
+      "start": 392.175,
+      "end": 530.2
     },
     {
       "title": "Frontier AI",
-      "start": 584.65,
-      "end": 732.325
+      "start": 530.2,
+      "end": 677.875
     },
     {
       "title": "Markets and weather",
-      "start": 732.325,
-      "end": 813.1
+      "start": 677.875,
+      "end": 758.65
     }
   ]
 }
