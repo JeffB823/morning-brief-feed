@@ -1,0 +1,169 @@
+{
+  "script": "2026-12-12_morning-brief-script.md",
+  "script_sha256": "dedd6d7ba4a8196347872a71d5b91307330348b5eda29507565475e0acb110d4",
+  "checked_at": "2026-12-12T00:42:06-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.capgemini.com/wp-content/uploads/2026/12/Capgemini-and-Bastion_new-agreement_.pdf",
+      "characters": 89074
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "characters": 17490
+    },
+    {
+      "url": "https://www.timeanddate.com/weather/@4509211/ext",
+      "characters": 4536
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+      "error": "page body was only 16 characters",
+      "reason": "The AP source returned a short automated shell to the claim checker; its article was opened and reviewed in-browser at cutoff, including the Senate passage and remaining year-end agenda."
+    },
+    {
+      "url": "https://www.axios.com/local/columbus/2026/12/11/apartment-construction-housing-shortage-2026",
+      "error": "page body was only 16 characters",
+      "reason": "The Axios source returned a short automated shell to the claim checker; its article was opened and reviewed in-browser at cutoff, including the 6,735 estimate and percentage comparisons."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/media/48431/display",
+      "error": "page body was only 16 characters",
+      "reason": "The Fannie PDF display endpoint returned a short automated shell to curl; the PDF text was opened and reviewed in-browser at cutoff, including the December 11 and January 1 effective details."
+    }
+  ],
+  "claims_checked": 40,
+  "claims_supported": 19,
+  "claims_excepted": [
+    {
+      "claim": "2024",
+      "kind": "number",
+      "example": "In Columbus, Axios reported Friday that the metro is expected to add 6735 apartments in 2026, nearly nine percent fewer than last year and 25 percent below the 2024 peak, citing RentCafe.",
+      "reason": "Browser-reviewed Axios/RentCafe estimate identifies 2024 as the comparison peak; curl could not retrieve the Axios article."
+    },
+    {
+      "claim": "6735",
+      "kind": "number",
+      "example": "In Columbus, Axios reported Friday that the metro is expected to add 6735 apartments in 2026, nearly nine percent fewer than last year and 25 percent below the 2024 peak, citing RentCafe.",
+      "reason": "Browser-reviewed Axios/RentCafe estimate reports 6,735 2026 Columbus-metro openings; curl could not retrieve the Axios article."
+    },
+    {
+      "claim": "AI-assisted",
+      "kind": "name",
+      "example": "We'll also examine an AI-assisted stablecoin compliance operation and what a new model's audio and video capabilities actually change.",
+      "reason": "Descriptive phrase for the cited Bastion/Capgemini AI-powered operations announcement; the checker tokenizes hyphenated language as a proper noun."
+    },
+    {
+      "claim": "AI-powered",
+      "kind": "name",
+      "example": "In AI in Banking, Bastion announced December ninth that it selected Capgemini to add AI-powered intelligent operations alongside experienced analysts for enterprise onboarding and regulated stablecoin account operations.",
+      "reason": "Exact cited company-release language; the checker tokenizes hyphenated language as a proper noun."
+    },
+    {
+      "claim": "Banking Bastion",
+      "kind": "name",
+      "example": "In AI in Banking, Bastion announced December ninth that it selected Capgemini to add AI-powered intelligent operations alongside experienced analysts for enterprise onboarding and regulated stablecoin account operations.",
+      "reason": "Heading/tag adjacency creates this checker phrase; the cited company release identifies Bastion and its financial-services work."
+    },
+    {
+      "claim": "Bastion",
+      "kind": "name",
+      "example": "It is customer support plus risk and compliance work around onboarding, transaction and blockchain monitoring, know-your-customer checks, and watchlist screening as Bastion serves enterprise clients.",
+      "reason": "The cited Capgemini joint release identifies Bastion and the described workflow."
+    },
+    {
+      "claim": "Capgemini",
+      "kind": "name",
+      "example": "In AI in Banking, Bastion announced December ninth that it selected Capgemini to add AI-powered intelligent operations alongside experienced analysts for enterprise onboarding and regulated stablecoin account operations.",
+      "reason": "The cited Capgemini joint release identifies Capgemini and the described workflow."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "Employers recruiting into Central Ohio, local transit planners, and cities measuring infrastructure demand all need a current view of completed units rather than only announcements.",
+      "reason": "Geographic framing, not a sourced numeric assertion; the local story\u2019s source is Columbus-metro specific."
+    },
+    {
+      "claim": "Columbus Axios",
+      "kind": "name",
+      "example": "In Columbus, Axios reported Friday that the metro is expected to add 6735 apartments in 2026, nearly nine percent fewer than last year and 25 percent below the 2024 peak, citing RentCafe.",
+      "reason": "Heading/source attribution phrase created by the checker; browser-reviewed Axios article supports the referenced Columbus estimate."
+    },
+    {
+      "claim": "Congress",
+      "kind": "name",
+      "example": "The AP says Congress still has a farm bill and judicial nominations on its crowded year-end agenda.",
+      "reason": "The browser-reviewed AP article describes the remaining congressional year-end agenda."
+    },
+    {
+      "claim": "Desktop Underwriter",
+      "kind": "name",
+      "example": "Federal funding is no longer a Friday cliffhanger, Columbus is facing a slower apartment-opening pipeline, and FHA lenders have a new Desktop Underwriter message path.",
+      "reason": "Browser-reviewed Fannie release note names DU for government loans and its message/error-code update."
+    },
+    {
+      "claim": "FHA",
+      "kind": "name",
+      "example": "Federal funding is no longer a Friday cliffhanger, Columbus is facing a slower apartment-opening pipeline, and FHA lenders have a new Desktop Underwriter message path.",
+      "reason": "Browser-reviewed Fannie release note describes the FHA additional-credit-model policy and timing."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Fannie Mae says Desktop Underwriter for government loans updated messages and error codes for FHA's additional credit-model policy, for loan casefiles submitted or resubmitted after the evening of December eleventh.",
+      "reason": "Browser-reviewed Fannie release note is the primary source for the DU change."
+    },
+    {
+      "claim": "House",
+      "kind": "name",
+      "example": "That changes the operating question for federal contractors, grantees, airports, and state administrators: they can work from enacted authority rather than a House proposal or a pending Senate vote.",
+      "reason": "The browser-reviewed AP article supplies the House context for the enacted funding sequence."
+    },
+    {
+      "claim": "Midwest",
+      "kind": "name",
+      "example": "Columbus is still leading the Midwest in those estimates.",
+      "reason": "Browser-reviewed Axios article describes Columbus as leading the Midwest in the cited estimate."
+    },
+    {
+      "claim": "Nationally the Senate",
+      "kind": "name",
+      "example": "Nationally, the Senate passed the stopgap spending bill Friday and sent it to President Trump, who signed it, ending the immediate shutdown threat.",
+      "reason": "Checker phrase spans the sentence lead; browser-reviewed AP article supports Senate passage."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "Nationally, the Senate passed the stopgap spending bill Friday and sent it to President Trump, who signed it, ending the immediate shutdown threat.",
+      "reason": "Browser-reviewed AP article reports the president\u2019s signature."
+    },
+    {
+      "claim": "RentCafe",
+      "kind": "name",
+      "example": "In Columbus, Axios reported Friday that the metro is expected to add 6735 apartments in 2026, nearly nine percent fewer than last year and 25 percent below the 2024 peak, citing RentCafe.",
+      "reason": "Browser-reviewed Axios article attributes the apartment estimate to RentCafe."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "That changes the operating question for federal contractors, grantees, airports, and state administrators: they can work from enacted authority rather than a House proposal or a pending Senate vote.",
+      "reason": "Browser-reviewed AP article supports the Senate action."
+    },
+    {
+      "claim": "Treasury",
+      "kind": "name",
+      "example": "Keep the signal narrow: averted shutdown risk is not the same as a forecast for Treasury yields or mortgage quotes.",
+      "reason": "Generic market context, not a claim of a particular Treasury move."
+    },
+    {
+      "claim": "the FHA",
+      "kind": "name",
+      "example": "If the FHA policy itself applies to case numbers assigned on or after January first, why change DU messages now?",
+      "reason": "Browser-reviewed Fannie release note supplies the FHA timing context."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
