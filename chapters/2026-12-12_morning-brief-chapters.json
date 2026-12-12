@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.7
+    },
+    {
+      "title": "Federal funding law",
+      "start": 34.7,
+      "end": 170.925
+    },
+    {
+      "title": "Columbus housing supply",
+      "start": 170.925,
+      "end": 304.525
+    },
+    {
+      "title": "Home Lending",
+      "start": 304.525,
+      "end": 446.625
+    },
+    {
+      "title": "AI in Banking",
+      "start": 446.625,
+      "end": 584.65
+    },
+    {
+      "title": "Frontier AI",
+      "start": 584.65,
+      "end": 732.325
+    },
+    {
+      "title": "Markets and weather",
+      "start": 732.325,
+      "end": 813.1
+    }
+  ]
+}
