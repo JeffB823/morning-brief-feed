@@ -1,0 +1,117 @@
+{
+  "script": "2026-12-13_morning-brief-script.md",
+  "script_sha256": "46e6836cc139951b7a732651aff21abe2f37cb5b9a93201107c2336ec1462ca4",
+  "checked_at": "2026-12-13T00:45:49-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.nbc4i.com/sports/ohio-state-buckeyes/ohio-states-jeremiah-smith-named-heisman-trophy-winner/",
+      "characters": 3725
+    },
+    {
+      "url": "https://www.nbc4i.com/news/local-news/pope-leo-stops-columbus-steubenville-diocese-merger/",
+      "characters": 13639
+    },
+    {
+      "url": "https://www.hud.gov/program_offices/housing/sfh/FHA_info_messages",
+      "characters": 854
+    },
+    {
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services",
+      "characters": 20257
+    },
+    {
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "characters": 25697
+    },
+    {
+      "url": "https://www.weather.gov/iln/",
+      "characters": 4116
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab",
+      "error": "page body was only 16 characters",
+      "reason": "AP's automated endpoint returned a short shell; the full article was opened and reviewed in-browser at cutoff."
+    }
+  ],
+  "claims_checked": 41,
+  "claims_supported": 29,
+  "claims_excepted": [
+    {
+      "claim": "45",
+      "kind": "number",
+      "example": "Morning Brief, researched through 12:45 a.m.",
+      "reason": "Research cutoff time is editorial metadata, not a sourced news claim."
+    },
+    {
+      "claim": "Beijing",
+      "kind": "name",
+      "example": "AP notes that Beijing has not confirmed an extension, and the underlying export-control and critical-minerals disputes remain.",
+      "reason": "AP source supports China's position; direct curl fetch returned a short shell, while the article was reviewed in browser at cutoff."
+    },
+    {
+      "claim": "China-sensitive",
+      "kind": "name",
+      "example": "A manufacturer, importer, or lender with China-sensitive customers should identify which contracts depend on chips, rare-earth components, export licenses, or tariff assumptions.",
+      "reason": "Analytical description of business exposure, not a named entity."
+    },
+    {
+      "claim": "G20",
+      "kind": "name",
+      "example": "Nationally, President Trump and China's Xi Jinping are expected to meet at the G20, with the current U.S.-China trade truce set to expire January tenth.",
+      "reason": "AP source supports the G20 meeting; direct curl fetch returned a short shell, while the article was reviewed in browser at cutoff."
+    },
+    {
+      "claim": "LEAP",
+      "kind": "name",
+      "example": "The affected work is time-sensitive lender assessment activity in LEAP.",
+      "reason": "HUD FHA INFO message names Lender Electronic Assessment Portal and its maintenance timing."
+    },
+    {
+      "claim": "Lender Electronic Assessment Portal",
+      "kind": "name",
+      "example": "FHA says its Lender Electronic Assessment Portal has been unavailable for scheduled maintenance and will be restored at the start of business Monday, December fourteenth.",
+      "reason": "HUD FHA INFO message names this portal and its scheduled restoration."
+    },
+    {
+      "claim": "Nationally President Trump and China Xi Jinping",
+      "kind": "name",
+      "example": "Nationally, President Trump and China's Xi Jinping are expected to meet at the G20, with the current U.S.-China trade truce set to expire January tenth.",
+      "reason": "Checker phrase spans the sentence lead; AP article names Trump, Xi, and the planned meeting."
+    },
+    {
+      "claim": "Nvidia",
+      "kind": "name",
+      "example": "That is more useful than treating every mention of Nvidia as a tradable conclusion.",
+      "reason": "AP article supports the Nvidia context; direct curl fetch returned a short shell, while the article was reviewed in browser at cutoff."
+    },
+    {
+      "claim": "Nvidia and China",
+      "kind": "name",
+      "example": "Associated Press reporting says the White House set low expectations for Tuesday's talks, while chip controls, alleged espionage involving Nvidia, and China's leverage in rare earths have made the relationship less stable.",
+      "reason": "Checker phrase joins separate supported AP concepts."
+    },
+    {
+      "claim": "U.S.-China",
+      "kind": "name",
+      "example": "Today, the G20 puts the U.S.-China trade truce and chip restrictions back on a live calendar, Ohio State has a new Heisman winner, and lenders have a portal deadline tomorrow.",
+      "reason": "AP article concerns the bilateral relationship; hyphenated geographic framing is not an unsupported entity claim."
+    },
+    {
+      "claim": "White House",
+      "kind": "name",
+      "example": "Associated Press reporting says the White House set low expectations for Tuesday's talks, while chip controls, alleged espionage involving Nvidia, and China's leverage in rare earths have made the relationship less stable.",
+      "reason": "AP attributes the meeting expectations to the White House; direct curl fetch returned a short shell, while the article was reviewed in browser at cutoff."
+    },
+    {
+      "claim": "the G20",
+      "kind": "name",
+      "example": "Today, the G20 puts the U.S.-China trade truce and chip restrictions back on a live calendar, Ohio State has a new Heisman winner, and lenders have a portal deadline tomorrow.",
+      "reason": "AP article supports the G20 meeting and its timing."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

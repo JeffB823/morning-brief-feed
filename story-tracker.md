@@ -1,4 +1,4 @@
-# Story Tracker — updated 2026-12-12
+# Story Tracker — updated 2026-12-13
 
 Only active stories likely to move within five days.
 
@@ -25,3 +25,21 @@ Only active stories likely to move within five days.
 - Last takeaway: The immediate work is mapping, testing, and exception ownership; the update does not itself establish a borrower approval or all-party readiness.
 - Source: https://singlefamily.fanniemae.com/media/48431/display
 - Revisit trigger: Lender implementation notice, successful test case, vendor mapping update, FHA clarification, or January 1 production evidence.
+
+## U.S.–China trade-truce meeting
+- Last verified development: AP reported December 13 that Trump and Xi are expected to meet at the G20 while the current truce is set to expire January 10.
+- Last takeaway: Summit positioning is not a completed commercial-policy outcome; written trade, export-control, or licensing action is the decision point.
+- Source: https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab
+- Revisit trigger: Joint statement, extension, tariff, export-control, critical-minerals, or Taiwan-related action.
+
+## FHA LEAP restoration
+- Last verified development: FHA says scheduled LEAP maintenance will end at the start of business December 14.
+- Last takeaway: The immediate task is delayed-request reconciliation and queue ownership, not a change in borrower eligibility.
+- Source: https://www.hud.gov/program_offices/housing/sfh/FHA_info_messages
+- Revisit trigger: Restoration confirmation, incident notice, deadline impact, or lender implementation update.
+
+## Databricks Genie for Financial Services
+- Last verified development: Databricks made five finance context engines generally available December 10.
+- Last takeaway: Packaged definitions and benchmark questions create an evaluation starting point, but customer outcome evidence is absent.
+- Source: https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services
+- Revisit trigger: Named bank deployment, accuracy and correction metric, exception analysis, independent test, or audit finding.
