@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 31.9
+    },
+    {
+      "title": "G20 and China",
+      "start": 31.9,
+      "end": 163.575
+    },
+    {
+      "title": "Ohio State honor",
+      "start": 163.575,
+      "end": 257.825
+    },
+    {
+      "title": "Columbus church decision",
+      "start": 257.825,
+      "end": 348.95
+    },
+    {
+      "title": "Home lending",
+      "start": 348.95,
+      "end": 479.875
+    },
+    {
+      "title": "AI in Banking",
+      "start": 479.875,
+      "end": 620.5
+    },
+    {
+      "title": "Frontier AI",
+      "start": 620.5,
+      "end": 759.025
+    },
+    {
+      "title": "Markets and weather",
+      "start": 759.025,
+      "end": 785.5
+    },
+    {
+      "title": "Watch next",
+      "start": 785.5,
+      "end": 808.75
+    }
+  ]
+}
