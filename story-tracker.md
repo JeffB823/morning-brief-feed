@@ -1,30 +1,42 @@
-# Story Tracker — updated 2026-12-13
+# Story Tracker — updated 2026-12-14
 
 Only active stories likely to move within five days.
 
-## Farm bill Senate consideration
-- Last verified development: AP reported December 11 that the House passed a bipartisan farm bill and Senate leaders said they would consider it next week.
-- Last takeaway: The next operational event is Senate action on the House text; it is not yet an enacted agriculture or SNAP instruction.
-- Source: https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74
-- Revisit trigger: Senate floor action, amendment, final passage, presidential signature, or agency implementation guidance.
+## U.S.-Saudi nuclear agreement implementation
+- Last verified development: AP reported December 14 that the civilian nuclear agreement is scheduled to take effect Monday, but both governments must still exchange diplomatic notes saying implementation requirements are met.
+- Last takeaway: The effective date is a formal verification and contract trigger, not proof that wider Saudi-Israel normalization terms are settled.
+- Source: https://apnews.com/article/trump-saudi-arabia-houthis-abraham-accords-g20-7f1523cf68d6c746cd9815d9b2ac705c
+- Revisit trigger: Exchange of notes, official implementation delay, formal normalization action, or changed agreement condition.
 
-## Columbus apartment-delivery pipeline
-- Last verified development: Axios reported December 11 that the Columbus metro is expected to add 6,735 apartments in 2026, nearly 9% fewer than in 2025 and 25% below the 2024 peak.
-- Last takeaway: Regional leadership in deliveries can still coexist with less new rental supply competition; a metro estimate does not set an individual lease.
-- Source: https://www.axios.com/local/columbus/2026/12/11/apartment-construction-housing-shortage-2026
-- Revisit trigger: 2027 delivery forecast, permit/start data, vacancy update, material project cancellation, or local affordability action.
+## Northwest China earthquake response
+- Last verified development: AP reported December 14 that at least 61 people were killed after a strong earthquake in northwest China and rescuers were working in freezing conditions.
+- Last takeaway: First casualty and magnitude reports are not a final impact assessment; rescue access, shelter, medical capacity, and damage data drive the response.
+- Source: https://apnews.com/article/17c515ea2df9f7b137cbeb358d00471f
+- Revisit trigger: Official casualty, damage, access, shelter, or logistics update with material operational consequences.
 
-## Bastion AI compliance operations
-- Last verified development: Bastion and Capgemini announced December 9 a human-plus-agent model for enterprise onboarding, customer support, and compliance operations around regulated stablecoin accounts.
-- Last takeaway: The partnership names a workflow but provides no quality or efficiency baseline; treat it as an announced design, not a proven compliance outcome.
-- Source: https://www.capgemini.com/wp-content/uploads/2026/12/Capgemini-and-Bastion_new-agreement_.pdf
-- Revisit trigger: Named production metric, audit finding, independent assessment, customer disclosure, or regulator evidence.
+## Ohio measles-associated death
+- Last verified development: Ohio Department of Health posted December 13 that an Ohio resident died in the state’s first measles-associated death in decades.
+- Last takeaway: Verify vaccination information and follow official exposure notices; the release does not identify a public exposure location or establish individualized medical risk.
+- Source: https://odh.ohio.gov/media-center
+- Revisit trigger: County exposure notice, case update, vaccination guidance, or school and health-system instruction.
 
-## FHA DU credit-model cutover
-- Last verified development: Fannie Mae says DU for government loans updated FHA-related messages and error codes for submissions or resubmissions after the evening of December 11; related model messaging changes on January 1.
-- Last takeaway: The immediate work is mapping, testing, and exception ownership; the update does not itself establish a borrower approval or all-party readiness.
-- Source: https://singlefamily.fanniemae.com/media/48431/display
-- Revisit trigger: Lender implementation notice, successful test case, vendor mapping update, FHA clarification, or January 1 production evidence.
+## Fannie Mae distress-servicing credit scores
+- Last verified development: Fannie Mae’s December 9 letter immediately authorized VantageScore 4.0 alongside eligible Classic FICO scores for defined imminent-default, modification, short-sale, and Mortgage Release evaluations; applicable reporting is mandatory February 1.
+- Last takeaway: The near-term work is score-model documentation, joint-borrower consistency, and system mapping—not a blanket borrower-eligibility promise.
+- Source: https://singlefamily.fanniemae.com/media/48521/display
+- Revisit trigger: Implementation material, vendor test result, servicing exception, or February reporting cutover.
+
+## Kuwait International Bank AI rollout
+- Last verified development: KIB announced December 13 that the Central Bank of Kuwait approved deployment of Microsoft 365 Copilot, Copilot Chat, and Microsoft Foundry on Azure.
+- Last takeaway: Regulatory review and named tasks show rollout readiness, but no accuracy, correction, or productivity baseline establishes a bank outcome.
+- Source: https://www.zawya.com/en/press-release/companies-news/kib-receives-central-bank-of-kuwait-approval-to-implement-three-advanced-ai-solutions-from-microsoft-2940718
+- Revisit trigger: Training completion, task-level metrics, independent assessment, audit finding, or incident disclosure.
+
+## Anthropic embedded-evaluator proposal
+- Last verified development: Anthropic’s roadmap sets December 15 for a policy proposal on embedded third-party evaluators.
+- Last takeaway: A target date is not safety evidence; practical value turns on evaluator access, independence, scope, and how disagreements are resolved.
+- Source: https://www.anthropic.com/responsible-scaling-policy/roadmap
+- Revisit trigger: Published proposal, evaluator-access terms, independence protections, or a binding external policy response.
 
 ## U.S.–China trade-truce meeting
 - Last verified development: AP reported December 13 that Trump and Xi are expected to meet at the G20 while the current truce is set to expire January 10.
@@ -32,14 +44,3 @@ Only active stories likely to move within five days.
 - Source: https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab
 - Revisit trigger: Joint statement, extension, tariff, export-control, critical-minerals, or Taiwan-related action.
 
-## FHA LEAP restoration
-- Last verified development: FHA says scheduled LEAP maintenance will end at the start of business December 14.
-- Last takeaway: The immediate task is delayed-request reconciliation and queue ownership, not a change in borrower eligibility.
-- Source: https://www.hud.gov/program_offices/housing/sfh/FHA_info_messages
-- Revisit trigger: Restoration confirmation, incident notice, deadline impact, or lender implementation update.
-
-## Databricks Genie for Financial Services
-- Last verified development: Databricks made five finance context engines generally available December 10.
-- Last takeaway: Packaged definitions and benchmark questions create an evaluation starting point, but customer outcome evidence is absent.
-- Source: https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services
-- Revisit trigger: Named bank deployment, accuracy and correction metric, exception analysis, independent test, or audit finding.

@@ -1,0 +1,252 @@
+{
+  "script": "2026-12-14_morning-brief-script.md",
+  "script_sha256": "5de4e7e5ba5cf6bc4f1bdb1320bfabc39fdbb363673dc2a2d25752389b0d0412",
+  "checked_at": "2026-12-14T00:49:40-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.zawya.com/en/press-release/companies-news/kib-receives-central-bank-of-kuwait-approval-to-implement-three-advanced-ai-solutions-from-microsoft-2940718",
+      "characters": 11325
+    },
+    {
+      "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "characters": 29909
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9839&lon=-82.9849",
+      "characters": 4531
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/trump-saudi-arabia-houthis-abraham-accords-g20-7f1523cf68d6c746cd9815d9b2ac705c",
+      "error": "page body was only 16 characters",
+      "reason": "AP's curl endpoint returned a short shell; the full article was opened and reviewed in-browser at the editorial cutoff."
+    },
+    {
+      "url": "https://apnews.com/article/17c515ea2df9f7b137cbeb358d00471f",
+      "error": "page body was only 16 characters",
+      "reason": "AP's curl endpoint returned a short shell; the full article was opened and reviewed in-browser at the editorial cutoff."
+    },
+    {
+      "url": "https://odh.ohio.gov/media-center",
+      "error": "page body was only 111 characters",
+      "reason": "The Ohio Department of Health media index returned a short shell to curl; the December 13 release headline was reviewed in-browser at cutoff."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/media/48521/display",
+      "error": "page body was only 16 characters",
+      "reason": "Fannie Mae's PDF endpoint returned a short curl shell; the lender letter was opened and reviewed in-browser, including its effective date and February reporting note."
+    }
+  ],
+  "claims_checked": 50,
+  "claims_supported": 16,
+  "claims_excepted": [
+    {
+      "claim": "202",
+      "kind": "number",
+      "example": "AP reported more than 900 people, 202 vehicles, and 26 dogs were being sent toward the area.",
+      "reason": "AP's browser-reviewed China earthquake report states 202 vehicles were sent with the response; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "26",
+      "kind": "number",
+      "example": "AP reported more than 900 people, 202 vehicles, and 26 dogs were being sent toward the area.",
+      "reason": "AP's browser-reviewed China earthquake report states 26 dogs were sent with the response; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "4.0",
+      "kind": "number",
+      "example": "Fannie Mae's December ninth lender letter immediately authorizes servicers to use VantageScore 4.0 alongside eligible Classic FICO scores for certain imminent-default evaluations, conventional loan modifications, short sales, and Mortgage Releases.",
+      "reason": "Fannie Mae's browser-reviewed lender letter identifies VantageScore 4.0; the PDF curl endpoint was unavailable."
+    },
+    {
+      "claim": "5.4",
+      "kind": "number",
+      "example": "Geological Survey put it at 5.4.",
+      "reason": "AP's browser-reviewed report attributes magnitude 5.4 to the U.S. Geological Survey; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "5.8",
+      "kind": "number",
+      "example": "Chinese authorities called it magnitude 5.8; the U.S.",
+      "reason": "AP's browser-reviewed report attributes magnitude 5.8 to Chinese state media; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "61",
+      "kind": "number",
+      "example": "AP reports at least 61 people killed as rescuers searched in freezing temperatures.",
+      "reason": "AP's browser-reviewed report gives the at-least-61 death count; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "620",
+      "kind": "number",
+      "example": "The eligibility threshold of 620 remains in place for the cited evaluations; adding a model does not erase that criterion.",
+      "reason": "Fannie Mae's browser-reviewed lender letter retains the 620 threshold for the specified evaluations; the PDF curl endpoint was unavailable."
+    },
+    {
+      "claim": "900",
+      "kind": "number",
+      "example": "AP reported more than 900 people, 202 vehicles, and 26 dogs were being sent toward the area.",
+      "reason": "AP's browser-reviewed China earthquake report states more than 900 responders were sent; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "What does a health announcement this serious ask of a Central Ohio household this morning?",
+      "reason": "Geographic framing for the locally relevant Ohio Department of Health release, not a separate factual assertion."
+    },
+    {
+      "claim": "China",
+      "kind": "name",
+      "example": "A separate overnight development is a strong earthquake in northwest China.",
+      "reason": "AP's browser-reviewed report identifies northwest China; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "China and Ohio",
+      "kind": "name",
+      "example": "Today, a Saudi nuclear agreement reaches its implementation date without a settled normalization bargain, responders search earthquake rubble in northwest China, and Ohio records a consequential measles death.",
+      "reason": "The phrase joins two independently sourced geographic references rather than stating a combined factual claim."
+    },
+    {
+      "claim": "China-risk",
+      "kind": "name",
+      "example": "Businesses with people, suppliers, or logistics in the region should confirm location-specific exposure rather than treat a China-risk headline as proof of disruption everywhere.",
+      "reason": "Analytical shorthand for location-specific continuity exposure, not a named entity or unsourced factual assertion."
+    },
+    {
+      "claim": "Classic FICO",
+      "kind": "name",
+      "example": "Fannie Mae's December ninth lender letter immediately authorizes servicers to use VantageScore 4.0 alongside eligible Classic FICO scores for certain imminent-default evaluations, conventional loan modifications, short sales, and Mortgage Releases.",
+      "reason": "Fannie Mae's browser-reviewed lender letter names eligible Classic FICO scores; the PDF curl endpoint was unavailable."
+    },
+    {
+      "claim": "Fannie",
+      "kind": "name",
+      "example": "Fannie says each borrower needs a score, multiple borrowers must use the same model, and the loan's representative score is the lowest among borrowers.",
+      "reason": "The cited browser-reviewed Fannie Mae lender letter supports the named policy and process."
+    },
+    {
+      "claim": "Fannie Mae December",
+      "kind": "name",
+      "example": "Fannie Mae's December ninth lender letter immediately authorizes servicers to use VantageScore 4.0 alongside eligible Classic FICO scores for certain imminent-default evaluations, conventional loan modifications, short sales, and Mortgage Releases.",
+      "reason": "The cited browser-reviewed December 9 Fannie Mae lender letter supports the named policy and date."
+    },
+    {
+      "claim": "G20",
+      "kind": "name",
+      "example": "The crown prince also skipped the G20 amid the Houthi conflict, sending his brother instead.",
+      "reason": "AP's browser-reviewed article identifies the G20 context; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Geological Survey",
+      "kind": "name",
+      "example": "Geological Survey put it at 5.4.",
+      "reason": "AP's browser-reviewed report attributes the alternative magnitude to the U.S. Geological Survey; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Houthi",
+      "kind": "name",
+      "example": "The crown prince also skipped the G20 amid the Houthi conflict, sending his brother instead.",
+      "reason": "AP's browser-reviewed article reports the Houthi conflict context; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Houthis",
+      "kind": "name",
+      "example": "It does not answer every question around Saudi-Israel relations, the conflict with the Houthis, or the economics of projects that might someday follow.",
+      "reason": "AP's browser-reviewed article reports the Houthi conflict context; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Israel",
+      "kind": "name",
+      "example": "President Trump again urged Saudi Arabia to normalize relations with Israel during a Sunday meeting with Saudi Defense Minister Khalid bin Salman, yet he did not repeat an earlier White House warning that the nuclear agreement would be held up without that step.",
+      "reason": "AP's browser-reviewed article reports the normalization discussion with Israel; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Mortgage Releases",
+      "kind": "name",
+      "example": "Fannie Mae's December ninth lender letter immediately authorizes servicers to use VantageScore 4.0 alongside eligible Classic FICO scores for certain imminent-default evaluations, conventional loan modifications, short sales, and Mortgage Releases.",
+      "reason": "Fannie Mae's browser-reviewed lender letter names Mortgage Release evaluations; the PDF curl endpoint was unavailable."
+    },
+    {
+      "claim": "Nationally the U.S.-Saudi",
+      "kind": "name",
+      "example": "Nationally, the U.S.-Saudi civilian nuclear agreement is scheduled to take effect today, but AP reports both governments still must exchange diplomatic notes saying they have met the requirements to implement it.",
+      "reason": "AP's browser-reviewed article supports the U.S.-Saudi agreement\u2019s implementation requirements; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Ohio",
+      "kind": "name",
+      "example": "In Ohio, the Department of Health posted Saturday that an Ohio resident has died in the state's first measles-associated death in decades.",
+      "reason": "The Ohio Department of Health December 13 media release was reviewed in-browser; its media index returned a short curl shell."
+    },
+    {
+      "claim": "Ohio the Department of Health",
+      "kind": "name",
+      "example": "In Ohio, the Department of Health posted Saturday that an Ohio resident has died in the state's first measles-associated death in decades.",
+      "reason": "The Ohio Department of Health December 13 media release was reviewed in-browser; its media index returned a short curl shell."
+    },
+    {
+      "claim": "Palestinian",
+      "kind": "name",
+      "example": "Saudi Arabia has said it wants a clear path to Palestinian statehood before normalizing relations, while AP reports Israel's leaders oppose that outcome.",
+      "reason": "AP's browser-reviewed article reports Saudi Arabia's statehood condition; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "President Trump again urged Saudi Arabia to normalize relations with Israel during a Sunday meeting with Saudi Defense Minister Khalid bin Salman, yet he did not repeat an earlier White House warning that the nuclear agreement would be held up without that step.",
+      "reason": "AP's browser-reviewed article identifies President Trump and the Sunday meeting; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Salman",
+      "kind": "name",
+      "example": "President Trump again urged Saudi Arabia to normalize relations with Israel during a Sunday meeting with Saudi Defense Minister Khalid bin Salman, yet he did not repeat an earlier White House warning that the nuclear agreement would be held up without that step.",
+      "reason": "AP's browser-reviewed article identifies Khalid bin Salman; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Saudi Defense Minister Khalid",
+      "kind": "name",
+      "example": "President Trump again urged Saudi Arabia to normalize relations with Israel during a Sunday meeting with Saudi Defense Minister Khalid bin Salman, yet he did not repeat an earlier White House warning that the nuclear agreement would be held up without that step.",
+      "reason": "AP's browser-reviewed article identifies Khalid bin Salman as Saudi defense minister; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "Saudi-Israel",
+      "kind": "name",
+      "example": "It does not answer every question around Saudi-Israel relations, the conflict with the Houthis, or the economics of projects that might someday follow.",
+      "reason": "Analytical compound referring to the sourced normalization question, not a separate entity claim."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "The agreement was signed in July and cleared a Senate attempt to block it last week; today is when implementation either gains the required formal notes or remains incomplete.",
+      "reason": "AP's browser-reviewed article reports the Senate vote context; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "U.S",
+      "kind": "name",
+      "example": "Chinese authorities called it magnitude 5.8; the U.S.",
+      "reason": "AP's browser-reviewed report attributes the magnitude to the U.S. Geological Survey; its curl endpoint was unavailable."
+    },
+    {
+      "claim": "VantageScore",
+      "kind": "name",
+      "example": "Fannie Mae's December ninth lender letter immediately authorizes servicers to use VantageScore 4.0 alongside eligible Classic FICO scores for certain imminent-default evaluations, conventional loan modifications, short sales, and Mortgage Releases.",
+      "reason": "Fannie Mae's browser-reviewed lender letter names VantageScore 4.0; the PDF curl endpoint was unavailable."
+    },
+    {
+      "claim": "Washington and Riyadh",
+      "kind": "name",
+      "example": "Three things to watch: whether Washington and Riyadh exchange the notes required to implement the nuclear agreement; Ohio or local health authorities' next exposure or case guidance; and Anthropic's December fifteenth proposal specifying evaluator access and independence.",
+      "reason": "Place-name shorthand for the two governments described in the browser-reviewed AP article."
+    },
+    {
+      "claim": "White House",
+      "kind": "name",
+      "example": "President Trump again urged Saudi Arabia to normalize relations with Israel during a Sunday meeting with Saudi Defense Minister Khalid bin Salman, yet he did not repeat an earlier White House warning that the nuclear agreement would be held up without that step.",
+      "reason": "AP's browser-reviewed article reports the earlier White House warning; its curl endpoint was unavailable."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
