@@ -9,42 +9,42 @@
     {
       "title": "Saudi deadline",
       "start": 35.875,
-      "end": 171.0
+      "end": 151.225
     },
     {
       "title": "China quake response",
-      "start": 171.0,
-      "end": 266.45
+      "start": 151.225,
+      "end": 226.675
     },
     {
       "title": "Ohio measles response",
-      "start": 266.45,
-      "end": 362.875
+      "start": 226.675,
+      "end": 302.375
     },
     {
       "title": "Home lending",
-      "start": 362.875,
-      "end": 507.2
+      "start": 302.375,
+      "end": 446.7
     },
     {
       "title": "AI in Banking",
-      "start": 507.2,
-      "end": 650.425
+      "start": 446.7,
+      "end": 586.975
     },
     {
       "title": "Frontier AI",
-      "start": 650.425,
-      "end": 788.025
+      "start": 586.975,
+      "end": 724.575
     },
     {
       "title": "Markets and weather",
-      "start": 788.025,
-      "end": 825.15
+      "start": 724.575,
+      "end": 752.325
     },
     {
       "title": "Watch next",
-      "start": 825.15,
-      "end": 847.0
+      "start": 752.325,
+      "end": 774.175
     }
   ]
 }
