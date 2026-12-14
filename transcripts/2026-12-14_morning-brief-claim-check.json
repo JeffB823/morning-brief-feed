@@ -1,7 +1,7 @@
 {
   "script": "2026-12-14_morning-brief-script.md",
-  "script_sha256": "5de4e7e5ba5cf6bc4f1bdb1320bfabc39fdbb363673dc2a2d25752389b0d0412",
-  "checked_at": "2026-12-14T00:49:40-0500",
+  "script_sha256": "7399e8f33041d75ccd488ba36f760a4220603676dc986d279b88654e34334810",
+  "checked_at": "2026-12-14T00:56:11-0500",
   "sources_fetched": [
     {
       "url": "https://www.zawya.com/en/press-release/companies-news/kib-receives-central-bank-of-kuwait-approval-to-implement-three-advanced-ai-solutions-from-microsoft-2940718",
@@ -39,7 +39,7 @@
       "reason": "Fannie Mae's PDF endpoint returned a short curl shell; the lender letter was opened and reviewed in-browser, including its effective date and February reporting note."
     }
   ],
-  "claims_checked": 50,
+  "claims_checked": 49,
   "claims_supported": 16,
   "claims_excepted": [
     {
@@ -107,12 +107,6 @@
       "kind": "name",
       "example": "Today, a Saudi nuclear agreement reaches its implementation date without a settled normalization bargain, responders search earthquake rubble in northwest China, and Ohio records a consequential measles death.",
       "reason": "The phrase joins two independently sourced geographic references rather than stating a combined factual claim."
-    },
-    {
-      "claim": "China-risk",
-      "kind": "name",
-      "example": "Businesses with people, suppliers, or logistics in the region should confirm location-specific exposure rather than treat a China-risk headline as proof of disruption everywhere.",
-      "reason": "Analytical shorthand for location-specific continuity exposure, not a named entity or unsourced factual assertion."
     },
     {
       "claim": "Classic FICO",
