@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 35.875
+    },
+    {
+      "title": "Saudi deadline",
+      "start": 35.875,
+      "end": 171.0
+    },
+    {
+      "title": "China quake response",
+      "start": 171.0,
+      "end": 266.45
+    },
+    {
+      "title": "Ohio measles response",
+      "start": 266.45,
+      "end": 362.875
+    },
+    {
+      "title": "Home lending",
+      "start": 362.875,
+      "end": 507.2
+    },
+    {
+      "title": "AI in Banking",
+      "start": 507.2,
+      "end": 650.425
+    },
+    {
+      "title": "Frontier AI",
+      "start": 650.425,
+      "end": 788.025
+    },
+    {
+      "title": "Markets and weather",
+      "start": 788.025,
+      "end": 825.15
+    },
+    {
+      "title": "Watch next",
+      "start": 825.15,
+      "end": 847.0
+    }
+  ]
+}
