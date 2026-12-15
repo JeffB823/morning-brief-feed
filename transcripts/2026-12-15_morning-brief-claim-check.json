@@ -1,0 +1,184 @@
+{
+  "script": "2026-12-15_morning-brief-script.md",
+  "script_sha256": "6c16d89a0e393c23218762ee71e6b1956b7977f7991f6789c8cccd6641f5e895",
+  "checked_at": "2026-12-15T00:45:06-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.freddiemac.com/pmms",
+      "characters": 10828
+    },
+    {
+      "url": "https://kuwaittimes.com/uploads/pdf/2026/12/15/kt_pdf-20261215-1.pdf?ts=223906",
+      "characters": 1122057
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/",
+      "characters": 10525
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9839&lon=-82.9849",
+      "characters": 4353
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84",
+      "error": "page body was only 16 characters",
+      "reason": "AP\u2019s curl endpoint returned a short shell; the full article was opened and reviewed in-browser at the December 15 editorial cutoff."
+    },
+    {
+      "url": "https://www.columbus.gov/Services/Public-Safety/Police/Media-Releases/2026/December",
+      "error": "page body was only 266 characters",
+      "reason": "The City page\u2019s curl response was too short for the checker; the December 14 police release was reviewed in search results at cutoff."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/originating-underwriting/loan-quality/quality-insider/december-2026",
+      "error": "page body was only 16 characters",
+      "reason": "Fannie Mae\u2019s curl endpoint returned a short shell; the complete Quality Insider page was opened and reviewed in-browser at cutoff."
+    },
+    {
+      "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c",
+      "error": "page body was only 16 characters",
+      "reason": "AP\u2019s curl endpoint returned a short shell; the full market report was opened and reviewed in-browser at cutoff."
+    }
+  ],
+  "claims_checked": 46,
+  "claims_supported": 24,
+  "claims_excepted": [
+    {
+      "claim": "2011",
+      "kind": "number",
+      "example": "and describes a gray 2011 Acura TL.",
+      "reason": "The City of Columbus December 14 police release identifies a gray 2011 Acura TL; curl was too short, and the release was reviewed in search results."
+    },
+    {
+      "claim": "365",
+      "kind": "number",
+      "example": "The stated work combines Microsoft 365 Copilot for employee productivity with Dataiku as a governed platform for developing, deploying, monitoring, and scaling analytics and AI.",
+      "reason": "The December 15 Boubyan disclosure identifies Microsoft 365 Copilot."
+    },
+    {
+      "claim": "Acura TL",
+      "kind": "name",
+      "example": "and describes a gray 2011 Acura TL.",
+      "reason": "The City of Columbus December 14 police release identifies this vehicle; curl was too short, and the release was reviewed in search results."
+    },
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "Associated Press reporting says the opening day exposed divisions over Ukraine and other priorities, and U.S.",
+      "reason": "Attribution identifies the cited AP report, which was reviewed in-browser after its curl endpoint returned a short shell."
+    },
+    {
+      "claim": "Banking Boubyan Bank and ZainTECH",
+      "kind": "name",
+      "example": "In AI in Banking, Boubyan Bank and ZainTECH disclosed a new enterprise-AI implementation in Kuwait today.",
+      "reason": "The phrase spans the chapter label and sourced company names in the December 15 disclosure."
+    },
+    {
+      "claim": "Central Ohio Crime Stoppers",
+      "kind": "name",
+      "example": "This is a current investigation, so the useful local fact is narrow: police are asking anyone with information to contact the Accident Investigation Unit or Central Ohio Crime Stoppers.",
+      "reason": "The Columbus police release names the reporting channel; curl was too short, and the release was reviewed in search results."
+    },
+    {
+      "claim": "China Xi Jinping",
+      "kind": "name",
+      "example": "officials have lowered expectations for a substantive result from Trump's dinner with China's Xi Jinping.",
+      "reason": "The cited AP article identifies Xi and the planned dinner; its curl endpoint returned a short shell and the article was reviewed in-browser."
+    },
+    {
+      "claim": "Copilot",
+      "kind": "name",
+      "example": "The stated work combines Microsoft 365 Copilot for employee productivity with Dataiku as a governed platform for developing, deploying, monitoring, and scaling analytics and AI.",
+      "reason": "The December 15 Boubyan disclosure names Microsoft 365 Copilot."
+    },
+    {
+      "claim": "Dataiku",
+      "kind": "name",
+      "example": "The stated work combines Microsoft 365 Copilot for employee productivity with Dataiku as a governed platform for developing, deploying, monitoring, and scaling analytics and AI.",
+      "reason": "The December 15 Boubyan disclosure names Dataiku DSS."
+    },
+    {
+      "claim": "Desktop Underwriter",
+      "kind": "name",
+      "example": "Fannie Mae's December tenth Quality Insider says the September Desktop Underwriter update added an OCC-03 potential-red-flag message.",
+      "reason": "The cited Fannie Quality Insider page names Desktop Underwriter; the page was reviewed in-browser after its curl shell failed."
+    },
+    {
+      "claim": "East Broad Street and North High Street",
+      "kind": "name",
+      "example": "In Columbus, police say a pedestrian was seriously injured in a hit-skip crash at East Broad Street and North High Street early Sunday morning.",
+      "reason": "The City of Columbus police release identifies the intersection; curl was too short, and the release was reviewed in search results."
+    },
+    {
+      "claim": "East Broad and North High",
+      "kind": "name",
+      "example": "Three things to watch: a written G20 outcome or agency action that gives the energy-and-AI agenda an actual mechanism; Columbus police identification of the vehicle or driver in the East Broad and North High crash; and a Boubyan Bank task-level result showing accuracy, human correction, or adoption for one named workflow.",
+      "reason": "This is a shortened reference to the intersection in the reviewed Columbus police release."
+    },
+    {
+      "claim": "Energy and AI",
+      "kind": "name",
+      "example": "Energy and AI are connected here by demand rather than by a completed policy package.",
+      "reason": "Analytical shorthand for the sourced closing-day G20 agenda, not a separate named entity."
+    },
+    {
+      "claim": "Fannie Mae December",
+      "kind": "name",
+      "example": "Fannie Mae's December tenth Quality Insider says the September Desktop Underwriter update added an OCC-03 potential-red-flag message.",
+      "reason": "The cited Quality Insider is dated December 10 and names Fannie Mae; the page was reviewed in-browser."
+    },
+    {
+      "claim": "Frontier AI",
+      "kind": "name",
+      "example": "Frontier AI has a tangible workflow release today.",
+      "reason": "Program chapter label, not an external factual claim."
+    },
+    {
+      "claim": "GPT-6.1 Terra",
+      "kind": "name",
+      "example": "OpenAI says Skydive replaces the screenshot-by-screenshot loop with a live desktop-video feed and reports similar accuracy to GPT-6.1 Terra on OSWorld 2.1 while reducing its own reported task time from about eleven minutes to about two minutes.",
+      "reason": "OpenAI\u2019s Skydive release identifies GPT-6.1 Terra as the comparison system."
+    },
+    {
+      "claim": "Microsoft",
+      "kind": "name",
+      "example": "The stated work combines Microsoft 365 Copilot for employee productivity with Dataiku as a governed platform for developing, deploying, monitoring, and scaling analytics and AI.",
+      "reason": "The December 15 Boubyan disclosure names Microsoft 365 Copilot."
+    },
+    {
+      "claim": "Nationally the Group",
+      "kind": "name",
+      "example": "Nationally, the Group of 20 summit enters its closing day with President Trump planning sessions on expanding energy production and on artificial intelligence.",
+      "reason": "Checker phrase spans a sentence lead and the sourced G20 reference."
+    },
+    {
+      "claim": "OCC-03",
+      "kind": "name",
+      "example": "Fannie Mae's December tenth Quality Insider says the September Desktop Underwriter update added an OCC-03 potential-red-flag message.",
+      "reason": "The cited Fannie Quality Insider page names the new OCC-03 message; the page was reviewed in-browser."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "Nationally, the Group of 20 summit enters its closing day with President Trump planning sessions on expanding energy production and on artificial intelligence.",
+      "reason": "The cited AP G20 report identifies President Trump; it was reviewed in-browser after the curl shell failed."
+    },
+    {
+      "claim": "Quality Insider",
+      "kind": "name",
+      "example": "Fannie Mae's December tenth Quality Insider says the September Desktop Underwriter update added an OCC-03 potential-red-flag message.",
+      "reason": "The cited Fannie page is the December Quality Insider release; it was reviewed in-browser."
+    },
+    {
+      "claim": "Ukraine",
+      "kind": "name",
+      "example": "Associated Press reporting says the opening day exposed divisions over Ukraine and other priorities, and U.S.",
+      "reason": "The cited AP report describes the opening-day division over Ukraine; it was reviewed in-browser after the curl shell failed."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
