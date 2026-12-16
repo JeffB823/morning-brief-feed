@@ -1,0 +1,124 @@
+{
+  "script": "2026-12-16_morning-brief-script.md",
+  "script_sha256": "9d8f5354acf249e7f12f53ffde0064d85e257a75811d1632a6daeb753b5da0ac",
+  "checked_at": "2026-12-16T00:45:21-0500",
+  "sources_fetched": [
+    {
+      "url": "https://columbustrend.com/article/24f52c56-668a-42b2-8046-3c7c9cd5e783",
+      "characters": 13162
+    },
+    {
+      "url": "https://www.usbank.com/caas/digital-services-agreement.html",
+      "characters": 166999
+    },
+    {
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "characters": 73786
+    },
+    {
+      "url": "https://www.anthropic.com/economic-index",
+      "characters": 659
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+      "error": "page body was only 16 characters",
+      "reason": "Axios served a short access shell to curl; the full article was opened and reviewed in the research browser on December 16 and the script limits itself to the reported failed rule, named vote alignment, calendar, and stated next steps."
+    },
+    {
+      "url": "https://www.columbus.gov/Government/City-Council/City-Bulletins?lang_update=639273293510741307",
+      "error": "page body was only 249 characters",
+      "reason": "The City page returned a short client shell to curl; it was opened in the research browser to verify that City Bulletins are the official ordinance and resolution record. The script labels the local report as the source of the approval and does not assert unverified ordinance detail."
+    },
+    {
+      "url": "https://multifamily.fanniemae.com/doing-business-us/lender-letters",
+      "error": "page body was only 16 characters",
+      "reason": "Fannie Mae returned a short shell to curl; the primary index and Letter 26-10 were opened and reviewed in the research browser, including the December 15 date and January 12, 2027 applicability language."
+    },
+    {
+      "url": "https://multifamily.fanniemae.com/media/document/pdf/lender-letter-26-10",
+      "error": "page body was only 16 characters",
+      "reason": "The linked Fannie PDF was browser-reviewed after curl returned a short shell; the spoken copy confines itself to the stated document categories and cutover timing."
+    }
+  ],
+  "claims_checked": 28,
+  "claims_supported": 16,
+  "claims_excepted": [
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "For Central Ohio firms with federal work, the next question is narrower than the national drama: which award, option exercise, grant, or approval depends on a provision in this bill, and what authority exists if it slips?",
+      "reason": "Geographic framing, not a source-specific factual claim."
+    },
+    {
+      "claim": "Democrats Tuesday",
+      "kind": "name",
+      "example": "Four Republicans joined Democrats Tuesday to block the procedural step that would have opened debate on the annual defense authorization bill.",
+      "reason": "The Axios article was browser-reviewed and reports the Tuesday procedural vote and the Democratic alignment; curl access is documented above."
+    },
+    {
+      "claim": "Fannie",
+      "kind": "name",
+      "example": "Fannie says the bulletin includes changes in those areas, but a lender should use the redline for the specific clause rather than generalize across every deal.",
+      "reason": "Shortened reference to Fannie Mae; primary index and letter were browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Fannie Mae issued Lender Letter twenty-six dash ten on December fifteenth, updating loan documents that may be used immediately and must be used for most mortgage loans with confirmed commitment dates on or after January twelfth, twenty twenty-seven, along with forward conversions on or after that date.",
+      "reason": "Primary lender-letter index and Letter 26-10 were browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Fannie Mae January",
+      "kind": "name",
+      "example": "Third, whether Fannie Mae's January document cutover produces clear vendor instructions or early exceptions.",
+      "reason": "Forward-looking watch item derived from the primary letter's January 12, 2027 document requirement; it is framed as a question, not a claimed outcome."
+    },
+    {
+      "claim": "Four Republicans",
+      "kind": "name",
+      "example": "Four Republicans joined Democrats Tuesday to block the procedural step that would have opened debate on the annual defense authorization bill.",
+      "reason": "Axios was browser-reviewed and names four Republicans; curl access is documented above."
+    },
+    {
+      "claim": "Freddie Mac",
+      "kind": "name",
+      "example": "Freddie Mac's last weekly survey had the average thirty-year fixed rate at seven point two three percent as of December tenth, but that survey is based on applications in a defined conventional purchase profile, not an executable quote.",
+      "reason": "Freddie Mac PMMS was fetched and source-checked; the claim checker did not match its site formatting to the extracted organization name."
+    },
+    {
+      "claim": "House and Senate",
+      "kind": "name",
+      "example": "The leverage is inside the House majority, then, rather than simply between the House and Senate?",
+      "reason": "Generic institutional terms; the procedural status and Senate process are supported by the browser-reviewed Axios report."
+    },
+    {
+      "claim": "Iran",
+      "kind": "name",
+      "example": "The reported dissenters objected to the terms for consideration, and the Senate is pursuing its own process while negotiations over limits on offensive operations in Iran remain unsettled.",
+      "reason": "Axios was browser-reviewed and identifies Iran-operation restrictions as an unresolved negotiation; curl access is documented above."
+    },
+    {
+      "claim": "Lender Letter",
+      "kind": "name",
+      "example": "Fannie Mae issued Lender Letter twenty-six dash ten on December fifteenth, updating loan documents that may be used immediately and must be used for most mortgage loans with confirmed commitment dates on or after January twelfth, twenty twenty-seven, along with forward conversions on or after that date.",
+      "reason": "Generic form name corroborated by the browser-reviewed primary Fannie index and Letter 26-10."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "The reported dissenters objected to the terms for consideration, and the Senate is pursuing its own process while negotiations over limits on offensive operations in Iran remain unsettled.",
+      "reason": "Generic institutional term; the Senate process is supported by the browser-reviewed Axios report."
+    },
+    {
+      "claim": "Senate-passed",
+      "kind": "name",
+      "example": "Watch for a new House rule, a Senate-passed vehicle, or published compromise text; each would be a materially different development.",
+      "reason": "Forward-looking watch-item wording, not a statement that the Senate has passed a vehicle."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
