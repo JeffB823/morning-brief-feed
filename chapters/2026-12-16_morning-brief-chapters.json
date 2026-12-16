@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 33.375
+    },
+    {
+      "title": "Defense bill impasse",
+      "start": 33.375,
+      "end": 167.15
+    },
+    {
+      "title": "Columbus zoning update",
+      "start": 167.15,
+      "end": 292.225
+    },
+    {
+      "title": "Home lending",
+      "start": 292.225,
+      "end": 446.275
+    },
+    {
+      "title": "AI in Banking",
+      "start": 446.275,
+      "end": 579.05
+    },
+    {
+      "title": "Frontier AI",
+      "start": 579.05,
+      "end": 720.25
+    },
+    {
+      "title": "Markets and weather",
+      "start": 720.25,
+      "end": 784.45
+    }
+  ]
+}
