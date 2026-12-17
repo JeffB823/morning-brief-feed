@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.4
+    },
+    {
+      "title": "State AI lawsuit",
+      "start": 34.4,
+      "end": 220.45
+    },
+    {
+      "title": "Columbus airport support",
+      "start": 220.45,
+      "end": 318.925
+    },
+    {
+      "title": "Home lending",
+      "start": 318.925,
+      "end": 474.875
+    },
+    {
+      "title": "AI in Banking",
+      "start": 474.875,
+      "end": 616.95
+    },
+    {
+      "title": "Frontier AI",
+      "start": 616.95,
+      "end": 742.85
+    },
+    {
+      "title": "Markets and weather",
+      "start": 742.85,
+      "end": 794.75
+    },
+    {
+      "title": "Watch next",
+      "start": 794.75,
+      "end": 816.5
+    }
+  ]
+}
