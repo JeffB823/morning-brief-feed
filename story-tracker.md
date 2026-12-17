@@ -1,35 +1,35 @@
-# Story Tracker — updated 2026-12-16
+# Story Tracker — updated 2026-12-17
 
 Only active stories likely to move within five days.
 
-## Defense authorization bill impasse
-- Last verified development: Axios reported December 15 that four House Republicans joined Democrats to defeat the rule for the annual defense authorization bill, the second failed rule vote in two weeks.
-- Last takeaway: The fresh risk is a compressed path to consideration; it does not establish an enacted bill, a program halt, or a shutdown.
-- Source: https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt
-- Revisit trigger: Successful House rule, Senate-passed vehicle, published compromise, or enacted text within five days.
+## State AI safeguards lawsuit
+- Last verified development: AP reported December 16 that four state attorneys general filed federal claims seeking independent assessment, incident reporting, and other safeguards for what they describe as high-risk AI models.
+- Last takeaway: The request is a litigation position rather than an effective new model-release rule; access and evaluator evidence are the near-term operational questions.
+- Source: https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252
+- Revisit trigger: Hearing, company response, preliminary-relief ruling, or settlement within five days.
 
-## Columbus Zone In Phase II
-- Last verified development: A December 15 local report says Council approved Zone In Phase II and a redraw of the Housing Community Reinvestment Area on December 14.
-- Last takeaway: The decision moves the work to final maps, transition rules, address-level incentive guidance, and early staff interpretation; it is not a completed housing project.
-- Source: https://columbustrend.com/article/24f52c56-668a-42b2-8046-3c7c9cd5e783
-- Revisit trigger: Posted ordinance, maps, effective date, implementation guide, appeal, or first material staff interpretation.
+## Lufthansa Columbus support
+- Last verified development: Axios reported December 16 that Council approved reduced, performance-linked support of $450,000 over three years for the planned Frankfurt route.
+- Last takeaway: The public accountability question is the agreement’s trigger and contingency exposure, not merely whether a flight was announced.
+- Source: https://www.axios.com/local/columbus/2026/12/16/council-cuts-lufthansa-funding-in-another-clash-with-ginther
+- Revisit trigger: Executed agreement, regional matching commitment, disclosed performance terms, or May route launch update.
 
-## Fannie Mae multifamily document cutover
-- Last verified development: Fannie Mae issued Lender Letter 26-10 December 15, updating loan documents required for defined multifamily commitments and forward conversions on or after January 12, 2027.
-- Last takeaway: Commitment-date classification and redline-based document control matter more than a generalized borrower or rate conclusion.
-- Source: https://multifamily.fanniemae.com/doing-business-us/lender-letters
-- Revisit trigger: Implementation guidance, vendor readiness notice, revised redline, or early exception before or just after the January cutover.
+## Fannie servicing-platform transition
+- Last verified development: Fannie Mae’s Dec. 16 lender letter clarifies daily reporting cutoffs and adds 2027 transitions for delinquency, forbearance, repayment-plan, and loan-data workflows.
+- Last takeaway: Timestamp reconciliation, event mapping, acknowledgement, and exception handling are the operational risk—not a new borrower eligibility rule.
+- Source: https://singlefamily.fanniemae.com/media/47661/display
+- Revisit trigger: Integration-testing milestone, formal implementation guide, revised effective date, or reported data-quality exception.
 
-## U.S. Bank external automated-tool terms
-- Last verified development: Current U.S. Bank Digital Services terms, retrieved December 15, define external automated tools and describe approved access, identification, additional authentication, blocking, and customer responsibility.
-- Last takeaway: A customer-agent boundary is a concrete control-design decision, but the disclosure has no deployment volume or outcome metric.
-- Source: https://www.usbank.com/caas/digital-services-agreement.html
-- Revisit trigger: Dated change, registration interface, product launch, incident, supervisory development, or measured customer outcome.
+## Origin Bank financial-crime AI
+- Last verified development: Vendor-reported Dec. 16 disclosure says Origin uses agentic enhanced-due-diligence and sanctions tools, with stated completion and detection metrics.
+- Last takeaway: The metrics are a vendor claim, so disposition quality, alert mix, false positives, human review, and filing quality remain the decision-grade test.
+- Source: https://www.bankingnewsai.com/banks/origin
+- Revisit trigger: Origin-owned disclosure, independent test, quality metric, exception result, or supervisory evidence.
 
-## Anthropic December Economic Index
-- Last verified development: Anthropic published its December 15 Economic Index report and data release, reporting industry-level productivity associations while saying AI is likely not the only cause and finding no visible unemployment or wage split by exposure.
-- Last takeaway: The analysis supports bounded local measurement, not a causal staffing or bank-productivity conclusion.
-- Source: https://www.anthropic.com/research/economic-index-december-2026-report
-- Revisit trigger: Independent replication, revised data, later labor or wage data, or a directly comparable financial-services task study.
+## OpenAI Skydive computer use
+- Last verified development: OpenAI announced Skydive Dec. 16 for macOS ChatGPT desktop users, with live desktop awareness and staged access.
+- Last takeaway: Provider benchmark speed does not establish reliable or authorized use in a sensitive workflow; task recovery and action authority are the decision gates.
+- Source: https://community.openai.com/c/announcements/6
+- Revisit trigger: Third-party task evaluation, access expansion, reliability disclosure, or documented incident.
 
 

@@ -1,0 +1,201 @@
+{
+  "script": "2026-12-17_morning-brief-script.md",
+  "script_sha256": "bb9cf60d515479c99ed64a82b8d10dbfaf232d6bd6f58457c500597731b54cd3",
+  "checked_at": "2026-12-17T00:48:34-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.bankingnewsai.com/banks/origin",
+      "characters": 29304
+    },
+    {
+      "url": "https://www.bankingnewsai.com/ai-aml",
+      "characters": 73374
+    },
+    {
+      "url": "https://community.openai.com/c/announcements/6",
+      "characters": 3879
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "characters": 253340
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+      "error": "page body was only 16 characters",
+      "reason": "AP's curl response was a short access shell; the full AP article was browser-reviewed on December 17. Spoken copy is limited to the named parties, requests, and attributed company responses."
+    },
+    {
+      "url": "https://apnews.com/article/ohio-state-legislature-ballots-missing-votes-dbbbad85378bcb0b9066e1df7e78ef59",
+      "error": "page body was only 16 characters",
+      "reason": "AP's curl response was a short access shell; the full article was browser-reviewed December 17. The script confines itself to the demand, ballot count, uncalled race, and stated Friday deadline."
+    },
+    {
+      "url": "https://www.axios.com/local/columbus/2026/12/16/council-cuts-lufthansa-funding-in-another-clash-with-ginther",
+      "error": "page body was only 16 characters",
+      "reason": "Axios\u2019s fetch body is short, but the full article was browser-reviewed; spoken detail is limited to the reported vote, structure, totals, and May start."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/media/47661/display",
+      "error": "page body was only 16 characters",
+      "reason": "Fannie\u2019s PDF answers a short curl shell; its complete text was browser-reviewed, including Dec. 16 date, cut-off, event list, and 2027 milestones."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/selling-and-servicing-guide-forms-and-communications",
+      "error": "page body was only 16 characters",
+      "reason": "Fannie\u2019s communications index answers a short curl shell; it was browser-reviewed and confirms the letter was posted Dec. 16."
+    }
+  ],
+  "claims_checked": 41,
+  "claims_supported": 17,
+  "claims_excepted": [
+    {
+      "claim": "Chinese AI",
+      "kind": "name",
+      "example": "Attorneys general from Rhode Island, Kentucky, New Hampshire, and New Mexico filed in federal court Wednesday against OpenAI, Meta, Anthropic, Google, SpaceX, and several Chinese AI companies.",
+      "reason": "AP browser-reviewed source identifies Chinese companies as defendants; wording is a compact category rather than a company name."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "Four states have taken frontier AI makers to court, Columbus has tied airport support to a route's performance, and Fannie Mae has set a new reporting clock for servicers.",
+      "reason": "Geographic framing supported by the Axios Columbus report."
+    },
+    {
+      "claim": "Columbus City Council",
+      "kind": "name",
+      "example": "In Columbus, City Council has changed the city's contribution for Lufthansa's planned Frankfurt service.",
+      "reason": "Axios browser-reviewed report identifies Council and its vote; its curl shell is documented above."
+    },
+    {
+      "claim": "Council",
+      "kind": "name",
+      "example": "Axios reports Council voted Monday, six to three, for one hundred fifty thousand dollars a year and four hundred fifty thousand dollars over three years, down from the one million dollars once proposed.",
+      "reason": "Short reference to Columbus City Council in browser-reviewed Axios report."
+    },
+    {
+      "claim": "Council President Shannon Hardin",
+      "kind": "name",
+      "example": "Council President Shannon Hardin described it as a minimum revenue guarantee tied to the flight's financial performance and agreement terms, rather than a cash grant.",
+      "reason": "Axios browser-reviewed report attributes the revenue-guarantee description to Hardin."
+    },
+    {
+      "claim": "Fannie",
+      "kind": "name",
+      "example": "Eastern so standardized loan-level events can reach Fannie by three a.m.",
+      "reason": "Short reference to Fannie Mae\u2019s browser-reviewed primary letter."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Four states have taken frontier AI makers to court, Columbus has tied airport support to a route's performance, and Fannie Mae has set a new reporting clock for servicers.",
+      "reason": "Primary PDF and communications index were opened and browser-reviewed; the name extraction is an abbreviation-matching limitation."
+    },
+    {
+      "claim": "Fannie Mae December",
+      "kind": "name",
+      "example": "Fannie Mae's December sixteenth lender letter advances its multiyear servicing-platform conversion.",
+      "reason": "Primary letter is dated Dec. 16; browser-reviewed PDF exception documented above."
+    },
+    {
+      "claim": "Frankfurt",
+      "kind": "name",
+      "example": "In Columbus, City Council has changed the city's contribution for Lufthansa's planned Frankfurt service.",
+      "reason": "Axios browser-reviewed report identifies the planned Columbus-to-Frankfurt service."
+    },
+    {
+      "claim": "GPT-six",
+      "kind": "name",
+      "example": "OpenAI says Skydive reached similar accuracy to GPT-six point one Terra on OSWorld two point one while cutting its reported task time from roughly eleven minutes to about two.",
+      "reason": "OpenAI\u2019s primary announcement index was browser-reviewed; model name is spoken-form formatting."
+    },
+    {
+      "claim": "House",
+      "kind": "name",
+      "example": "The affected House race has not been called by AP.",
+      "reason": "AP browser-reviewed source says AP has not called the House District 44 race."
+    },
+    {
+      "claim": "LaRose",
+      "kind": "name",
+      "example": "The deadline is concrete: AP reports LaRose gave members until five p.m.",
+      "reason": "Short reference to Ohio Secretary of State Frank LaRose in the browser-reviewed AP report."
+    },
+    {
+      "claim": "Lucas County Board of Elections",
+      "kind": "name",
+      "example": "In Ohio, Secretary of State Frank LaRose also made a fresh election-administration move Wednesday, demanding Lucas County Board of Elections members resign or face removal after an investigation into more than two thousand five hundred initially uncounted ballots.",
+      "reason": "AP browser-reviewed report identifies the board and the investigation."
+    },
+    {
+      "claim": "Lufthansa",
+      "kind": "name",
+      "example": "In Columbus, City Council has changed the city's contribution for Lufthansa's planned Frankfurt service.",
+      "reason": "Axios browser-reviewed report identifies Lufthansa as the planned route operator."
+    },
+    {
+      "claim": "OSWorld",
+      "kind": "name",
+      "example": "OpenAI says Skydive reached similar accuracy to GPT-six point one Terra on OSWorld two point one while cutting its reported task time from roughly eleven minutes to about two.",
+      "reason": "OpenAI announcement browser-reviewed; this is a provider-reported benchmark label, not an independent result."
+    },
+    {
+      "claim": "Ohio Secretary of State Frank LaRose",
+      "kind": "name",
+      "example": "In Ohio, Secretary of State Frank LaRose also made a fresh election-administration move Wednesday, demanding Lucas County Board of Elections members resign or face removal after an investigation into more than two thousand five hundred initially uncounted ballots.",
+      "reason": "AP browser-reviewed report identifies LaRose and his stated action."
+    },
+    {
+      "claim": "One Columbus",
+      "kind": "name",
+      "example": "City staff, One Columbus, and the airport partners need to show when a payment is triggered, what revenue measure is used, and how the public can distinguish a contingency from a check already written.",
+      "reason": "Axios browser-reviewed report identifies One Columbus in the revised funding structure."
+    },
+    {
+      "claim": "OpenAI Meta Anthropic Google SpaceX",
+      "kind": "name",
+      "example": "Attorneys general from Rhode Island, Kentucky, New Hampshire, and New Mexico filed in federal court Wednesday against OpenAI, Meta, Anthropic, Google, SpaceX, and several Chinese AI companies.",
+      "reason": "AP browser-reviewed source lists these named defendants."
+    },
+    {
+      "claim": "Rhode Island Kentucky New Hampshire and New Mexico",
+      "kind": "name",
+      "example": "Attorneys general from Rhode Island, Kentucky, New Hampshire, and New Mexico filed in federal court Wednesday against OpenAI, Meta, Anthropic, Google, SpaceX, and several Chinese AI companies.",
+      "reason": "AP browser-reviewed source identifies these four state attorneys general."
+    },
+    {
+      "claim": "Second Columbus",
+      "kind": "name",
+      "example": "Second, Columbus's executed Lufthansa agreement and its performance-trigger details.",
+      "reason": "Closing watch-item formatting, supported by the browser-reviewed Axios report."
+    },
+    {
+      "claim": "Servicing Management Default Underwriter",
+      "kind": "name",
+      "example": "Active forbearance and repayment-plan cases start moving into Servicing Management Default Underwriter in late February, with broader requirements in March.",
+      "reason": "Primary Fannie lender letter browser-reviewed; it names SMDU and its February/March transition."
+    },
+    {
+      "claim": "Servicing Platform",
+      "kind": "name",
+      "example": "Delinquency events must move to the Servicing Platform by March fifteenth, twenty twenty-seven.",
+      "reason": "Primary Fannie lender letter browser-reviewed; it names the platform and March 15 deadline."
+    },
+    {
+      "claim": "Third Fannie Mae",
+      "kind": "name",
+      "example": "Third, Fannie Mae's servicing-platform testing milestones and early reporting exceptions.",
+      "reason": "Closing watch item derived from the primary letter\u2019s published implementation milestones."
+    },
+    {
+      "claim": "Toledo-area",
+      "kind": "name",
+      "example": "This is a Toledo-area failure, but it matters statewide because the next question is whether the state's corrective action produces verifiable process changes rather than simply assigning blame.",
+      "reason": "Geographic description of Lucas County, which AP identifies as including Toledo."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
