@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.5
+    },
+    {
+      "title": "Jobless claims",
+      "start": 34.5,
+      "end": 140.875
+    },
+    {
+      "title": "Columbus zoning",
+      "start": 140.875,
+      "end": 256.425
+    },
+    {
+      "title": "Home Lending",
+      "start": 256.425,
+      "end": 383.325
+    },
+    {
+      "title": "AI in Banking",
+      "start": 383.325,
+      "end": 524.675
+    },
+    {
+      "title": "Frontier AI",
+      "start": 524.675,
+      "end": 731.0
+    },
+    {
+      "title": "Markets and weather",
+      "start": 731.0,
+      "end": 763.025
+    },
+    {
+      "title": "Watch next",
+      "start": 763.025,
+      "end": 783.35
+    }
+  ]
+}
