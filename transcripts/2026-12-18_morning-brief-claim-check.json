@@ -1,0 +1,84 @@
+{
+  "script": "2026-12-18_morning-brief-script.md",
+  "script_sha256": "ea12d033dcc793ed6d90e8182e9d954651eee8fdda9f3552523f65c21de667eb",
+  "checked_at": "2026-12-18T00:49:40-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.columbusnavigator.com/news/",
+      "characters": 8321
+    },
+    {
+      "url": "https://aws.amazon.com/solutions/case-studies/crossriver-tigeranalytics/",
+      "characters": 12970
+    },
+    {
+      "url": "https://www.bankingnewsai.com/ai-agents-in-banking/announcements",
+      "characters": 332902
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "characters": 3691
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/5580b6db038c91dcd77b3406cb38111a",
+      "error": "page body was only 16 characters",
+      "reason": "The AP URL was browser-reviewed at the research cutoff; use the current article URL if its redirect changes in the mechanical fetch."
+    },
+    {
+      "url": "https://apnews.com/article/mortgages-housing-inflation-interest-rates-e3638d11b654800a09fd1bf4aa4395a5",
+      "error": "page body was only 16 characters",
+      "reason": "The AP mortgage-rate article was browser-reviewed and carries the cited Freddie Mac weekly figures; its mechanical fetch returns a short shell."
+    }
+  ],
+  "claims_checked": 30,
+  "claims_supported": 23,
+  "claims_excepted": [
+    {
+      "claim": "181000",
+      "kind": "number",
+      "example": "Nationally, first-time applications for unemployment benefits fell to 181000 last week, matching this year's low, according to the Labor Department data reported Thursday.",
+      "reason": "AP\u2019s browser-reviewed Dec. 17 report attributes the 181,000 initial-claims figure to Labor Department data; its short fetch shell is documented above."
+    },
+    {
+      "claim": "6.51",
+      "kind": "number",
+      "example": "Freddie Mac's weekly survey says the average 30-year fixed rate fell to 7.15 percent from 7.23 percent, while the 15-year average rose to 6.55 percent from 6.51 percent.",
+      "reason": "The browser-reviewed AP mortgage-rate report states the prior 15-year average was 6.51 percent."
+    },
+    {
+      "claim": "6.55",
+      "kind": "number",
+      "example": "Freddie Mac's weekly survey says the average 30-year fixed rate fell to 7.15 percent from 7.23 percent, while the 15-year average rose to 6.55 percent from 6.51 percent.",
+      "reason": "The browser-reviewed AP mortgage-rate report states the 15-year average was 6.55 percent."
+    },
+    {
+      "claim": "7.15",
+      "kind": "number",
+      "example": "Freddie Mac's weekly survey says the average 30-year fixed rate fell to 7.15 percent from 7.23 percent, while the 15-year average rose to 6.55 percent from 6.51 percent.",
+      "reason": "The browser-reviewed AP mortgage-rate report states the 30-year average was 7.15 percent."
+    },
+    {
+      "claim": "7.23",
+      "kind": "number",
+      "example": "Freddie Mac's weekly survey says the average 30-year fixed rate fell to 7.15 percent from 7.23 percent, while the 15-year average rose to 6.55 percent from 6.51 percent.",
+      "reason": "The browser-reviewed AP mortgage-rate report states the prior 30-year average was 7.23 percent."
+    },
+    {
+      "claim": "Freddie",
+      "kind": "name",
+      "example": "The limitation is that Freddie's survey follows applications through Loan Product Advisor and does not measure every lender, credit tier, fee structure, or closing outcome.",
+      "reason": "Short reference to Freddie Mac\u2019s browser-reviewed weekly survey description."
+    },
+    {
+      "claim": "Freddie Mac",
+      "kind": "name",
+      "example": "Freddie Mac's weekly survey says the average 30-year fixed rate fell to 7.15 percent from 7.23 percent, while the 15-year average rose to 6.55 percent from 6.51 percent.",
+      "reason": "The browser-reviewed AP mortgage-rate report identifies Freddie Mac as the source for the weekly survey figures."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

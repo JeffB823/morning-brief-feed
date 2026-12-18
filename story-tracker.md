@@ -1,6 +1,24 @@
-# Story Tracker — updated 2026-12-17
+# Story Tracker — updated 2026-12-18
 
 Only active stories likely to move within five days.
+
+## Columbus Zone In Phase Two implementation
+- Last verified development: Columbus City Council adopted Zone In Phase Two on December 16; reporting says it covers about 40 percent of the city.
+- Last takeaway: Adoption moves the question from a planning proposal to final maps, effective dates, permit guidance, and how a specific site’s pathway changes.
+- Source: https://www.columbusnavigator.com/news/
+- Revisit trigger: Final code/map publication, effective-date guidance, a major first permit application, or a documented interpretation dispute.
+
+## Cross River governed-agent platform
+- Last verified development: AWS’s case study, surfaced December 16, says Cross River has several agents in production for compliance, document processing, partner reporting, and risk-management workflows.
+- Last takeaway: Architecture claims are useful for platform design but do not establish accuracy, correction cost, quality, loss, or supervisory acceptability.
+- Source: https://aws.amazon.com/solutions/case-studies/crossriver-tigeranalytics/
+- Revisit trigger: Named workflow volume, pre-agent baseline, human-override rate, correction cost, quality outcome, independent review, or regulator evidence.
+
+## Anthropic Model Hardware Standard
+- Last verified development: Anthropic and Arm announced December 16 that the research-preview standard is extending to integrations for chips, robots, cloud agent tooling, data-center equipment, and automated labs.
+- Last takeaway: A common interface can ease controlled multi-device integration, but no public safety, intervention, reliability, or economic result yet supports a mature production claim.
+- Source: https://www.anthropic.com/news/model-hardware-standard-arm
+- Revisit trigger: Open specification, named production deployment, independent task or safety evaluation, incident, or recovery evidence.
 
 ## State AI safeguards lawsuit
 - Last verified development: AP reported December 16 that four state attorneys general filed federal claims seeking independent assessment, incident reporting, and other safeguards for what they describe as high-risk AI models.
@@ -13,12 +31,6 @@ Only active stories likely to move within five days.
 - Last takeaway: The public accountability question is the agreement’s trigger and contingency exposure, not merely whether a flight was announced.
 - Source: https://www.axios.com/local/columbus/2026/12/16/council-cuts-lufthansa-funding-in-another-clash-with-ginther
 - Revisit trigger: Executed agreement, regional matching commitment, disclosed performance terms, or May route launch update.
-
-## Fannie servicing-platform transition
-- Last verified development: Fannie Mae’s Dec. 16 lender letter clarifies daily reporting cutoffs and adds 2027 transitions for delinquency, forbearance, repayment-plan, and loan-data workflows.
-- Last takeaway: Timestamp reconciliation, event mapping, acknowledgement, and exception handling are the operational risk—not a new borrower eligibility rule.
-- Source: https://singlefamily.fanniemae.com/media/47661/display
-- Revisit trigger: Integration-testing milestone, formal implementation guide, revised effective date, or reported data-quality exception.
 
 ## Origin Bank financial-crime AI
 - Last verified development: Vendor-reported Dec. 16 disclosure says Origin uses agentic enhanced-due-diligence and sanctions tools, with stated completion and detection metrics.
