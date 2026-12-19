@@ -1,4 +1,4 @@
-# Story Tracker — updated 2026-12-18
+# Story Tracker — updated 2026-12-19
 
 Only active stories likely to move within five days.
 
@@ -8,17 +8,29 @@ Only active stories likely to move within five days.
 - Source: https://www.columbusnavigator.com/news/
 - Revisit trigger: Final code/map publication, effective-date guidance, a major first permit application, or a documented interpretation dispute.
 
-## Cross River governed-agent platform
-- Last verified development: AWS’s case study, surfaced December 16, says Cross River has several agents in production for compliance, document processing, partner reporting, and risk-management workflows.
-- Last takeaway: Architecture claims are useful for platform design but do not establish accuracy, correction cost, quality, loss, or supervisory acceptability.
-- Source: https://aws.amazon.com/solutions/case-studies/crossriver-tigeranalytics/
-- Revisit trigger: Named workflow volume, pre-agent baseline, human-override rate, correction cost, quality outcome, independent review, or regulator evidence.
+## Columbus Schools transition plan
+- Last verified development: On December 17, Columbus City Schools approved closures, program moves, high-school COTA-pass changes, and a $50 million reduction plan.
+- Last takeaway: The decision is operational only when families and staff can use specific assignment, transportation, capacity, exception, and staffing details.
+- Source: https://spectrumnews1.com/oh/columbus/news/2026/12/17/columbus-schools-cuts--50m
+- Revisit trigger: February staffing recommendations, April transportation plan, assignment notices, capacity decision, or exception guidance.
 
-## Anthropic Model Hardware Standard
-- Last verified development: Anthropic and Arm announced December 16 that the research-preview standard is extending to integrations for chips, robots, cloud agent tooling, data-center equipment, and automated labs.
-- Last takeaway: A common interface can ease controlled multi-device integration, but no public safety, intervention, reliability, or economic result yet supports a mature production claim.
-- Source: https://www.anthropic.com/news/model-hardware-standard-arm
-- Revisit trigger: Open specification, named production deployment, independent task or safety evaluation, incident, or recovery evidence.
+## Freddie Mac multifamily Affordability Test
+- Last verified development: Freddie Mac posted version 6.10 on December 18 with annual market-classification updates for 2027 mission-driven requirements.
+- Last takeaway: The changed work is pipeline screening and documentation; it is not a tenant-rent, borrower-eligibility, price, or property-approval result.
+- Source: https://mf.freddiemac.com/news/2026/20261218-new-affordability-test-available
+- Revisit trigger: Freddie clarification, lender integration note, property edge-case guidance, or verified implementation exception.
+
+## OneConnect financial-services AI delivery
+- Last verified development: AWS announced December 18 that OneConnect plans to develop financial-services applications and agents on AWS and describes a retrieval-based wealth assistant.
+- Last takeaway: A cloud and governance foundation can sequence sensitive AI work, but this provider announcement supplies no measured bank workflow result.
+- Source: https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions
+- Revisit trigger: Named customer, scoped production agent, task baseline, human-edit rate, quality result, or independent review.
+
+## Anthropic research safeguards
+- Last verified development: Anthropic said December 18 that its next Opus model will visibly block selected LLM pretraining and scaling work, with earlier-model fallback in its apps.
+- Last takeaway: Safety controls require visible state changes, fallback handling, and evidence on false positives and work impact.
+- Source: https://www.anthropic.com/news/expanding-safeguards-ai-research
+- Revisit trigger: External evaluation, documented false-positive rate, user-impact evidence, fallback-access change, or security outcome.
 
 ## State AI safeguards lawsuit
 - Last verified development: AP reported December 16 that four state attorneys general filed federal claims seeking independent assessment, incident reporting, and other safeguards for what they describe as high-risk AI models.

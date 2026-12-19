@@ -1,0 +1,163 @@
+{
+  "script": "2026-12-19_morning-brief-script.md",
+  "script_sha256": "4f8bb37bbcfd7a1f61e4670ffa3bcd8ac7586d0b310324268a1a31d1a0972179",
+  "checked_at": "2026-12-19T00:50:36-0500",
+  "sources_fetched": [
+    {
+      "url": "https://spectrumnews1.com/oh/columbus/news/2026/12/17/columbus-schools-cuts--50m",
+      "characters": 7313
+    },
+    {
+      "url": "https://mf.freddiemac.com/news/2026/20261218-new-affordability-test-available",
+      "characters": 5651
+    },
+    {
+      "url": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions",
+      "characters": 8119
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "characters": 11145
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/55b3f6798eb92913e829684806f891f6",
+      "error": "page body was only 16 characters",
+      "reason": "AP was browser-reviewed at cutoff; direct retrieval may return a short or blocked shell."
+    }
+  ],
+  "claims_checked": 47,
+  "claims_supported": 26,
+  "claims_excepted": [
+    {
+      "claim": "1.19",
+      "kind": "number",
+      "example": "The prior burden-sharing agreement runs through twenty twenty-eight, with South Korea's two-thousand-twenty-six contribution reported at about 1.19 billion dollars.",
+      "reason": "AP\u2019s browser-reviewed report describes South Korea\u2019s reported 2026 contribution as roughly 1.19 billion dollars."
+    },
+    {
+      "claim": "46",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 12:46 a.m.",
+      "reason": "The research cutoff is 12:46 a.m. Eastern and is metadata, not a source claim."
+    },
+    {
+      "claim": "AI-research",
+      "kind": "name",
+      "example": "Anthropic also says it changed training to slow future-model improvement in selected AI-research tasks.",
+      "reason": "Anthropic\u2019s December 18 announcement describes its selected AI-research safeguards and training changes."
+    },
+    {
+      "claim": "AU.S.-South Korea",
+      "kind": "name",
+      "example": "AU.S.-South Korea security relationship is back on the bargaining table, Columbus families have a two-year timeline for school changes, and multifamily lenders have a new affordability test.",
+      "reason": "Parser artifact from the opening phrase; AP browser review supports the U.S.\u2013South Korea development."
+    },
+    {
+      "claim": "AWS and OneConnect",
+      "kind": "name",
+      "example": "This is a named implementation path with a clear limitation: AWS and OneConnect report the architecture and intentions, not measured operating results.",
+      "reason": "AWS\u2019s December 18 original release identifies both parties and their announced delivery build."
+    },
+    {
+      "claim": "Defense Department",
+      "kind": "name",
+      "example": "The useful next step is to distinguish public bargaining from signed terms: watch for joint U.S.-South Korean language, Defense Department planning, and whether North Korea responds to the meeting proposal.",
+      "reason": "This is a prospective watch trigger, not a claim of an announced Defense Department plan."
+    },
+    {
+      "claim": "Did Anthropic",
+      "kind": "name",
+      "example": "Did Anthropic publish independent evidence that the limits improve safety without harming ordinary work?",
+      "reason": "Parser artifact from a cohost question; Anthropic is the cited primary source."
+    },
+    {
+      "claim": "Federal Housing Finance Agency",
+      "kind": "name",
+      "example": "Freddie says the update makes the annual market-classification changes tied to the Federal Housing Finance Agency's multifamily cap and definitions.",
+      "reason": "Freddie Mac\u2019s December 18 release attributes the market-classification updates to FHFA\u2019s multifamily cap and definitions."
+    },
+    {
+      "claim": "Kim Jong Un",
+      "kind": "name",
+      "example": "Nationally, President Trump said Friday that he plans to meet North Korean leader Kim Jong Un next year while warning that U.S.",
+      "reason": "AP\u2019s browser-reviewed December 18 report identifies Kim Jong Un in the stated meeting intention."
+    },
+    {
+      "claim": "Korean",
+      "kind": "name",
+      "example": "A manufacturer with Korean suppliers does not need to change an order today, but it should identify exposure to a diplomatic dispute, defense-spending shift, or regional-security escalation rather than assume the existing arrangement settles every year ahead.",
+      "reason": "General geographic descriptor in the scenario analysis, not a distinct factual assertion."
+    },
+    {
+      "claim": "Nationally President Trump",
+      "kind": "name",
+      "example": "Nationally, President Trump said Friday that he plans to meet North Korean leader Kim Jong Un next year while warning that U.S.",
+      "reason": "Parser artifact; AP\u2019s browser-reviewed report attributes the statement to President Trump."
+    },
+    {
+      "claim": "North Korea",
+      "kind": "name",
+      "example": "The useful next step is to distinguish public bargaining from signed terms: watch for joint U.S.-South Korean language, Defense Department planning, and whether North Korea responds to the meeting proposal.",
+      "reason": "AP\u2019s browser-reviewed December 18 report concerns the stated meeting intention with North Korea\u2019s leader."
+    },
+    {
+      "claim": "North Korean",
+      "kind": "name",
+      "example": "Nationally, President Trump said Friday that he plans to meet North Korean leader Kim Jong Un next year while warning that U.S.",
+      "reason": "AP\u2019s browser-reviewed December 18 report identifies the North Korean leader."
+    },
+    {
+      "claim": "Northeast Asia",
+      "kind": "name",
+      "example": "It matters because alliance commitments affect deterrence, procurement, supply chains, and the risk assumptions businesses make across Northeast Asia.",
+      "reason": "General geographic framing for scenario analysis, not a discrete sourced metric."
+    },
+    {
+      "claim": "Pentagon",
+      "kind": "name",
+      "example": "It does not announce a Pentagon execution plan, an agreed contribution figure, or a date accepted by Pyongyang.",
+      "reason": "This is a distinction from an unannounced execution plan, not a claim that one exists."
+    },
+    {
+      "claim": "Pyongyang",
+      "kind": "name",
+      "example": "It does not announce a Pentagon execution plan, an agreed contribution figure, or a date accepted by Pyongyang.",
+      "reason": "This is a statement of what has not been accepted, not a claim of an acceptance."
+    },
+    {
+      "claim": "Second Columbus Schools February",
+      "kind": "name",
+      "example": "Second, Columbus Schools' February staffing recommendations and April transportation plan.",
+      "reason": "Parser artifact from the required closing watch item; Spectrum supports the February staffing deadline."
+    },
+    {
+      "claim": "Seoul",
+      "kind": "name",
+      "example": "troops could be pulled from South Korea unless Seoul reaches a deal to increase trade and reduce military costs.",
+      "reason": "AP\u2019s browser-reviewed December 18 report describes the South Korea burden-sharing negotiation."
+    },
+    {
+      "claim": "South Korea",
+      "kind": "name",
+      "example": "troops could be pulled from South Korea unless Seoul reaches a deal to increase trade and reduce military costs.",
+      "reason": "AP\u2019s browser-reviewed December 18 report concerns South Korea and U.S. troop-cost negotiations."
+    },
+    {
+      "claim": "U.S.-South Korean",
+      "kind": "name",
+      "example": "The useful next step is to distinguish public bargaining from signed terms: watch for joint U.S.-South Korean language, Defense Department planning, and whether North Korea responds to the meeting proposal.",
+      "reason": "The phrase refers prospectively to a possible joint statement and does not assert one occurred."
+    },
+    {
+      "claim": "Washington and Seoul",
+      "kind": "name",
+      "example": "Three things to watch: first, whether Washington and Seoul issue a joint statement that turns Friday's alliance warning into an actual negotiating timetable.",
+      "reason": "Prospective watch-item wording, not a claim that a joint statement has issued."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
