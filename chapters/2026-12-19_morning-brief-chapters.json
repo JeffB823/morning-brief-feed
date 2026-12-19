@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 36.25
+    },
+    {
+      "title": "U.S.\u2013South Korea posture",
+      "start": 36.25,
+      "end": 170.85
+    },
+    {
+      "title": "Columbus schools",
+      "start": 170.85,
+      "end": 293.15
+    },
+    {
+      "title": "Home lending",
+      "start": 293.15,
+      "end": 428.425
+    },
+    {
+      "title": "AI in Banking",
+      "start": 428.425,
+      "end": 562.675
+    },
+    {
+      "title": "Frontier AI",
+      "start": 562.675,
+      "end": 698.9
+    },
+    {
+      "title": "Markets and weather",
+      "start": 698.9,
+      "end": 735.25
+    },
+    {
+      "title": "Watch next",
+      "start": 735.25,
+      "end": 760.875
+    }
+  ]
+}
