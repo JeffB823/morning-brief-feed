@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.025
+    },
+    {
+      "title": "Gaza escalation",
+      "start": 34.025,
+      "end": 160.325
+    },
+    {
+      "title": "Airport holiday peak",
+      "start": 160.325,
+      "end": 278.325
+    },
+    {
+      "title": "Home lending",
+      "start": 278.325,
+      "end": 416.375
+    },
+    {
+      "title": "AI in Banking",
+      "start": 416.375,
+      "end": 552.525
+    },
+    {
+      "title": "Frontier AI",
+      "start": 552.525,
+      "end": 704.625
+    },
+    {
+      "title": "Markets and weather",
+      "start": 704.625,
+      "end": 733.8
+    },
+    {
+      "title": "Watch next",
+      "start": 733.8,
+      "end": 757.625
+    }
+  ]
+}
