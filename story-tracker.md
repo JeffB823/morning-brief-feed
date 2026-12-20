@@ -1,4 +1,4 @@
-# Story Tracker — updated 2026-12-19
+# Story Tracker — updated 2026-12-20
 
 Only active stories likely to move within five days.
 
@@ -20,17 +20,17 @@ Only active stories likely to move within five days.
 - Source: https://mf.freddiemac.com/news/2026/20261218-new-affordability-test-available
 - Revisit trigger: Freddie clarification, lender integration note, property edge-case guidance, or verified implementation exception.
 
-## OneConnect financial-services AI delivery
-- Last verified development: AWS announced December 18 that OneConnect plans to develop financial-services applications and agents on AWS and describes a retrieval-based wealth assistant.
-- Last takeaway: A cloud and governance foundation can sequence sensitive AI work, but this provider announcement supplies no measured bank workflow result.
-- Source: https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions
-- Revisit trigger: Named customer, scoped production agent, task baseline, human-edit rate, quality result, or independent review.
+## Fiserv post-quantum security practice
+- Last verified development: Fiserv announced December 18 a practice to identify cryptographic vulnerabilities, prioritize upgrades, and support post-quantum adoption for banks and credit unions.
+- Last takeaway: This is a vendor service announcement, so asset scope, interface coverage, testing, rollback, and accountability matter more than a generic quantum-risk claim.
+- Source: https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice
+- Revisit trigger: Named client, migration scope, completed milestone, interoperability test, independent review, or incident lesson.
 
-## Anthropic research safeguards
-- Last verified development: Anthropic said December 18 that its next Opus model will visibly block selected LLM pretraining and scaling work, with earlier-model fallback in its apps.
-- Last takeaway: Safety controls require visible state changes, fallback handling, and evidence on false positives and work impact.
-- Source: https://www.anthropic.com/news/expanding-safeguards-ai-research
-- Revisit trigger: External evaluation, documented false-positive rate, user-impact evidence, fallback-access change, or security outcome.
+## GPT-Live-1.2 voice-video release
+- Last verified development: OpenAI released GPT-Live-1.2 on December 18 with native live-video input during full-duplex voice conversations and API access.
+- Last takeaway: Continuous visual context changes an interface, but authorization, consent, retention, error recovery, and task quality still need separate evidence.
+- Source: https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/
+- Revisit trigger: Independent task evaluation, error or interruption data, consent/retention controls, pricing change, or supervised deployment result.
 
 ## State AI safeguards lawsuit
 - Last verified development: AP reported December 16 that four state attorneys general filed federal claims seeking independent assessment, incident reporting, and other safeguards for what they describe as high-risk AI models.

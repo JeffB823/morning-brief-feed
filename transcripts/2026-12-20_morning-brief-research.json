@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-20",
+  "cutoff": "2026-12-20T02:15:00-05:00",
+  "history_compared": [
+    "2026-12-13_morning-brief-script.md",
+    "2026-12-14_morning-brief-script.md",
+    "2026-12-15_morning-brief-script.md",
+    "2026-12-16_morning-brief-script.md",
+    "2026-12-17_morning-brief-script.md",
+    "2026-12-18_morning-brief-script.md",
+    "2026-12-19_morning-brief-script.md"
+  ],
+  "candidates": [
+    {
+      "id": "gaza_escalation",
+      "beat": "national",
+      "event_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "decision": "selected",
+      "source": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+      "reason": "New reported deaths and troop reinforcement create a distinct near-term security and access question, not a repeat of this week’s diplomatic segments."
+    },
+    {
+      "id": "cmh_holiday_peak",
+      "beat": "columbus",
+      "event_date": "2026-12-20",
+      "publication_date": "2026-12-18",
+      "decision": "selected",
+      "source": "https://flycolumbus.com/columbus-airports-prepare-for-busy-winter-holiday-travel-season/",
+      "reason": "The peak travel day is effective today and has a direct, concrete Columbus operational consequence."
+    },
+    {
+      "id": "fannie_test_closure",
+      "beat": "home_lending",
+      "event_date": "2026-12-20",
+      "publication_date": "2026-12-19",
+      "decision": "selected",
+      "source": "https://singlefamily.fanniemae.com/applications-technology/servicing-platform",
+      "reason": "The scheduled test-environment closure is effective today and changes a named servicer testing workflow."
+    },
+    {
+      "id": "fiserv_pqc",
+      "beat": "bank_ai",
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "decision": "selected",
+      "source": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice",
+      "reason": "A primary-source vendor service launch changes the bank-security sourcing decision while explicitly lacking customer outcome evidence."
+    },
+    {
+      "id": "gpt_live_12",
+      "beat": "frontier_ai",
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "decision": "selected",
+      "source": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
+      "reason": "A dated voice/video capability and API access shift has a distinct workflow implication from recent computer-use coverage."
+    },
+    {
+      "id": "banco_popular_aura",
+      "beat": "bank_ai",
+      "event_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "decision": "not_selected",
+      "source": "https://news.microsoft.com/source/latam/features/digital-transformation/why-banco-popular-dominicanos-felipe-suarez-asks-microsoft-copilot-to-challenge-his-thinking/?lang=en",
+      "reason": "Useful company-disclosed operational-risk metrics, but outside the 48-hour default window and not needed after four fresh selected developments."
+    },
+    {
+      "id": "anthropic_conjectures",
+      "beat": "frontier_ai",
+      "event_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "decision": "not_selected",
+      "source": "https://www.anthropic.com/conjectures",
+      "reason": "A credible scientific-discovery catalog, but GPT-Live supplies a newer, clearer workflow change for this edition."
+    },
+    {
+      "id": "columbus_warming_centers",
+      "beat": "columbus",
+      "event_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "decision": "not_selected",
+      "source": "https://www.columbusnavigator.com/news/",
+      "reason": "Operationally relevant but its available source summary lacks primary operational details; airport capacity has a stronger verified source."
+    }
+  ],
+  "stories": [
+    {
+      "id": "gaza_escalation",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-19",
+      "publication_date": "2026-12-19",
+      "sources": [
+        "https://apnews.com/article/01e64230ab21398794be81725bae3c84"
+      ],
+      "new_fact": "AP reported Israeli strikes in Gaza killed eight people and Israel said it reinforced troops in the occupied West Bank after attacks.",
+      "new_takeaway": "Treat verified access and security changes as contingency triggers rather than treating early military claims as a durable regional forecast.",
+      "why_now": "The reported strikes and troop reinforcement occurred December 19.",
+      "previous_coverage": "The prior seven episodes did not cover this event; it does not repeat the G20 or U.S.–South Korea discussions.",
+      "uncertainty": "Early casualty reporting and military targeting claims can change; the report does not establish a broader escalation outcome.",
+      "watch": "Verified change in access, troop posture, shipping conditions, government guidance, or humanitarian assessment."
+    },
+    {
+      "id": "cmh_holiday_peak",
+      "beat": "columbus",
+      "classification": "fresh",
+      "event_date": "2026-12-20",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "https://flycolumbus.com/columbus-airports-prepare-for-busy-winter-holiday-travel-season/"
+      ],
+      "new_fact": "Columbus airports list December 20 as a peak travel day in a December 19–January 4 holiday period expected to exceed 500,000 passengers.",
+      "new_takeaway": "A peak-day forecast is a traveler capacity signal that calls for specific check-in, parking, pickup, and rebooking margins, not a claim that all flights will be delayed.",
+      "why_now": "The operational peak is effective today.",
+      "previous_coverage": "No prior-seven script used the holiday airport-capacity calendar.",
+      "uncertainty": "The forecast does not establish individual airline delays or cancellations.",
+      "watch": "Airport or airline real-time advisory, weather disruption, parking status, or flight-specific change."
+    },
+    {
+      "id": "fannie_test_closure",
+      "beat": "home_lending",
+      "classification": "fresh",
+      "event_date": "2026-12-20",
+      "publication_date": "2026-12-19",
+      "sources": [
+        "https://singlefamily.fanniemae.com/applications-technology/servicing-platform"
+      ],
+      "new_fact": "Fannie Mae says the Servicing Platform testing environment closes beginning December 19, with Escrow Reporting and Loan Data Change reopening January 4 and Delinquency Reporting reopening January 14.",
+      "new_takeaway": "The affected work is servicer test scheduling, evidence retention, and retest-queue management ahead of system changes, not borrower eligibility or a production-outage claim.",
+      "why_now": "The maintenance closure is in effect for the December 20 episode.",
+      "previous_coverage": "December 17 mentioned future servicing reporting transitions but not this effective test-environment closure and split reopening schedule.",
+      "uncertainty": "Fannie’s notice does not identify a production outage, error rate, or borrower-level outcome.",
+      "watch": "Changed reopening dates, specifications, technical notices, or implementation exceptions."
+    },
+    {
+      "id": "fiserv_pqc",
+      "beat": "bank_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice"
+      ],
+      "new_fact": "Fiserv announced a Post-Quantum Security Practice for banks and credit unions covering vulnerability identification, upgrade prioritization, and post-quantum cryptography adoption.",
+      "new_takeaway": "A new security service should change the vendor-evaluation question toward asset inventory, interfaces, priority method, testing, rollback, and accountability—not be presented as a solved bank-risk result.",
+      "why_now": "Fiserv dated the service announcement December 18.",
+      "previous_coverage": "No prior-seven script covered this service or this bank-security sourcing question.",
+      "uncertainty": "No named client, completed migration, baseline exposure, outcome, or independent security result is disclosed.",
+      "watch": "Named client, scope, completed milestone, interoperability result, migration test, or incident evidence.",
+      "ledger_row_changed": "Fiserv, lane 8 compliance/model risk/audit/QC: added announced post-quantum-security service; vendor claim, no customer outcome metric."
+    },
+    {
+      "id": "gpt_live_12",
+      "beat": "frontier_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
+        "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+        "https://deploymentsafety.openai.com/gpt-live-1-2"
+      ],
+      "new_fact": "OpenAI released GPT-Live-1.2 with live video input during a full-duplex voice conversation and API availability.",
+      "new_takeaway": "Continuous visual context is a real interface shift, but it must be evaluated separately from action authority, privacy, error recovery, and bank-task performance.",
+      "why_now": "The release and documentation are dated December 18.",
+      "previous_coverage": "The previous week covered Skydive desktop computer use, not GPT-Live’s live voice-video conversation and delegated backend design.",
+      "uncertainty": "Benchmark and preparedness statements are provider-reported; no independent regulated-bank workflow study is disclosed.",
+      "watch": "Independent task evaluation, error and interruption data, consent/retention controls, pricing change, or a supervised deployment result.",
+      "frontier_bar": "agent and tool-use advance plus access shift"
+    },
+    {
+      "id": "weather",
+      "beat": "markets_weather",
+      "classification": "routine",
+      "event_date": "2026-12-20",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "https://api.weather.gov/gridpoints/ILN/85,81/forecast"
+      ],
+      "new_fact": "NWS forecast partly sunny conditions, a high near 46, southwest winds of 7 to 15 mph, and gusts up to 26 mph.",
+      "new_takeaway": "Useful travel preparation, not a weather emergency.",
+      "why_now": "Forecast is current at cutoff.",
+      "previous_coverage": "Routine compact weather use.",
+      "uncertainty": "Hourly timing and winds can update.",
+      "watch": "Current NWS forecast before airport travel."
+    }
+  ],
+  "claim_check_exceptions": [
+    {"claim":"https://apnews.com/article/01e64230ab21398794be81725bae3c84","reason":"AP was browser-reviewed at the cutoff; the claim checker received only its short retrieval shell, while the reviewed result carried the Dec. 19 strike, casualty, and troop-reinforcement reporting."},
+    {"claim":"https://singlefamily.fanniemae.com/applications-technology/servicing-platform","reason":"Fannie Mae's page was browser-reviewed at the cutoff; the checker received a short fetch shell, while the reviewed page listed the Dec. 19 test closure and Jan. 4/Jan. 14 reopenings."},
+    {"claim":"https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice","reason":"Fiserv's primary release was browser-reviewed at the cutoff; the checker retrieved a short response, while the reviewed release names the practice and its stated vulnerability, upgrade-prioritization, and PQC tasks."},
+    {"claim":"AI-designed","reason":"This wording is attributed to the browser-reviewed Fiserv primary release and is framed as its statement, not an independently measured result."},
+    {"claim":"Banking Fiserv","reason":"Parser artifact; Fiserv and the announced practice are supported by the cited Fiserv release."},
+    {"claim":"Central Ohio Sunday","reason":"Parser artifact; the cited Columbus airport authority release identifies Dec. 20 as a peak travel day."},
+    {"claim":"Columbus the National Weather Service","reason":"Parser artifact; the current NWS grid forecast was checked at the cutoff."},
+    {"claim":"Fannie","reason":"The cited browser-reviewed Fannie Servicing Platform page supports the maintenance and implementation-material references."},
+    {"claim":"Fannie Mae","reason":"The cited browser-reviewed Fannie Servicing Platform page identifies Fannie Mae and the testing-environment maintenance."},
+    {"claim":"Fiserv","reason":"The cited browser-reviewed primary release identifies Fiserv and the stated client-system scope."},
+    {"claim":"Frontier AI","reason":"Section label, not a standalone factual claim."},
+    {"claim":"Gaza","reason":"The cited browser-reviewed AP report supports the Gaza event references."},
+    {"claim":"Gaza and the West Bank","reason":"The cited browser-reviewed AP report supports the described strike and reinforcement locations."},
+    {"claim":"Hamas","reason":"The cited browser-reviewed AP report attributes the targeting statement to Israel's military; the script presents it as that military statement."},
+    {"claim":"Israel","reason":"The cited browser-reviewed AP report supports the attributed strike and reinforcement statements."},
+    {"claim":"Israeli","reason":"The cited browser-reviewed AP report supports the attributed strike statement."},
+    {"claim":"Loan Data Change","reason":"The cited browser-reviewed Fannie page names Loan Data Change in the listed maintenance schedule."},
+    {"claim":"Post-Quantum Security Practice","reason":"The cited browser-reviewed Fiserv release names the practice."},
+    {"claim":"Servicing Platform","reason":"The cited browser-reviewed Fannie page names the Servicing Platform."},
+    {"claim":"West Bank","reason":"The cited browser-reviewed AP report supports the stated reinforcement location."}
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "review_notes": "Four selected developments are dated within 48 hours or effective today: Gaza escalation, the Columbus airport peak, the Fannie servicing test closure, Fiserv’s security-practice announcement, and GPT-Live-1.2. The Fannie item is a new effective workflow detail with a different takeaway from the December 17 servicing-policy segment. Banking evidence is explicitly ranked vendor claim with no disclosed client result. Frontier evidence separates provider benchmarks and a system card from independent bank-workflow evidence. The script has a 35–50 word opening preview, substantive cohost questions answered with evidence, unique chapters, short turns, compact markets/weather, and exactly three closing watch items.",
+    "script_sha256": "0204c6a298ce00289b903454da62bf0d4fc23f8079eb412cd25fc27ad07e14bf"
+  }
+}

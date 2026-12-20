@@ -1,0 +1,153 @@
+{
+  "script": "2026-12-20_morning-brief-script.md",
+  "script_sha256": "0204c6a298ce00289b903454da62bf0d4fc23f8079eb412cd25fc27ad07e14bf",
+  "checked_at": "2026-12-20T00:47:36-0500",
+  "sources_fetched": [
+    {
+      "url": "https://flycolumbus.com/columbus-airports-prepare-for-busy-winter-holiday-travel-season/",
+      "characters": 7793
+    },
+    {
+      "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
+      "characters": 6647
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+      "characters": 15510
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+      "characters": 25355
+    },
+    {
+      "url": "https://api.weather.gov/gridpoints/ILN/85,81/forecast",
+      "characters": 8120
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
+      "error": "page body was only 16 characters",
+      "reason": "AP was browser-reviewed at the cutoff; the claim checker received only its short retrieval shell, while the reviewed result carried the Dec. 19 strike, casualty, and troop-reinforcement reporting."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/applications-technology/servicing-platform",
+      "error": "page body was only 16 characters",
+      "reason": "Fannie Mae's page was browser-reviewed at the cutoff; the checker received a short fetch shell, while the reviewed page listed the Dec. 19 test closure and Jan. 4/Jan. 14 reopenings."
+    },
+    {
+      "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice",
+      "error": "page body was only 304 characters",
+      "reason": "Fiserv's primary release was browser-reviewed at the cutoff; the checker retrieved a short response, while the reviewed release names the practice and its stated vulnerability, upgrade-prioritization, and PQC tasks."
+    }
+  ],
+  "claims_checked": 29,
+  "claims_supported": 12,
+  "claims_excepted": [
+    {
+      "claim": "AI-designed",
+      "kind": "name",
+      "example": "Its release says AI can accelerate cyberattacks and AI-designed algorithms threaten current encryption; those are reasons to examine exposure, not a measured outcome from this practice.",
+      "reason": "This wording is attributed to the browser-reviewed Fiserv primary release and is framed as its statement, not an independently measured result."
+    },
+    {
+      "claim": "Banking Fiserv",
+      "kind": "name",
+      "example": "In AI in Banking, Fiserv announced a Post-Quantum Security Practice on December eighteenth for banks and credit unions.",
+      "reason": "Parser artifact; Fiserv and the announced practice are supported by the cited Fiserv release."
+    },
+    {
+      "claim": "Central Ohio Sunday",
+      "kind": "name",
+      "example": "In Central Ohio, Sunday is one of the peak travel days at John Glenn Columbus International and Rickenbacker airports.",
+      "reason": "Parser artifact; the cited Columbus airport authority release identifies Dec. 20 as a peak travel day."
+    },
+    {
+      "claim": "Columbus the National Weather Service",
+      "kind": "name",
+      "example": "For Columbus, the National Weather Service expects partly sunny conditions today, a high near forty-six, southwest winds of seven to fifteen miles per hour, and gusts as high as twenty-six.",
+      "reason": "Parser artifact; the current NWS grid forecast was checked at the cutoff."
+    },
+    {
+      "claim": "Fannie",
+      "kind": "name",
+      "example": "Fannie's page presents it as scheduled maintenance and points users to implementation materials for upcoming servicing changes.",
+      "reason": "The cited browser-reviewed Fannie Servicing Platform page supports the maintenance and implementation-material references."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Today, a new Gaza escalation tests a fragile regional security picture, Columbus airport traffic reaches a holiday peak, and Fannie Mae takes a servicing test environment offline.",
+      "reason": "The cited browser-reviewed Fannie Servicing Platform page identifies Fannie Mae and the testing-environment maintenance."
+    },
+    {
+      "claim": "Fiserv",
+      "kind": "name",
+      "example": "The stated task is to identify cryptographic vulnerabilities, prioritize upgrades, and accelerate post-quantum cryptography adoption across Fiserv systems and clients' own applications, infrastructure, and connections to other providers.",
+      "reason": "The cited browser-reviewed primary release identifies Fiserv and the stated client-system scope."
+    },
+    {
+      "claim": "Frontier AI",
+      "kind": "name",
+      "example": "Frontier AI has a concrete new interface change.",
+      "reason": "Section label, not a standalone factual claim."
+    },
+    {
+      "claim": "Gaza",
+      "kind": "name",
+      "example": "Today, a new Gaza escalation tests a fragile regional security picture, Columbus airport traffic reaches a holiday peak, and Fannie Mae takes a servicing test environment offline.",
+      "reason": "The cited browser-reviewed AP report supports the Gaza event references."
+    },
+    {
+      "claim": "Gaza and the West Bank",
+      "kind": "name",
+      "example": "Nationally, the immediate international development is a new round of violence in Gaza and the West Bank.",
+      "reason": "The cited browser-reviewed AP report supports the described strike and reinforcement locations."
+    },
+    {
+      "claim": "Hamas",
+      "kind": "name",
+      "example": "AP reported Israeli forces said they were targeting a Hamas militant in one Gaza strike and reviewing the result.",
+      "reason": "The cited browser-reviewed AP report attributes the targeting statement to Israel's military; the script presents it as that military statement."
+    },
+    {
+      "claim": "Israel",
+      "kind": "name",
+      "example": "Associated Press reported Saturday that Israeli strikes in Gaza killed eight people, while Israel said it reinforced troops in the occupied West Bank after attacks.",
+      "reason": "The cited browser-reviewed AP report supports the attributed strike and reinforcement statements."
+    },
+    {
+      "claim": "Israeli",
+      "kind": "name",
+      "example": "Associated Press reported Saturday that Israeli strikes in Gaza killed eight people, while Israel said it reinforced troops in the occupied West Bank after attacks.",
+      "reason": "The cited browser-reviewed AP report supports the attributed strike statement."
+    },
+    {
+      "claim": "Loan Data Change",
+      "kind": "name",
+      "example": "Escrow reporting and Loan Data Change testing reopen January fourth; delinquency reporting reopens January fourteenth.",
+      "reason": "The cited browser-reviewed Fannie page names Loan Data Change in the listed maintenance schedule."
+    },
+    {
+      "claim": "Post-Quantum Security Practice",
+      "kind": "name",
+      "example": "In AI in Banking, Fiserv announced a Post-Quantum Security Practice on December eighteenth for banks and credit unions.",
+      "reason": "The cited browser-reviewed Fiserv release names the practice."
+    },
+    {
+      "claim": "Servicing Platform",
+      "kind": "name",
+      "example": "Fannie Mae says its Servicing Platform testing environment closes today for scheduled maintenance.",
+      "reason": "The cited browser-reviewed Fannie page names the Servicing Platform."
+    },
+    {
+      "claim": "West Bank",
+      "kind": "name",
+      "example": "Associated Press reported Saturday that Israeli strikes in Gaza killed eight people, while Israel said it reinforced troops in the occupied West Bank after attacks.",
+      "reason": "The cited browser-reviewed AP report supports the stated reinforcement location."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
