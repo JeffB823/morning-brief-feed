@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 35.725
+    },
+    {
+      "title": "Congress and defense policy",
+      "start": 35.725,
+      "end": 150.8
+    },
+    {
+      "title": "Chip-export controls",
+      "start": 150.8,
+      "end": 269.475
+    },
+    {
+      "title": "Columbus airport peak",
+      "start": 269.475,
+      "end": 359.725
+    },
+    {
+      "title": "Home lending",
+      "start": 359.725,
+      "end": 447.8
+    },
+    {
+      "title": "AI in Banking",
+      "start": 447.8,
+      "end": 588.4
+    },
+    {
+      "title": "Frontier AI",
+      "start": 588.4,
+      "end": 728.8
+    },
+    {
+      "title": "Markets and weather",
+      "start": 728.8,
+      "end": 794.6
+    }
+  ]
+}
