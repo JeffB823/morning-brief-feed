@@ -1,4 +1,4 @@
-# Story Tracker — updated 2026-12-20
+# Story Tracker — updated 2026-12-21
 
 Only active stories likely to move within five days.
 
@@ -55,5 +55,29 @@ Only active stories likely to move within five days.
 - Last takeaway: Provider benchmark speed does not establish reliable or authorized use in a sensitive workflow; task recovery and action authority are the decision gates.
 - Source: https://community.openai.com/c/announcements/6
 - Revisit trigger: Third-party task evaluation, access expansion, reliability disclosure, or documented incident.
+
+## AI-chip export-control package
+- Last verified development: AP reported December 20 that the Senate unanimously approved a separate package aimed at tightening advanced AI-chip export controls after the defense policy bill stalled.
+- Last takeaway: A Senate proposal is a planning input for product, destination, and reseller exposure—not an enacted technical obligation.
+- Source: https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac
+- Revisit trigger: House action, final statutory text, scope, effective date, or agency implementation detail.
+
+## Fannie multifamily loan documents
+- Last verified development: Fannie Mae’s December 15 lender letter updates multifamily loan documents that must be used for specified mortgage loans with confirmed commitment dates on or after January 12, 2027.
+- Last takeaway: The work is document-package routing, vendor testing, closing control, and exceptions—not a general credit, rate, or borrower-eligibility change.
+- Source: https://multifamily.fanniemae.com/media/46126/display
+- Revisit trigger: Marked copies, vendor release, closing exception, or Fannie clarification.
+
+## JB Financial exploratory AI agents
+- Last verified development: Reporting dated December 14 says JB Financial and Ant Digital signed an exploratory agreement to test, validate, and potentially deploy agents in banking operations including credit assessment and risk management.
+- Last takeaway: A memorandum of understanding is not deployment evidence without a named task, authority boundary, evaluation population, baseline, and result.
+- Source: https://qa-financial.com/jb-financial-hires-ant-digital-to-test-ai-agents/
+- Revisit trigger: Named pilot, method, authority boundary, metric, production decision, or outcome.
+
+## OpenAI agentic-research oversight study
+- Last verified development: OpenAI published December 18 research describing measurement of human oversight in agent-mediated AI research.
+- Last takeaway: Observability of intermediate decisions is a separate question from answer quality and needs outcome evidence.
+- Source: https://openai.com/news/?display=list
+- Revisit trigger: Underlying method, caught-error rate, review-cost evidence, or independent replication.
 
 
