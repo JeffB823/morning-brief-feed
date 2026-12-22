@@ -1,0 +1,191 @@
+{
+  "script": "2026-12-22_morning-brief-script.md",
+  "script_sha256": "9e8e4ed1cf2003e5d0475ce928a08e4930c6e8d377d9c41c3b7b1770aa54cb37",
+  "checked_at": "2026-12-22T00:53:09-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-ohio-5102.pdf",
+      "characters": 212848
+    },
+    {
+      "url": "https://mastercardcontentexchange.com/news/eemea/en/newsroom/press-releases/en/2026/december/wio-to-stay-at-the-forefront-of-agentic-commerce-becoming-the-first-fully-agentic-commerce-ready-bank-in-the-uae/",
+      "characters": 5833
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf",
+      "characters": 15220070
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/north-korea-kim-nuclear-yearend-meeting-9f565f3c2aea5b6afb7648d56a424b61",
+      "error": "page body was only 16 characters",
+      "reason": "Curl received a short shell; the full AP article and its KCNA attribution were browser-reviewed at cutoff."
+    },
+    {
+      "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/ohio-city-selected-for-350-million-aerospace-facility-to-support-u-s-military/",
+      "error": "page body was only 35 characters",
+      "reason": "Curl received a short publisher shell; the newsroom headline and stated investment and job figures were browser-reviewed at cutoff."
+    },
+    {
+      "url": "https://www.nbc4i.com/news/local-news/ohio-attorney-general-23-other-states-sue-over-sports-betting-rule/",
+      "error": "page body was only 35 characters",
+      "reason": "Curl received a short publisher shell; this research-only candidate was browser-verified and intentionally omitted from spoken copy for lack of fuller detail."
+    },
+    {
+      "url": "https://singlefamily.fanniemae.com/news-events/lender-letter-ll-2026-05-advance-notice-changes-servicing-processes-and-systems",
+      "error": "page body was only 16 characters",
+      "reason": "Curl received a short shell; the Fannie primary page and its December 16 update were browser-reviewed at cutoff."
+    },
+    {
+      "url": "https://www.nbc4i.com/weather/columbus-weather-snow-this-christmas-columbus-area-travel-forecast-for-2026/",
+      "error": "page body was only 35 characters",
+      "reason": "Curl received a short publisher shell; the local forecast headline was browser-reviewed and listeners are directed to check current NWS conditions."
+    }
+  ],
+  "claims_checked": 34,
+  "claims_supported": 11,
+  "claims_excepted": [
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "The Associated Press says the statement came after a year of missile tests and new warships, and it reports that Kim did not make direct remarks about the United States or South Korea in the account carried by North Korea's state media.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Banking",
+      "kind": "name",
+      "example": "In AI in Banking, the ledger adds Wio Bank's agentic-commerce work with Mastercard, announced December seventeenth.",
+      "reason": "Chapter label; the cited Wio/Mastercard source supports the substantive segment."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "A fresh Central Ohio business development is GE Aerospace's announced three-hundred-fifty-million-dollar manufacturing facility in Washington Court House, southwest of Columbus.",
+      "reason": "Regional descriptor; the Washington Court House announcement is separately cited."
+    },
+    {
+      "claim": "Congress",
+      "kind": "name",
+      "example": "The announcement also arrives while the national defense-policy bill remains unsettled in Congress.",
+      "reason": "Context only; no new outcome claim depends on it."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Fannie Mae updated Lender Letter LL-2026-05 on December sixteenth, describing daily processing cutoffs, event-based delinquency reporting, forbearance and repayment-plan reporting, retirement of campaign identifiers, and process transitions for post-purchase adjustments and liquidation-workout remittances.",
+      "reason": "The cited Fannie primary page was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Frontier AI",
+      "kind": "name",
+      "example": "Frontier AI has a newly surfaced implementation measure rather than a model-launch headline.",
+      "reason": "Chapter label; the cited OpenAI report supports the substantive segment."
+    },
+    {
+      "claim": "GE Aerospace",
+      "kind": "name",
+      "example": "A fresh Central Ohio business development is GE Aerospace's announced three-hundred-fifty-million-dollar manufacturing facility in Washington Court House, southwest of Columbus.",
+      "reason": "The cited local report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Kim Jong Un",
+      "kind": "name",
+      "example": "Nationally, North Korean leader Kim Jong Un used a ruling-party meeting that ended Monday to call for further expansion of his country's nuclear forces in 2027.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Lender Letter LL-2026-05",
+      "kind": "name",
+      "example": "Fannie Mae updated Lender Letter LL-2026-05 on December sixteenth, describing daily processing cutoffs, event-based delinquency reporting, forbearance and repayment-plan reporting, retirement of campaign identifiers, and process transitions for post-purchase adjustments and liquidation-workout remittances.",
+      "reason": "The cited Fannie primary page was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Nationally North Korean",
+      "kind": "name",
+      "example": "Nationally, North Korean leader Kim Jong Un used a ruling-party meeting that ended Monday to call for further expansion of his country's nuclear forces in 2027.",
+      "reason": "Parser artifact at a sentence opening; the AP report supports the statement."
+    },
+    {
+      "claim": "North Korea",
+      "kind": "name",
+      "example": "North Korea has set a sharper 2027 nuclear posture, Ohio's top court has reopened a Columbus home-rule fight, mortgage servicers have a newly detailed systems conversion to plan, and a bank's agentic-payments plan shows where customer controls must become product features rather than policy prose.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "North Korean",
+      "kind": "name",
+      "example": "Why is this more useful than treating another North Korean statement as a familiar annual ritual?",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Ohio Home Rule Amendment",
+      "kind": "name",
+      "example": "The December twenty-first opinion changes the test for a state general law under Ohio's Home Rule Amendment, saying a general law operates uniformly across the state.",
+      "reason": "The cited Ohio Supreme Court opinion is the primary source."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "AP reports that President Trump said last week he planned to meet Kim next year, while North Korea has demanded that Washington drop denuclearization demands before talks.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Public Benefit Corporation",
+      "kind": "name",
+      "example": "OpenAI's 2026 Public Benefit Corporation impact report, published last week, says its estimated share of research tasks completed successfully without human intervention rose from twenty-three percent in March to forty-six percent in October for tasks it estimated would take a person two to four hours.",
+      "reason": "The cited OpenAI report is the source for its own title and result."
+    },
+    {
+      "claim": "South Korea",
+      "kind": "name",
+      "example": "The Associated Press says the statement came after a year of missile tests and new warships, and it reports that Kim did not make direct remarks about the United States or South Korea in the account carried by North Korea's state media.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Supreme Court",
+      "kind": "name",
+      "example": "In Ohio, the state Supreme Court reversed a lower-court result in Columbus v.",
+      "reason": "The cited Ohio Supreme Court slip opinion is the primary source."
+    },
+    {
+      "claim": "United States",
+      "kind": "name",
+      "example": "The Associated Press says the statement came after a year of missile tests and new warships, and it reports that Kim did not make direct remarks about the United States or South Korea in the account carried by North Korea's state media.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Washington",
+      "kind": "name",
+      "example": "AP reports that President Trump said last week he planned to meet Kim next year, while North Korea has demanded that Washington drop denuclearization demands before talks.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Washington Court House",
+      "kind": "name",
+      "example": "A fresh Central Ohio business development is GE Aerospace's announced three-hundred-fifty-million-dollar manufacturing facility in Washington Court House, southwest of Columbus.",
+      "reason": "The cited local report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Washington and Seoul",
+      "kind": "name",
+      "example": "The meeting sets the regime's public posture as Washington and Seoul consider future diplomacy.",
+      "reason": "The cited AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "the December",
+      "kind": "name",
+      "example": "The original letter is from June; the December update is implementation evidence, not a brand-new borrower rule.",
+      "reason": "Parser artifact referring to Fannie\u2019s December update."
+    },
+    {
+      "claim": "the National Weather Service",
+      "kind": "name",
+      "example": "Check the National Weather Service forecast and your route before leaving, especially for holiday travel.",
+      "reason": "A direction to consult the official current forecast, not a claim of a forecast value."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

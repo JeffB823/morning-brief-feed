@@ -1,83 +1,39 @@
-# Story Tracker — updated 2026-12-21
+# Story Tracker — updated 2026-12-22
 
 Only active stories likely to move within five days.
 
-## Columbus Zone In Phase Two implementation
-- Last verified development: Columbus City Council adopted Zone In Phase Two on December 16; reporting says it covers about 40 percent of the city.
-- Last takeaway: Adoption moves the question from a planning proposal to final maps, effective dates, permit guidance, and how a specific site’s pathway changes.
-- Source: https://www.columbusnavigator.com/news/
-- Revisit trigger: Final code/map publication, effective-date guidance, a major first permit application, or a documented interpretation dispute.
+## Ohio home-rule remand
+- Last verified development: The Ohio Supreme Court decided Columbus v. State on December 21, reversed the court of appeals, and remanded for application of its uniform-operation test for a general law.
+- Last takeaway: The decision changes the legal framework but does not itself finally decide whether the tobacco-preemption statute applies.
+- Source: https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-ohio-5102.pdf
+- Revisit trigger: Trial-court action on R.C. 9.681, a stay request, or an appeal applying the new test.
 
-## Columbus Schools transition plan
-- Last verified development: On December 17, Columbus City Schools approved closures, program moves, high-school COTA-pass changes, and a $50 million reduction plan.
-- Last takeaway: The decision is operational only when families and staff can use specific assignment, transportation, capacity, exception, and staffing details.
-- Source: https://spectrumnews1.com/oh/columbus/news/2026/12/17/columbus-schools-cuts--50m
-- Revisit trigger: February staffing recommendations, April transportation plan, assignment notices, capacity decision, or exception guidance.
+## GE Aerospace Washington Court House facility
+- Last verified development: NBC4 reported December 21 that GE Aerospace announced a planned $350 million military-engine manufacturing facility expected to create 250 jobs.
+- Last takeaway: A planned investment becomes a regional labor and supplier story only through construction, hiring, and production evidence.
+- Source: https://www.nbc4i.com/news/local-news/central-ohio-news/ohio-city-selected-for-350-million-aerospace-facility-to-support-u-s-military/
+- Revisit trigger: Groundbreaking, job postings, supplier awards, construction schedule, or defense-program contract evidence.
 
-## Freddie Mac multifamily Affordability Test
-- Last verified development: Freddie Mac posted version 6.10 on December 18 with annual market-classification updates for 2027 mission-driven requirements.
-- Last takeaway: The changed work is pipeline screening and documentation; it is not a tenant-rent, borrower-eligibility, price, or property-approval result.
-- Source: https://mf.freddiemac.com/news/2026/20261218-new-affordability-test-available
-- Revisit trigger: Freddie clarification, lender integration note, property edge-case guidance, or verified implementation exception.
+## Fannie Mae servicing-platform update
+- Last verified development: Fannie Mae updated Lender Letter LL-2026-05 on December 16 with servicing-platform reporting and process changes.
+- Last takeaway: The work is event-data mapping, test cases, exception correction, and cutover ownership rather than a general borrower-eligibility change.
+- Source: https://singlefamily.fanniemae.com/news-events/lender-letter-ll-2026-05-advance-notice-changes-servicing-processes-and-systems
+- Revisit trigger: Dated test window, reporting requirement, vendor mapping release, transition exception, or revised implementation timetable.
 
-## Fiserv post-quantum security practice
-- Last verified development: Fiserv announced December 18 a practice to identify cryptographic vulnerabilities, prioritize upgrades, and support post-quantum adoption for banks and credit unions.
-- Last takeaway: This is a vendor service announcement, so asset scope, interface coverage, testing, rollback, and accountability matter more than a generic quantum-risk claim.
-- Source: https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice
-- Revisit trigger: Named client, migration scope, completed milestone, interoperability test, independent review, or incident lesson.
+## Wio Bank agentic-payment controls
+- Last verified development: Mastercard announced December 17 that Wio is developing agentic-commerce payment controls and targets an end-of-Q1-2027 rollout.
+- Last takeaway: A named authorization-control design is more concrete than generic agentic-commerce rhetoric, but there is no disclosed outcome metric.
+- Source: https://mastercardcontentexchange.com/news/eemea/en/newsroom/press-releases/en/2026/december/wio-to-stay-at-the-forefront-of-agentic-commerce-becoming-the-first-fully-agentic-commerce-ready-bank-in-the-uae/
+- Revisit trigger: Launch scope, checkout coverage, dispute or reversal result, fraud result, agent-error result, or user-adoption disclosure.
 
-## GPT-Live-1.2 voice-video release
-- Last verified development: OpenAI released GPT-Live-1.2 on December 18 with native live-video input during full-duplex voice conversations and API access.
-- Last takeaway: Continuous visual context changes an interface, but authorization, consent, retention, error recovery, and task quality still need separate evidence.
-- Source: https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/
-- Revisit trigger: Independent task evaluation, error or interruption data, consent/retention controls, pricing change, or supervised deployment result.
-
-## State AI safeguards lawsuit
-- Last verified development: AP reported December 16 that four state attorneys general filed federal claims seeking independent assessment, incident reporting, and other safeguards for what they describe as high-risk AI models.
-- Last takeaway: The request is a litigation position rather than an effective new model-release rule; access and evaluator evidence are the near-term operational questions.
-- Source: https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252
-- Revisit trigger: Hearing, company response, preliminary-relief ruling, or settlement within five days.
-
-## Lufthansa Columbus support
-- Last verified development: Axios reported December 16 that Council approved reduced, performance-linked support of $450,000 over three years for the planned Frankfurt route.
-- Last takeaway: The public accountability question is the agreement’s trigger and contingency exposure, not merely whether a flight was announced.
-- Source: https://www.axios.com/local/columbus/2026/12/16/council-cuts-lufthansa-funding-in-another-clash-with-ginther
-- Revisit trigger: Executed agreement, regional matching commitment, disclosed performance terms, or May route launch update.
-
-## Origin Bank financial-crime AI
-- Last verified development: Vendor-reported Dec. 16 disclosure says Origin uses agentic enhanced-due-diligence and sanctions tools, with stated completion and detection metrics.
-- Last takeaway: The metrics are a vendor claim, so disposition quality, alert mix, false positives, human review, and filing quality remain the decision-grade test.
-- Source: https://www.bankingnewsai.com/banks/origin
-- Revisit trigger: Origin-owned disclosure, independent test, quality metric, exception result, or supervisory evidence.
-
-## OpenAI Skydive computer use
-- Last verified development: OpenAI announced Skydive Dec. 16 for macOS ChatGPT desktop users, with live desktop awareness and staged access.
-- Last takeaway: Provider benchmark speed does not establish reliable or authorized use in a sensitive workflow; task recovery and action authority are the decision gates.
-- Source: https://community.openai.com/c/announcements/6
-- Revisit trigger: Third-party task evaluation, access expansion, reliability disclosure, or documented incident.
+## OpenAI research-task completion measure
+- Last verified development: OpenAI’s PBC impact report published December 18 states an internal estimate of unattended research-task completion rose from 23% in March to 46% in October.
+- Last takeaway: A provider aggregate measures a capability trend but does not establish task-specific reliability, authority safety, or a regulated-workflow outcome.
+- Source: https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf
+- Revisit trigger: Methodology, task mix, error and correction data, or independent replication.
 
 ## AI-chip export-control package
-- Last verified development: AP reported December 20 that the Senate unanimously approved a separate package aimed at tightening advanced AI-chip export controls after the defense policy bill stalled.
-- Last takeaway: A Senate proposal is a planning input for product, destination, and reseller exposure—not an enacted technical obligation.
+- Last verified development: AP reported December 20 that the Senate unanimously approved a package aimed at tightening advanced AI-chip export controls.
+- Last takeaway: A Senate action is a planning input, not an enacted technical obligation.
 - Source: https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac
-- Revisit trigger: House action, final statutory text, scope, effective date, or agency implementation detail.
-
-## Fannie multifamily loan documents
-- Last verified development: Fannie Mae’s December 15 lender letter updates multifamily loan documents that must be used for specified mortgage loans with confirmed commitment dates on or after January 12, 2027.
-- Last takeaway: The work is document-package routing, vendor testing, closing control, and exceptions—not a general credit, rate, or borrower-eligibility change.
-- Source: https://multifamily.fanniemae.com/media/46126/display
-- Revisit trigger: Marked copies, vendor release, closing exception, or Fannie clarification.
-
-## JB Financial exploratory AI agents
-- Last verified development: Reporting dated December 14 says JB Financial and Ant Digital signed an exploratory agreement to test, validate, and potentially deploy agents in banking operations including credit assessment and risk management.
-- Last takeaway: A memorandum of understanding is not deployment evidence without a named task, authority boundary, evaluation population, baseline, and result.
-- Source: https://qa-financial.com/jb-financial-hires-ant-digital-to-test-ai-agents/
-- Revisit trigger: Named pilot, method, authority boundary, metric, production decision, or outcome.
-
-## OpenAI agentic-research oversight study
-- Last verified development: OpenAI published December 18 research describing measurement of human oversight in agent-mediated AI research.
-- Last takeaway: Observability of intermediate decisions is a separate question from answer quality and needs outcome evidence.
-- Source: https://openai.com/news/?display=list
-- Revisit trigger: Underlying method, caught-error rate, review-cost evidence, or independent replication.
-
-
+- Revisit trigger: House action, final statutory text, effective date, or agency implementation detail.
