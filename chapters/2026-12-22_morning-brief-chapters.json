@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.65
+    },
+    {
+      "title": "North Korea policy signal",
+      "start": 34.65,
+      "end": 125.55
+    },
+    {
+      "title": "State power and cities",
+      "start": 125.55,
+      "end": 212.975
+    },
+    {
+      "title": "Central Ohio investment",
+      "start": 212.975,
+      "end": 297.575
+    },
+    {
+      "title": "Home Lending",
+      "start": 297.575,
+      "end": 423.225
+    },
+    {
+      "title": "AI in Banking",
+      "start": 423.225,
+      "end": 539.35
+    },
+    {
+      "title": "Frontier AI",
+      "start": 539.35,
+      "end": 661.75
+    },
+    {
+      "title": "Markets and weather",
+      "start": 661.75,
+      "end": 754.725
+    }
+  ]
+}
