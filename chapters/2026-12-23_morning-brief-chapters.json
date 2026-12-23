@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 33.825
+    },
+    {
+      "title": "Ohio recount result",
+      "start": 33.825,
+      "end": 147.925
+    },
+    {
+      "title": "Chip-export law",
+      "start": 147.925,
+      "end": 256.5
+    },
+    {
+      "title": "Columbus camera contract",
+      "start": 256.5,
+      "end": 368.325
+    },
+    {
+      "title": "Home lending",
+      "start": 368.325,
+      "end": 509.825
+    },
+    {
+      "title": "AI in Banking",
+      "start": 509.825,
+      "end": 635.45
+    },
+    {
+      "title": "Frontier AI",
+      "start": 635.45,
+      "end": 755.575
+    },
+    {
+      "title": "Markets and weather",
+      "start": 755.575,
+      "end": 833.95
+    }
+  ]
+}
