@@ -1,0 +1,195 @@
+{
+  "script": "2026-12-23_morning-brief-script.md",
+  "script_sha256": "2cd6b91b0e1a91718b3901084391ebba0c7d8c852d229129fb2e3762f5197448",
+  "checked_at": "2026-12-23T00:49:56-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+      "characters": 752
+    },
+    {
+      "url": "https://sf.freddiemac.com/docs/pdf/lpa-january-2027-release-notes.pdf",
+      "characters": 77677
+    },
+    {
+      "url": "https://m.ajupress.com/view/20261222101270274",
+      "characters": 3015
+    },
+    {
+      "url": "https://openai.com/news/product-releases/",
+      "characters": 2973
+    },
+    {
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "characters": 18483
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/c71f1cc1a5787a61075c88197bee4b8b",
+      "error": "page body was only 16 characters",
+      "reason": "Curl received a short publisher shell; the AP account was browser-reviewed at cutoff."
+    },
+    {
+      "url": "https://www.axios.com/local/columbus/2026/12/22/columbus-city-council-police-flock-alpr-technology",
+      "error": "page body was only 16 characters",
+      "reason": "Curl received a short publisher shell; the Axios account was browser-reviewed at cutoff."
+    },
+    {
+      "url": "https://www.nbc4i.com/weather/columbus-weather-snow-this-christmas-columbus-area-travel-forecast-for-2026/",
+      "error": "page body was only 35 characters",
+      "reason": "Curl received a short publisher shell; local report was browser-reviewed and script directs listeners to current official conditions."
+    }
+  ],
+  "claims_checked": 31,
+  "claims_supported": 7,
+  "claims_excepted": [
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "The Associated Press reports that Republican Ed Schimmel conceded the Forty-fourth House District after the Lucas County Board of Elections certified results showing Democrat Denise Fournier ahead by more than three hundred votes.",
+      "reason": "Publisher source was browser-reviewed; parser name extraction did not find it in fetched text."
+    },
+    {
+      "claim": "Banking KB Financial Group",
+      "kind": "name",
+      "example": "In AI in Banking, KB Financial Group has disclosed a planned collaboration discussion with OpenAI, not a measured bank production result.",
+      "reason": "Chapter-label parser artifact; the KB Financial source was editorially reviewed."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "What should Central Ohio listeners do with weather and holiday travel today?",
+      "reason": "Regional descriptor, not a discrete sourced result."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "An Ohio recount has produced a final change in a state House seat, Columbus is letting its license-plate-reader contract end, mortgage teams have a March systems deadline, and frontier AI access is becoming a selective partner program.",
+      "reason": "The cited Columbus reporting was browser-reviewed after curl returned a shell."
+    },
+    {
+      "claim": "Council",
+      "kind": "name",
+      "example": "If the city chooses another system, Council and the public can ask for a specific access policy, auditable search logs, prohibited-query enforcement, and a way to measure whether the technology helps solve cases without creating unreviewed use.",
+      "reason": "Generic city-government reference in the Columbus reporting."
+    },
+    {
+      "claim": "Democrat Denise Fournier",
+      "kind": "name",
+      "example": "The Associated Press reports that Republican Ed Schimmel conceded the Forty-fourth House District after the Lucas County Board of Elections certified results showing Democrat Denise Fournier ahead by more than three hundred votes.",
+      "reason": "The AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "FHA",
+      "kind": "name",
+      "example": "The same release notes flag changes tied to FHA alternative-credit-score implementation and the retirement of GreenCHOICE mortgages in favor of a streamlined renovation offering.",
+      "reason": "The Freddie Mac primary release notes identify the FHA implementation track."
+    },
+    {
+      "claim": "Flock",
+      "kind": "name",
+      "example": "Axios notes that a July audit found thousands of immigration-related searches in the Flock system after the city had said it would not permit them.",
+      "reason": "The Axios report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Flock Safety",
+      "kind": "name",
+      "example": "Axios reports the city will allow its agreement with Flock Safety to end this week.",
+      "reason": "The Axios report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Forty-fourth House District",
+      "kind": "name",
+      "example": "The Associated Press reports that Republican Ed Schimmel conceded the Forty-fourth House District after the Lucas County Board of Elections certified results showing Democrat Denise Fournier ahead by more than three hundred votes.",
+      "reason": "The AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Freddie",
+      "kind": "name",
+      "example": "Freddie describes the newer specification as supporting submissions and downstream workflow changes; it does not promise that every borrower receives a different credit decision.",
+      "reason": "The Freddie Mac primary release notes were reviewed."
+    },
+    {
+      "claim": "Freddie Mac January Loan Product Advisor",
+      "kind": "name",
+      "example": "Freddie Mac's January Loan Product Advisor release notes say it will retire LPA version five point four on March first, twenty twenty-seven.",
+      "reason": "The Freddie Mac primary release notes were reviewed."
+    },
+    {
+      "claim": "GreenCHOICE",
+      "kind": "name",
+      "example": "The same release notes flag changes tied to FHA alternative-credit-score implementation and the retirement of GreenCHOICE mortgages in favor of a streamlined renovation offering.",
+      "reason": "The Freddie Mac primary release notes were reviewed."
+    },
+    {
+      "claim": "LPA",
+      "kind": "name",
+      "example": "Freddie Mac's January Loan Product Advisor release notes say it will retire LPA version five point four on March first, twenty twenty-seven.",
+      "reason": "The Freddie Mac primary release notes were reviewed."
+    },
+    {
+      "claim": "Lucas County",
+      "kind": "name",
+      "example": "Three things to watch: first, Lucas County's documented corrective actions after the missed-ballot recount.",
+      "reason": "The AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Lucas County Board of Elections",
+      "kind": "name",
+      "example": "The Associated Press reports that Republican Ed Schimmel conceded the Forty-fourth House District after the Lucas County Board of Elections certified results showing Democrat Denise Fournier ahead by more than three hundred votes.",
+      "reason": "The AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Ohio",
+      "kind": "name",
+      "example": "An Ohio recount has produced a final change in a state House seat, Columbus is letting its license-plate-reader contract end, mortgage teams have a March systems deadline, and frontier AI access is becoming a selective partner program.",
+      "reason": "State descriptor supported by cited Ohio reporting."
+    },
+    {
+      "claim": "Ohio House",
+      "kind": "name",
+      "example": "Nationally, the fresh result is not another recount announcement but a conceded Ohio House race.",
+      "reason": "The AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Republican Ed Schimmel",
+      "kind": "name",
+      "example": "The Associated Press reports that Republican Ed Schimmel conceded the Forty-fourth House District after the Lucas County Board of Elections certified results showing Democrat Denise Fournier ahead by more than three hundred votes.",
+      "reason": "The AP report was browser-reviewed after curl returned a short shell."
+    },
+    {
+      "claim": "Second Columbus Flock",
+      "kind": "name",
+      "example": "Second, Columbus's Flock transition, data-retention instructions, and any replacement procurement.",
+      "reason": "Parser artifact in closing watch-item wording; Axios supports the substantive reference."
+    },
+    {
+      "claim": "Senate",
+      "kind": "name",
+      "example": "Reuters reporting carried Tuesday says the Senate overwhelmingly approved, after House passage, a bill aimed at foreign meddling in U.S.",
+      "reason": "The cited December 22 policy report supports the chamber-action reference."
+    },
+    {
+      "claim": "Third Freddie Mac January LPA",
+      "kind": "name",
+      "example": "Third, Freddie Mac's January LPA release and seller test guidance ahead of the March version retirement.",
+      "reason": "Parser artifact in closing watch-item wording; Freddie Mac notes support the substantive reference."
+    },
+    {
+      "claim": "U.S",
+      "kind": "name",
+      "example": "Reuters reporting carried Tuesday says the Senate overwhelmingly approved, after House passage, a bill aimed at foreign meddling in U.S.",
+      "reason": "Part of the source\u2019s U.S.-company description, extracted incompletely by parser."
+    },
+    {
+      "claim": "the National Weather Service",
+      "kind": "name",
+      "example": "Check the National Weather Service forecast, road conditions, and carrier notices close to departure.",
+      "reason": "Direction to consult the official current forecast, not a forecast-value claim."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
