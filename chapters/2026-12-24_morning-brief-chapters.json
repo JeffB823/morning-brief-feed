@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 33.2
+    },
+    {
+      "title": "Trade truce extension",
+      "start": 33.2,
+      "end": 164.025
+    },
+    {
+      "title": "Ohio Christmas Eve",
+      "start": 164.025,
+      "end": 294.375
+    },
+    {
+      "title": "Home lending",
+      "start": 294.375,
+      "end": 443.525
+    },
+    {
+      "title": "AI in Banking",
+      "start": 443.525,
+      "end": 593.15
+    },
+    {
+      "title": "Frontier AI",
+      "start": 593.15,
+      "end": 737.775
+    },
+    {
+      "title": "Markets and weather",
+      "start": 737.775,
+      "end": 819.125
+    }
+  ]
+}
