@@ -1,0 +1,137 @@
+{
+  "script": "2026-12-24_morning-brief-script.md",
+  "script_sha256": "b13d63d43c6612a2229cddab5fed759ba18a13cd065ae399117135c83ab62d7a",
+  "checked_at": "2026-12-24T00:44:51-0500",
+  "sources_fetched": [
+    {
+      "url": "https://content.govdelivery.com/attachments/OHPUC/2026/12/21/file_attachments/3905807/EO%202026-07D.pdf",
+      "characters": 241336
+    },
+    {
+      "url": "https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-66.html",
+      "characters": 5237
+    },
+    {
+      "url": "https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-lexicon-to-bring-trusted-domain-intelligence-to-enterprise-ai-for-financial-institutions",
+      "characters": 11466
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "characters": 43508
+    },
+    {
+      "url": "https://beta.weather.gov/tools/afd/iln/99774822-7883-492e-951d-c555dbf3dc0c/",
+      "characters": 9141
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+      "error": "page body was only 16 characters",
+      "reason": "AP's publisher page was browser-reviewed at cutoff after the command-line fetch returned an unavailable shell; the account supports the stated truce extension and date."
+    }
+  ],
+  "claims_checked": 43,
+  "claims_supported": 27,
+  "claims_excepted": [
+    {
+      "claim": "39",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 12:39 a.m.",
+      "reason": "Research-cutoff minute, not a factual claim about an external source."
+    },
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "The Associated Press reports that the United States and China agreed to extend their tariff-capping trade truce for six months, through July tenth, twenty twenty-seven, after last week's meeting between Presidents Trump and Xi.",
+      "reason": "Publisher attribution was browser-reviewed; the claim checker may not extract it from a publisher shell."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "Does the extension reduce risk for Central Ohio companies that buy imported equipment or sell into China?",
+      "reason": "Regional descriptor, not a discrete sourced result."
+    },
+    {
+      "claim": "China",
+      "kind": "name",
+      "example": "and China have extended their trade truce, Ohio state offices are closed today, mortgage reporting teams have a refreshed federal guide, and two AI changes alter the operating map: a banking knowledge layer has launched and OpenAI has retired models from key work products.",
+      "reason": "Country name in the browser-reviewed AP account of the bilateral truce."
+    },
+    {
+      "claim": "Chinese",
+      "kind": "name",
+      "example": "Watch for the published terms, any Chinese implementing notice, and the White House decision on the pending advanced-chip measure.",
+      "reason": "Reference to a potential implementing notice, not a claim that one has issued."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "What is the practical weather decision for Columbus this morning?",
+      "reason": "Local listener descriptor and location of the cited NWS forecast area, not a separate factual result."
+    },
+    {
+      "claim": "Department of Administrative Services",
+      "kind": "name",
+      "example": "The order explicitly says it does not create an enforceable right or benefit, and it directs the Department of Administrative Services to issue needed guidance.",
+      "reason": "The official order names the department, and its full name may be represented only by an acronym in a fetched PDF shell."
+    },
+    {
+      "claim": "GPT-five",
+      "kind": "name",
+      "example": "At the frontier, OpenAI says it retired GPT-five point six Sol in Chat and GPT-five point six Sol and Terra in ChatGPT Work and Codex on December twenty-third for eligible paid users.",
+      "reason": "Speech-formatted GPT-5.6 identifier; OpenAI's source uses the numeric model spelling."
+    },
+    {
+      "claim": "Governor Mike DeWine",
+      "kind": "name",
+      "example": "Governor Mike DeWine's executive order appoints December twenty-fourth as a state holiday.",
+      "reason": "The official executive order is on Governor DeWine's letterhead and bears his signature."
+    },
+    {
+      "claim": "Has Coforge",
+      "kind": "name",
+      "example": "Has Coforge published an accuracy, correction-cost, or bank outcome that proves the layer makes answers safer?",
+      "reason": "Claim-parser question-form artifact; the underlying Coforge product reference is sourced to the vendor release."
+    },
+    {
+      "claim": "Ohio",
+      "kind": "name",
+      "example": "and China have extended their trade truce, Ohio state offices are closed today, mortgage reporting teams have a refreshed federal guide, and two AI changes alter the operating map: a banking knowledge layer has launched and OpenAI has retired models from key work products.",
+      "reason": "State name in the official governor's executive order."
+    },
+    {
+      "claim": "Presidents Trump and Xi",
+      "kind": "name",
+      "example": "The Associated Press reports that the United States and China agreed to extend their tariff-capping trade truce for six months, through July tenth, twenty twenty-seven, after last week's meeting between Presidents Trump and Xi.",
+      "reason": "The browser-reviewed AP report attributes the extension to the leaders' meeting; AP's command-line shell is separately excepted."
+    },
+    {
+      "claim": "UAE-residency",
+      "kind": "name",
+      "example": "GPT-five point six Luna remains available in Work and Codex, while Daybreak Blue customers and some UAE-residency workspaces retain the stated exceptions.",
+      "reason": "Speech-formatted description of the OpenAI source's UAE inference-residency exception."
+    },
+    {
+      "claim": "United States and China",
+      "kind": "name",
+      "example": "The Associated Press reports that the United States and China agreed to extend their tariff-capping trade truce for six months, through July tenth, twenty twenty-seven, after last week's meeting between Presidents Trump and Xi.",
+      "reason": "Names of the parties in the browser-reviewed AP report; AP's command-line shell is separately excepted."
+    },
+    {
+      "claim": "White House",
+      "kind": "name",
+      "example": "Watch for the published terms, any Chinese implementing notice, and the White House decision on the pending advanced-chip measure.",
+      "reason": "Reference to a future decision point, not a claim that a decision has already issued."
+    },
+    {
+      "claim": "the FFIEC",
+      "kind": "name",
+      "example": "Watch the FFIEC guide, vendor release notes, and internal testing evidence rather than a generic mortgage-rate recap.",
+      "reason": "The OCC bulletin identifies the FFIEC-issued guide; the abbreviated reference is supported by that official source."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

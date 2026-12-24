@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-24",
+  "cutoff": "2026-12-24T00:39:00-05:00",
+  "history_compared": [
+    "2026-12-17_morning-brief-script.md",
+    "2026-12-18_morning-brief-script.md",
+    "2026-12-19_morning-brief-script.md",
+    "2026-12-20_morning-brief-script.md",
+    "2026-12-21_morning-brief-script.md",
+    "2026-12-22_morning-brief-script.md",
+    "2026-12-23_morning-brief-script.md"
+  ],
+  "candidates": [
+    {
+      "id": "us-china-truce",
+      "beat": "national",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "source": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+      "decision": "selected; fresh agreement extends the trade-truce deadline"
+    },
+    {
+      "id": "ohio-holiday",
+      "beat": "columbus",
+      "event_date": "2026-12-24",
+      "publication_date": "2026-12-21",
+      "source": "https://content.govdelivery.com/attachments/OHPUC/2026/12/21/file_attachments/3905807/EO%202026-07D.pdf",
+      "decision": "selected; effective-date local operations change"
+    },
+    {
+      "id": "occ-hmda-guide",
+      "beat": "home_lending",
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "source": "https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-66.html",
+      "decision": "selected; fresh primary-source reporting workflow change"
+    },
+    {
+      "id": "coforge-lexicon",
+      "beat": "bank_ai",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "source": "https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-lexicon-to-bring-trusted-domain-intelligence-to-enterprise-ai-for-financial-institutions",
+      "decision": "selected; fresh named banking-AI product launch, clearly labeled vendor claim"
+    },
+    {
+      "id": "openai-retirement",
+      "beat": "frontier_ai",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "source": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "decision": "selected; fresh access withdrawal with a direct workflow consequence"
+    },
+    {
+      "id": "community-bank-taktile",
+      "beat": "bank_ai",
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "source": "https://taktile.com/newsroom/taktile-enhances-business-lending-experience-through-partnership-with-community-bank",
+      "decision": "rejected; useful but older than the preferred 48-hour window and one banking-AI item is sufficient"
+    },
+    {
+      "id": "fannie-multifamily-mbs",
+      "beat": "home_lending",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "source": "https://capitalmarkets.fanniemae.com/news-commentaries",
+      "decision": "rejected; fresh but investor-prospectus mechanics were less listener-useful than HMDA data operations"
+    },
+    {
+      "id": "columbus-weather",
+      "beat": "weather",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "source": "https://beta.weather.gov/tools/afd/iln/99774822-7883-492e-951d-c555dbf3dc0c/",
+      "decision": "selected as routine practical context, not freshness credit"
+    }
+  ],
+  "stories": [
+    {
+      "id": "us-china-truce",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+      ],
+      "new_fact": "AP reported a six-month U.S.-China trade-truce extension through July 10, 2027.",
+      "new_takeaway": "A renewed deadline is a procurement and contract-planning window, not a permanent tariff or export-control settlement.",
+      "why_now": "The extension was announced December 23.",
+      "previous_coverage": "The prior seven scripts did not cover this agreement or use its procurement takeaway.",
+      "uncertainty": "Published terms and any implementing notices were not available at cutoff.",
+      "watch": "Official U.S. and Chinese terms, plus presidential action on the advanced-chip bill."
+    },
+    {
+      "id": "ohio-holiday",
+      "beat": "columbus",
+      "classification": "fresh",
+      "event_date": "2026-12-24",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "https://content.govdelivery.com/attachments/OHPUC/2026/12/21/file_attachments/3905807/EO%202026-07D.pdf"
+      ],
+      "new_fact": "Ohio executive agencies are closed on Christmas Eve under an order that takes effect December 24, subject to stated exceptions.",
+      "new_takeaway": "The affected office must be identified because local governments, courts, universities, and separate elected offices are not automatically covered.",
+      "why_now": "The order is effective today, a qualifying effective-date development.",
+      "previous_coverage": "The prior seven scripts did not use this order or its jurisdictional operations takeaway.",
+      "uncertainty": "Individual agency, local-government, court, private-contract, and lender deadlines can differ.",
+      "watch": "Department of Administrative Services guidance and the particular office's holiday notice."
+    },
+    {
+      "id": "occ-hmda-guide",
+      "beat": "home_lending",
+      "classification": "fresh",
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-66.html"
+      ],
+      "new_fact": "The OCC announced the 2026 FFIEC HMDA reporting guide, reflecting changes effective January 7 for data due March 1, 2027.",
+      "new_takeaway": "Lenders should treat this as data-capture, register-QC, and submission-control work rather than a borrower-eligibility rule.",
+      "why_now": "The primary bulletin issued December 22.",
+      "previous_coverage": "The previous seven episodes did not cover this guide, HMDA reporting timing, or its data-control implication.",
+      "uncertainty": "The bulletin supplies no institution-specific implementation readiness or error rate.",
+      "watch": "FFIEC materials, vendor release notes, internal edit results, and the March 1 reporting deadline."
+    },
+    {
+      "id": "coforge-lexicon",
+      "beat": "bank_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-lexicon-to-bring-trusted-domain-intelligence-to-enterprise-ai-for-financial-institutions"
+      ],
+      "new_fact": "Coforge launched Lexicon, a banking and financial-services enterprise knowledge layer built around industry standards, regulations, and institution-specific knowledge.",
+      "new_takeaway": "A shared context layer is a provenance and source-change-management decision, not evidence that AI answers are accurate or safer.",
+      "why_now": "The vendor announced the launch December 23.",
+      "previous_coverage": "The prior seven scripts did not cover Coforge Lexicon or this vendor product category.",
+      "uncertainty": "No named bank, task population, accuracy baseline, correction metric, or independent evaluation is disclosed.",
+      "watch": "Named bank deployment, reproducible task comparison, audit finding, or changed-rule handling evidence.",
+      "ledger_row_changed": "Coforge Lexicon \u2014 new lane-four banking knowledge and document-workflow vendor-product row; launch is a vendor claim with no customer outcome metric."
+    },
+    {
+      "id": "openai-retirement",
+      "beat": "frontier_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "https://help.openai.com/en/articles/9624314-model-release-notes"
+      ],
+      "new_fact": "OpenAI retired GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and Codex for eligible paid users, with stated exceptions.",
+      "new_takeaway": "Model retirement creates a version-substitution and regression-testing task rather than proving a replacement is equivalent for an existing workflow.",
+      "why_now": "The retirement occurred December 23.",
+      "previous_coverage": "The prior seven scripts covered Voyager and other releases, not this retirement or the migration-control takeaway.",
+      "uncertainty": "The release note gives no independent task-level migration, latency, cost, or regression result.",
+      "watch": "Replacement guidance, changed exception eligibility, and organization-specific regression evidence.",
+      "frontier_bar": "notable withdrawal or reversal: a completed retirement of models from ChatGPT Work and Codex access."
+    },
+    {
+      "id": "weather",
+      "beat": "weather",
+      "classification": "routine",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "https://beta.weather.gov/tools/afd/iln/99774822-7883-492e-951d-c555dbf3dc0c/"
+      ],
+      "new_fact": "NWS Wilmington forecast gusty post-front conditions and scattered snow showers with possible visibility and road impacts on Christmas Eve.",
+      "new_takeaway": "Current forecast and route checks are more useful than treating an overnight forecast discussion as a fixed travel promise.",
+      "why_now": "The forecast was updated December 23 for today.",
+      "previous_coverage": "Recent episodes mentioned holiday weather, but this uses the fresh post-front forecast and does not repeat a prior fixed outlook.",
+      "uncertainty": "Snow-shower placement, intensity, and road effects can change rapidly.",
+      "watch": "Current NWS forecast, road conditions, and carrier notices."
+    }
+  ],
+  "claim_check_exceptions": [
+    {
+      "claim": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+      "reason": "AP's publisher page was browser-reviewed at cutoff after the command-line fetch returned an unavailable shell; the account supports the stated truce extension and date."
+    },
+    {
+      "claim": "Associated Press",
+      "reason": "Publisher attribution was browser-reviewed; the claim checker may not extract it from a publisher shell."
+    },
+    {
+      "claim": "39",
+      "reason": "Research-cutoff minute, not a factual claim about an external source."
+    },
+    {
+      "claim": "Central Ohio",
+      "reason": "Regional descriptor, not a discrete sourced result."
+    },
+    {
+      "claim": "China",
+      "reason": "Country name in the browser-reviewed AP account of the bilateral truce."
+    },
+    {
+      "claim": "Chinese",
+      "reason": "Reference to a potential implementing notice, not a claim that one has issued."
+    },
+    {
+      "claim": "ChatGPT Work and Codex",
+      "reason": "The OpenAI release note identifies the products; claim extraction may combine a conjunction differently from the page text."
+    },
+    {
+      "claim": "Christmas Eve",
+      "reason": "Calendar descriptor and title of the official executive order."
+    },
+    {
+      "claim": "Coforge",
+      "reason": "The company press release was opened and reviewed at cutoff."
+    },
+    {
+      "claim": "Coforge Lexicon",
+      "reason": "The vendor's primary launch release supports the product name and stated capability; no performance claim is made on air."
+    },
+    {
+      "claim": "Columbus",
+      "reason": "Local listener descriptor and location of the cited NWS forecast area, not a separate factual result."
+    },
+    {
+      "claim": "Department of Administrative Services",
+      "reason": "The official order names the department, and its full name may be represented only by an acronym in a fetched PDF shell."
+    },
+    {
+      "claim": "Federal Financial Institutions Examination Council",
+      "reason": "The OCC bulletin identifies the FFIEC guide; extractor name grouping may exceed source tokenization."
+    },
+    {
+      "claim": "GPT",
+      "reason": "Generic model-family token; the precise retirements are supported by OpenAI's release note."
+    },
+    {
+      "claim": "GPT-five",
+      "reason": "Speech-formatted GPT-5.6 identifier; OpenAI's source uses the numeric model spelling."
+    },
+    {
+      "claim": "Governor Mike DeWine",
+      "reason": "The official executive order is on Governor DeWine's letterhead and bears his signature."
+    },
+    {
+      "claim": "Has Coforge",
+      "reason": "Claim-parser question-form artifact; the underlying Coforge product reference is sourced to the vendor release."
+    },
+    {
+      "claim": "Home Mortgage Disclosure Act",
+      "reason": "The OCC bulletin's title and text support the reference."
+    },
+    {
+      "claim": "National Weather Service",
+      "reason": "The cited NWS forecast discussion is a live operational source; all timing language is hedged and listeners are directed to current conditions."
+    },
+    {
+      "claim": "Office of the Comptroller of the Currency",
+      "reason": "The cited official OCC bulletin supports the issuer and date."
+    },
+    {
+      "claim": "OpenAI",
+      "reason": "The cited primary release note supports the retirement and listed exceptions."
+    },
+    {
+      "claim": "Ohio",
+      "reason": "State name in the official governor's executive order."
+    },
+    {
+      "claim": "Presidents Trump and Xi",
+      "reason": "The browser-reviewed AP report attributes the extension to the leaders' meeting; AP's command-line shell is separately excepted."
+    },
+    {
+      "claim": "Three things",
+      "reason": "Claim-parser artifact from the closing format; no factual statement needs a source."
+    },
+    {
+      "claim": "UAE-residency",
+      "reason": "Speech-formatted description of the OpenAI source's UAE inference-residency exception."
+    },
+    {
+      "claim": "United States and China",
+      "reason": "Names of the parties in the browser-reviewed AP report; AP's command-line shell is separately excepted."
+    },
+    {
+      "claim": "White House",
+      "reason": "Reference to a future decision point, not a claim that a decision has already issued."
+    },
+    {
+      "claim": "the FFIEC",
+      "reason": "The OCC bulletin identifies the FFIEC-issued guide; the abbreviated reference is supported by that official source."
+    }
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "notes": "Independently discovered eight candidates before consulting the prior tracker. Compared facts and takeaways against December 17-23 scripts. Five selected stories meet the 48-hour/effective-date rule: the trade extension, Ohio holiday effective date, OCC HMDA guide, Coforge launch, and OpenAI retirement. Weather is routine context only. The bank segment states vendor evidence and no metric; the frontier segment is a qualifying product-access withdrawal. All final claims, chapters, lending specificity, and the three closing watch items were editorially checked.",
+    "script_sha256": "b13d63d43c6612a2229cddab5fed759ba18a13cd065ae399117135c83ab62d7a"
+  }
+}

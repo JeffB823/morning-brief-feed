@@ -1,39 +1,27 @@
-# Story Tracker — updated 2026-12-23
+# Story Tracker — updated 2026-12-24
 
 Only active stories likely to move within five days.
 
-## Lucas County recount remediation
-- Last verified development: AP reported December 22 that Republican Ed Schimmel conceded Ohio’s Forty-fourth House District after Lucas County certified a recount that followed discovery of 2,567 omitted early in-person ballots.
-- Last takeaway: The completed contest points to ballot-accounting and reconciliation work; it does not establish a statewide failure.
-- Source: https://apnews.com/article/c71f1cc1a5787a61075c88197bee4b8b
-- Revisit trigger: County root-cause report, state corrective directive, published remediation, or documented pre-certification reconciliation control.
+## U.S.–China trade-truce extension
+- Last verified development: AP reported December 23 that the United States and China extended their tariff-capping trade truce through July 10, 2027.
+- Last takeaway: The new date is a procurement and contracting window, not a permanent settlement of tariff or technology-control policy.
+- Source: https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061
+- Revisit trigger: Published terms, Chinese implementing notice, White House action on the advanced-chip bill, or a tariff/technology-control change.
 
-## Columbus Flock contract transition
-- Last verified development: Axios reported December 22 that Columbus will allow its Flock Safety contract to end this week, without a named replacement vendor at cutoff.
-- Last takeaway: The immediate accountability issue is transition, data retention, access, and audit remediation—not a prediction about a successor vendor.
-- Source: https://www.axios.com/local/columbus/2026/12/22/columbus-city-council-police-flock-alpr-technology
-- Revisit trigger: Termination or transition notice, deletion instructions, audit response, replacement procurement, or published successor controls.
+## HMDA 2026 reporting guide
+- Last verified development: OCC Bulletin 2026-66 issued December 22 announces the FFIEC's updated 2026 HMDA reporting guide for data due March 1, 2027.
+- Last takeaway: This is a loan-data capture, register-QC, and submission-control update, not a borrower-eligibility rule.
+- Source: https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-66.html
+- Revisit trigger: FFIEC clarification, vendor configuration update, internal edit exception, examination finding, or March 1 submission result.
 
-## AI-chip export-control package
-- Last verified development: December 22 reporting said the Senate approved a bill on foreign meddling in advanced U.S. computer chips after House passage.
-- Last takeaway: A chamber action is a planning input; enforceable obligations depend on final enactment and implementing scope.
-- Source: https://www.fdd.org/overnight-brief/december-22-2026/
-- Revisit trigger: Presidential action, enacted text, effective date, or agency implementation notice.
+## Coforge Lexicon banking-AI launch
+- Last verified development: Coforge launched Lexicon on December 23 as a banking knowledge/context layer based on standards, regulations, and institution-specific knowledge.
+- Last takeaway: A shared AI context layer is valuable only if its sources, ownership, currency, and conflict resolution are testable; no operating metric has been disclosed.
+- Source: https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-lexicon-to-bring-trusted-domain-intelligence-to-enterprise-ai-for-financial-institutions
+- Revisit trigger: Named financial-institution deployment, reproducible task comparison, audit result, or evidence of changed-rule and conflicting-source handling.
 
-## Freddie Mac LPA v5.4 retirement
-- Last verified development: Freddie Mac’s January LPA release notes published December 17 say LPA v5.4 retires March 1, 2027.
-- Last takeaway: Sellers need submission, feedback-message, and exception testing; this is not a blanket borrower-credit rule.
-- Source: https://sf.freddiemac.com/docs/pdf/lpa-january-2027-release-notes.pdf
-- Revisit trigger: January release changes, vendor deployment calendar, or a feedback-message exception affecting live submissions.
-
-## KB Financial security-AI collaboration
-- Last verified development: A December 22 report described KB Financial’s December 18 discussions with OpenAI about AI development environments and vulnerability detection and verification.
-- Last takeaway: The named task is more specific than an aspiration, but no production quality, remediation, or customer metric is disclosed.
-- Source: https://m.ajupress.com/view/20261222101270274
-- Revisit trigger: Named pilot, measured detection quality, remediation-time result, published limitation, or deployment scope.
-
-## OpenAI Voyager
-- Last verified development: OpenAI announced Voyager on December 21 as a selective partner program, with GPT-Ada its first named model.
-- Last takeaway: Restricted access changes who can run frontier experiments; it does not establish a general product or measured productivity result.
-- Source: https://openai.com/news/product-releases/
-- Revisit trigger: Partner outcome with methodology, broader access, reliable third-party evaluation, or safety incident.
+## OpenAI work-model retirement
+- Last verified development: OpenAI reported December 23 that GPT-5.6 Sol and Terra were retired from specified ChatGPT Work and Codex paths, subject to stated exceptions.
+- Last takeaway: Model retirement requires task-level replacement testing and rollback planning; a supported replacement is not automatically equivalent.
+- Source: https://help.openai.com/en/articles/9624314-model-release-notes
+- Revisit trigger: Expanded exception, replacement guidance, task-level migration evidence, material regression report, or restored access.
