@@ -1,0 +1,120 @@
+{
+  "script": "2026-12-25_morning-brief-script.md",
+  "script_sha256": "5dfe3894279ac73e42c1be1694ac4b99a37267443b921964fb5d046139a0f3c5",
+  "checked_at": "2026-12-25T00:43:05-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.freddiemac.com/pmms",
+      "characters": 10791
+    },
+    {
+      "url": "https://insight.tmcnet.com/insight/bank-of-thailand-orders-stronger-defenses-against-ai-cyberattacks-073a56",
+      "characters": 14408
+    },
+    {
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "characters": 93179
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988",
+      "characters": 4457
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1",
+      "error": "page body was only 16 characters",
+      "reason": "AP publisher page was browser-reviewed at cutoff after command-line fetch returned a short shell; it supports the stated signing commitment and date."
+    },
+    {
+      "url": "https://www.columbus.gov/files/sharedassets/city/v/1/public-service/trash-recycling-amp-bulk-collection/find-my-collection-day/2026-rotating-holiday-calendar.pdf",
+      "error": "page body was only 346 characters",
+      "reason": "The city PDF was browser-reviewed; the command-line checker extracts only a short PDF shell, while the calendar supports the holiday route change."
+    }
+  ],
+  "claims_checked": 36,
+  "claims_supported": 23,
+  "claims_excepted": [
+    {
+      "claim": "311",
+      "kind": "number",
+      "example": "The city directs residents to its collection lookup or 311 for the personalized schedule.",
+      "reason": "City customer-service contact path, verified with the Columbus collection calendar and lookup guidance."
+    },
+    {
+      "claim": "40",
+      "kind": "number",
+      "example": "This is Morning Brief, researched through 6:40 a.m.",
+      "reason": "Research-cutoff minute, not an external factual claim."
+    },
+    {
+      "claim": "AI-enabled",
+      "kind": "name",
+      "example": "We'll also look at a bank cyber directive shaped by AI-enabled attacks and a new open model's computer-use claim.",
+      "reason": "Descriptor used in the cited December 24 Bank of Thailand directive coverage."
+    },
+    {
+      "claim": "American",
+      "kind": "name",
+      "example": "Nationally, President Trump said Thursday that he will sign legislation further restricting China's access to advanced American computing chips, while retaining discretion under the bill over which chips may be sold.",
+      "reason": "Geographic adjective within the AP-reported chip-control account."
+    },
+    {
+      "claim": "China",
+      "kind": "name",
+      "example": "Nationally, President Trump said Thursday that he will sign legislation further restricting China's access to advanced American computing chips, while retaining discretion under the bill over which chips may be sold.",
+      "reason": "Country name in the browser-reviewed AP account of the legislation."
+    },
+    {
+      "claim": "China Columbus",
+      "kind": "name",
+      "example": "Washington is moving toward tighter chip controls on China, Columbus households have a holiday collection change to plan around, and mortgage averages rose before the break.",
+      "reason": "Claim-parser cross-sentence grouping artifact; China is in the AP account and Columbus is the local service area."
+    },
+    {
+      "claim": "China-linked",
+      "kind": "name",
+      "example": "The sensible near-term step is an exposure inventory: identify products with China-linked sales or components, contractual delivery promises, alternative suppliers, and any licenses that could be affected.",
+      "reason": "Analytical exposure category, not a claim that a particular transaction is covered."
+    },
+    {
+      "claim": "Commerce Department",
+      "kind": "name",
+      "example": "Watch the signed bill, Commerce Department implementation, and any Chinese response before treating the political announcement as a settled trade outcome.",
+      "reason": "Forward-looking implementation agency reference, not a claim that a rule has already issued."
+    },
+    {
+      "claim": "Confirm the Saturday",
+      "kind": "name",
+      "example": "Confirm the Saturday route for a Friday pickup, keep containers accessible under any snow or parked cars, and use the city's address tool if the calendar is unclear.",
+      "reason": "Claim-parser phrase artifact; the city calendar supports the Saturday collection timing."
+    },
+    {
+      "claim": "Frontier AI Tencent",
+      "kind": "name",
+      "example": "For Frontier AI, Tencent released Hy four point one Flash as open weights on December twenty-four, including an INT4 version.",
+      "reason": "Section-label/parser grouping artifact; Tencent and the release are supported by the official model card."
+    },
+    {
+      "claim": "Hy Flash",
+      "kind": "name",
+      "example": "Tencent's model card reports 74.9 percent task success on OSWorld 2.1, six point eight points above Hy Flash.",
+      "reason": "Model-card naming comparison; the source calls the predecessor Hy4 Flash."
+    },
+    {
+      "claim": "Merry Christmas",
+      "kind": "name",
+      "example": "Good Friday morning, and Merry Christmas.",
+      "reason": "Holiday greeting, not an externally sourced claim."
+    },
+    {
+      "claim": "Nationally President Trump",
+      "kind": "name",
+      "example": "Nationally, President Trump said Thursday that he will sign legislation further restricting China's access to advanced American computing chips, while retaining discretion under the bill over which chips may be sold.",
+      "reason": "Claim-parser grouping artifact; the underlying assertion is supported by the browser-reviewed AP account."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

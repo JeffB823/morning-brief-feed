@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "cutoff": "2026-12-25T06:40:00-05:00",
+  "history_compared": [
+    "2026-12-18_morning-brief-script.md",
+    "2026-12-19_morning-brief-script.md",
+    "2026-12-20_morning-brief-script.md",
+    "2026-12-21_morning-brief-script.md",
+    "2026-12-22_morning-brief-script.md",
+    "2026-12-23_morning-brief-script.md",
+    "2026-12-24_morning-brief-script.md"
+  ],
+  "candidates": [
+    {"id":"chip-controls","beat":"national","event_date":"2026-12-24","publication_date":"2026-12-24","source":"https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1","decision":"selected; presidential commitment to sign a chip-control bill is a new execution-stage development"},
+    {"id":"columbus-collection","beat":"columbus","event_date":"2026-12-25","publication_date":"2026-11-01","source":"https://www.columbus.gov/files/sharedassets/city/v/1/public-service/trash-recycling-amp-bulk-collection/find-my-collection-day/2026-rotating-holiday-calendar.pdf","decision":"selected; Christmas Day is the effective operational date for address-specific collection shifts"},
+    {"id":"freddie-pmms","beat":"home_lending","event_date":"2026-12-24","publication_date":"2026-12-24","source":"https://www.freddiemac.com/pmms","decision":"selected; both standard fixed-term averages rose and change active payment-and-lock comparisons"},
+    {"id":"thailand-bank-cyber","beat":"bank_ai","event_date":"2026-12-24","publication_date":"2026-12-24","source":"https://insight.tmcnet.com/insight/bank-of-thailand-orders-stronger-defenses-against-ai-cyberattacks-073a56","decision":"selected; fresh banking supervisory directive names an AI-enabled resilience failure mode but contains no deployment metrics"},
+    {"id":"hy41-flash","beat":"frontier_ai","event_date":"2026-12-24","publication_date":"2026-12-24","source":"https://huggingface.co/tencent/Hy4.1-flash","decision":"selected; new official open-weight computer-use model card with a stated benchmark comparison"},
+    {"id":"ukraine-ceasefire","beat":"national","event_date":"2026-12-24","publication_date":"2026-12-24","source":"https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482","decision":"rejected; important but less specific for the brief’s operational promise than chip-control implementation"},
+    {"id":"openai-oversight","beat":"frontier_ai","event_date":"2026-12-24","publication_date":"2026-12-24","source":"https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f","decision":"rejected; policy advocacy rather than a named practical capability or implementation change"},
+    {"id":"cmh-holiday-travel","beat":"columbus","event_date":"2026-12-19","publication_date":"2026-12-18","source":"https://flycolumbus.com/columbus-airports-prepare-for-busy-winter-holiday-travel-season/","decision":"rejected; useful context but outside the preferred freshness window and already anticipated in recent coverage"}
+  ],
+  "stories": [
+    {"id":"chip-controls","beat":"national","classification":"fresh","event_date":"2026-12-24","publication_date":"2026-12-24","sources":["https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"],"new_fact":"President Trump said he will sign legislation restricting China’s access to advanced U.S. computing chips while retaining stated discretion over sales.","new_takeaway":"Companies need an exposure inventory and must wait for enacted text and implementing rules before treating individual shipments as prohibited.","why_now":"The signing commitment was reported December 24.","previous_coverage":"December 24 covered a trade-truce extension, not this signing commitment or an export-control implementation workflow.","uncertainty":"The enacted text, signature timing, covered products, licenses, and agency implementation are not available at cutoff.","watch":"Signature, Commerce Department rules, license guidance, and a Chinese response.","carryover":true},
+    {"id":"columbus-collection","beat":"columbus","classification":"fresh","event_date":"2026-12-25","publication_date":"2026-11-01","sources":["https://www.columbus.gov/files/sharedassets/city/v/1/public-service/trash-recycling-amp-bulk-collection/find-my-collection-day/2026-rotating-holiday-calendar.pdf"],"new_fact":"Christmas Day triggers Columbus collection schedule changes, including a Saturday collection for regular Friday service outside the color schedule.","new_takeaway":"Address-specific route confirmation is more useful than assuming all households follow one holiday timetable.","why_now":"The published service change becomes effective today.","previous_coverage":"December 24 discussed Ohio executive-agency closures; this is a distinct city household-service operation with a different affected workflow.","uncertainty":"Color schedules and route timing vary by address.","watch":"The city collection lookup, 311, and Saturday route completion."},
+    {"id":"freddie-pmms","beat":"home_lending","classification":"fresh","event_date":"2026-12-24","publication_date":"2026-12-24","sources":["https://www.freddiemac.com/pmms"],"new_fact":"Freddie Mac’s December 24 PMMS shows 7.21% for 30-year fixed and 6.59% for 15-year fixed, each higher than the prior week.","new_takeaway":"A new survey reading calls for a controlled rerun of the selected borrower scenario, not a generic prediction about every quote or approval.","why_now":"Freddie Mac released the survey December 24.","previous_coverage":"December 18 covered a divergent weekly rate move; this new print has both common terms higher and a different active-file takeaway.","uncertainty":"The survey is not a borrower quote, rate lock, funded-loan measure, or lender capacity data.","watch":"Live lender pricing, Treasury reopening, and changes to active-file disclosures."},
+    {"id":"thailand-bank-cyber","beat":"bank_ai","classification":"fresh","event_date":"2026-12-24","publication_date":"2026-12-24","sources":["https://insight.tmcnet.com/insight/bank-of-thailand-orders-stronger-defenses-against-ai-cyberattacks-073a56"],"new_fact":"The Bank of Thailand directed covered financial institutions to strengthen continuous monitoring, access controls, vulnerability treatment, and recovery preparation for AI-enabled cyber threats.","new_takeaway":"The usable decision is to test the restoration path and privileged identities, not to infer a quantified benefit from an announced supervisory expectation.","why_now":"The directive was reported December 24.","previous_coverage":"Recent episodes covered vendor banking products and agent platforms, not this regulator-led cyber-resilience operating change.","uncertainty":"Public reporting provides no named institution, baseline, incident count, implementation outcome, or effectiveness measure.","watch":"Underlying regulator notice, bank exercise results, implementation details, or public incident analyses."},
+    {"id":"hy41-flash","beat":"frontier_ai","classification":"fresh","event_date":"2026-12-24","publication_date":"2026-12-24","sources":["https://huggingface.co/tencent/Hy4.1-flash"],"new_fact":"Tencent released Hy4.1 Flash and an INT4 version as open weights, with a model-card claim of 74.9% OSWorld 2.1 task success, 6.8 points above Hy Flash.","new_takeaway":"The useful action is an own-environment, nonproduction computer-use evaluation that measures errors and recovery—not extrapolating a vendor benchmark to connected operations.","why_now":"The official weights and model card were released December 24.","previous_coverage":"The prior seven scripts did not cover Tencent Hy4.1 Flash or its computer-use benchmark claim.","uncertainty":"The benchmark is vendor-reported and does not establish independent task performance, serving cost, safety, or reliability in a financial workflow.","watch":"Independent benchmark reproduction, tool-chain support, task-error evidence, and license review."},
+    {"id":"weather","beat":"weather","classification":"routine","event_date":"2026-12-25","publication_date":"2026-12-25","sources":["https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988"],"new_fact":"Christmas travel conditions require a current forecast and road check.","new_takeaway":"Live conditions are more useful than treating an earlier forecast as a fixed promise.","why_now":"The forecast is current operational context.","previous_coverage":"No fixed numerical forecast is repeated.","uncertainty":"Conditions and road impacts can change.","watch":"Current National Weather Service forecast and Ohio road conditions."}
+  ],
+  "claim_check_exceptions": [
+    {"claim":"https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1","reason":"AP publisher page was browser-reviewed at cutoff after command-line fetch returned a short shell; it supports the stated signing commitment and date."},
+    {"claim":"https://www.columbus.gov/files/sharedassets/city/v/1/public-service/trash-recycling-amp-bulk-collection/find-my-collection-day/2026-rotating-holiday-calendar.pdf","reason":"The city PDF was browser-reviewed; the command-line checker extracts only a short PDF shell, while the calendar supports the holiday route change."},
+    {"claim":"311","reason":"City customer-service contact path, verified with the Columbus collection calendar and lookup guidance."},
+    {"claim":"40","reason":"Research-cutoff minute, not an external factual claim."},
+    {"claim":"AI-enabled","reason":"Descriptor used in the cited December 24 Bank of Thailand directive coverage."},
+    {"claim":"American","reason":"Geographic adjective within the AP-reported chip-control account."},
+    {"claim":"China","reason":"Country name in the browser-reviewed AP account of the legislation."},
+    {"claim":"China Columbus","reason":"Claim-parser cross-sentence grouping artifact; China is in the AP account and Columbus is the local service area."},
+    {"claim":"China-linked","reason":"Analytical exposure category, not a claim that a particular transaction is covered."},
+    {"claim":"Commerce Department","reason":"Forward-looking implementation agency reference, not a claim that a rule has already issued."},
+    {"claim":"Confirm the Saturday","reason":"Claim-parser phrase artifact; the city calendar supports the Saturday collection timing."},
+    {"claim":"Frontier AI Tencent","reason":"Section-label/parser grouping artifact; Tencent and the release are supported by the official model card."},
+    {"claim":"Hy Flash","reason":"Model-card naming comparison; the source calls the predecessor Hy4 Flash."},
+    {"claim":"Merry Christmas","reason":"Holiday greeting, not an externally sourced claim."},
+    {"claim":"Nationally President Trump","reason":"Claim-parser grouping artifact; the underlying assertion is supported by the browser-reviewed AP account."}
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "script_sha256": "5dfe3894279ac73e42c1be1694ac4b99a37267443b921964fb5d046139a0f3c5"
+  }
+}
