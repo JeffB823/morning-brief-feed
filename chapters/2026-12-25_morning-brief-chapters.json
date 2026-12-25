@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 34.325
+    },
+    {
+      "title": "Chip controls",
+      "start": 34.325,
+      "end": 177.8
+    },
+    {
+      "title": "Columbus service calendar",
+      "start": 177.8,
+      "end": 300.775
+    },
+    {
+      "title": "Home Lending",
+      "start": 300.775,
+      "end": 476.65
+    },
+    {
+      "title": "AI in Banking",
+      "start": 476.65,
+      "end": 620.925
+    },
+    {
+      "title": "Frontier AI",
+      "start": 620.925,
+      "end": 760.75
+    },
+    {
+      "title": "Markets and weather",
+      "start": 760.75,
+      "end": 792.925
+    },
+    {
+      "title": "Watch next",
+      "start": 792.925,
+      "end": 815.375
+    }
+  ]
+}
