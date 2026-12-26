@@ -1,0 +1,123 @@
+{
+  "script": "2026-12-26_morning-brief-script.md",
+  "script_sha256": "808f0af871c175c9634b8a3744c9a00ee329894937e3f52b91795d5a220d655c",
+  "checked_at": "2026-12-26T00:48:45-0500",
+  "sources_fetched": [
+    {
+      "url": "https://kingartscomplex.com/event/umoja-opening-ceremony-kwanzaa-2026/",
+      "characters": 1373
+    },
+    {
+      "url": "https://capitalmarkets.freddiemac.com/mbs/docs/f515news.pdf",
+      "characters": 80906
+    },
+    {
+      "url": "https://www.coloradosos.gov/CCR/eDocketDetails.do?trackingNum=2026-00360",
+      "characters": 3145
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "characters": 93238
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+      "characters": 26611
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988",
+      "characters": 4136
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/0eebcec812ed50b7eaac1e8b51618dbe",
+      "error": "page body was only 16 characters",
+      "reason": "AP\u2019s command-line response was only a short shell; the publisher page was browser-reviewed at the research cutoff and supports the December 25 travel-disruption account."
+    }
+  ],
+  "claims_checked": 39,
+  "claims_supported": 26,
+  "claims_excepted": [
+    {
+      "claim": "AI-review",
+      "kind": "name",
+      "example": "Holiday travel is still being reshaped by a cross-country storm, Columbus begins Kwanzaa 614 this afternoon, mortgage-market teams get a revised data-release calendar, Colorado makes AI-review requirements concrete, and a newly public open model offers a large context window but not a free pass to production.",
+      "reason": "Claim-parser hyphen artifact for the Colorado rule\u2019s official AI-rule docket."
+    },
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "The Associated Press reports that travel disruption stretched into the long weekend as snow, wind, flooding, and road conditions hit different regions.",
+      "reason": "Publisher attribution for the browser-reviewed AP reporting cited for the travel story."
+    },
+    {
+      "claim": "Banking",
+      "kind": "name",
+      "example": "In AI in Banking, the fresh change is a regulatory operating requirement, not a vendor pitch.",
+      "reason": "Section label/parser artifact, not a separate factual assertion."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "This is a scheduled use of a named Central Ohio venue, with a defined time, organizers, neighborhood activity, transportation decisions, and household planning around it.",
+      "reason": "Geographic description of the Columbus event\u2019s local audience, not a sourced numerical claim."
+    },
+    {
+      "claim": "Christmas Day",
+      "kind": "name",
+      "example": "Nationally, the practical holiday story is not a fresh forecast headline; it is the operational aftermath of the storm that delayed and canceled hundreds of flights on Christmas Day.",
+      "reason": "Date descriptor supported by the cited AP December 25 report."
+    },
+    {
+      "claim": "Fannie Mae",
+      "kind": "name",
+      "example": "Freddie Mac said December twenty-first that it is moving part of its previously announced January single-family mortgage-backed-securities disclosure enhancements to February twenty-second, in alignment with Fannie Mae.",
+      "reason": "Named in Freddie Mac\u2019s cited disclosure-calendar announcement."
+    },
+    {
+      "claim": "Freddie",
+      "kind": "name",
+      "example": "Freddie's notice concerns disclosure timing and scope for mortgage-backed securities.",
+      "reason": "Short reference to the cited Freddie Mac issuer announcement."
+    },
+    {
+      "claim": "Freddie Mac",
+      "kind": "name",
+      "example": "Freddie Mac said December twenty-first that it is moving part of its previously announced January single-family mortgage-backed-securities disclosure enhancements to February twenty-second, in alignment with Fannie Mae.",
+      "reason": "Issuer and disclosure-calendar details are supported by Freddie Mac\u2019s cited December 21 notice."
+    },
+    {
+      "claim": "King-Lincoln Bronzeville",
+      "kind": "name",
+      "example": "For families and visitors, the operational detail is more useful than a generic holiday mention: it is today, it is in King-Lincoln Bronzeville, and it has a specific evening window.",
+      "reason": "Local-neighborhood descriptor for the listed King Arts Complex venue; the event source supplies the street address."
+    },
+    {
+      "claim": "Loan Level Directed Collateral",
+      "kind": "name",
+      "example": "Loan Level Directed Collateral and current-interest-rate information for adjustable-rate mortgages are still scheduled for January twenty-fifth.",
+      "reason": "Field name supported by Freddie Mac\u2019s cited announcement."
+    },
+    {
+      "claim": "Second Freddie Mac January",
+      "kind": "name",
+      "example": "Second, Freddie Mac's January twenty-fifth and February twenty-second disclosure implementation materials.",
+      "reason": "Claim-parser grouping across watch-item prose; the actual dates and issuer are supported by the Freddie Mac notice."
+    },
+    {
+      "claim": "Tencent",
+      "kind": "name",
+      "example": "That makes this different from yesterday's Tencent computer-use model.",
+      "reason": "Historical comparison to the prior episode\u2019s separately sourced model coverage, not a new claim about the current story."
+    },
+    {
+      "claim": "Third Colorado",
+      "kind": "name",
+      "example": "Third, Colorado guidance or real-world testing that shows whether a reviewer can genuinely alter an automated financial decision.",
+      "reason": "Claim-parser grouping across the third watch item; Colorado\u2019s rule publication and effective-date discussion are sourced to the official docket."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
