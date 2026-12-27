@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 31.325
+    },
+    {
+      "title": "National pressure points",
+      "start": 31.325,
+      "end": 200.025
+    },
+    {
+      "title": "Columbus safety",
+      "start": 200.025,
+      "end": 315.075
+    },
+    {
+      "title": "Home Lending",
+      "start": 315.075,
+      "end": 447.175
+    },
+    {
+      "title": "AI in Banking",
+      "start": 447.175,
+      "end": 609.125
+    },
+    {
+      "title": "Frontier AI",
+      "start": 609.125,
+      "end": 754.575
+    },
+    {
+      "title": "Markets and weather",
+      "start": 754.575,
+      "end": 770.6
+    },
+    {
+      "title": "Watch next",
+      "start": 770.6,
+      "end": 795.7
+    }
+  ]
+}
