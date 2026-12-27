@@ -1,0 +1,97 @@
+{
+  "script": "2026-12-27_morning-brief-script.md",
+  "script_sha256": "ab798cec326995e5ad741a2e9a537e2767b903a5db1a16b41053c3e59cf67c5e",
+  "checked_at": "2026-12-27T00:42:41-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.aol.com/articles/one-killed-three-injured-south-141259000.html",
+      "characters": 4976
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-29/html/2026-22038.htm",
+      "characters": 21239
+    },
+    {
+      "url": "https://openai.com/news/product-releases/",
+      "characters": 2973
+    },
+    {
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "characters": 21387
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988",
+      "characters": 3848
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4",
+      "error": "page body was only 16 characters",
+      "reason": "AP returned a short command-line shell; the publisher result was browser-reviewed at the stated cutoff and supports the reported Dominican fuel seizure."
+    },
+    {
+      "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
+      "error": "page body was only 16 characters",
+      "reason": "AP returned a short command-line shell; the publisher result was browser-reviewed at the stated cutoff and supports the early-week East Coast forecast risk."
+    },
+    {
+      "url": "https://www.columbus.gov/Services/Public-Safety/Find-a-Police-Report",
+      "error": "page body was only 253 characters",
+      "reason": "The City page is a short public-records landing page; it was retained only for the route to an eventual police report, not as evidence of the crash facts."
+    },
+    {
+      "url": "https://www.rd.usda.gov/newsroom/news-release/usda-rural-development-rural-housing-service-publishes-final-rule-increase-affordable-housing",
+      "error": "page body was only 324 characters",
+      "reason": "USDA returned a short command-line page, while the parallel Federal Register source was fetchable and was read alongside the official USDA release."
+    },
+    {
+      "url": "https://apnews.com/article/63f72f88299f32a39278ca4db9e6df96",
+      "error": "page body was only 16 characters",
+      "reason": "AP returned a short command-line shell; the publisher result was browser-reviewed at the stated cutoff for the bank restrictions on consumer AI agents."
+    }
+  ],
+  "claims_checked": 27,
+  "claims_supported": 21,
+  "claims_excepted": [
+    {
+      "claim": "AI-agent",
+      "kind": "name",
+      "example": "We are adding a lane-eight boundary row for consumer-authorized AI-agent access.",
+      "reason": "Parser hyphen artifact for the described consumer AI-agent access category; the story\u2019s AP source is cited and browser-reviewed."
+    },
+    {
+      "claim": "Caribbean",
+      "kind": "name",
+      "example": "Why should a listener treat a ship seizure as more than one dramatic Caribbean headline?",
+      "reason": "Regional descriptor for the cited Dominican Republic-to-Cuba fuel story, not a separately sourced entity claim."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "In Central Ohio, check the latest National Weather Service forecast before travel.",
+      "reason": "Geographic descriptor for the local weather context, not a separately sourced entity claim."
+    },
+    {
+      "claim": "Cuba",
+      "kind": "name",
+      "example": "A fuel seizure tied to Cuba is widening the holiday-week pressure campaign; Columbus detectives are investigating a fatal South Side crash; and a USDA mortgage rule becomes real tomorrow.",
+      "reason": "The cited AP report and browser review support the Cuba destination and supply-pressure context."
+    },
+    {
+      "claim": "Dominican",
+      "kind": "name",
+      "example": "Dominican authorities said Saturday they seized seventy thousand gallons of diesel from a ship headed to the island, while Washington's pressure campaign has already sharpened concern about possible U.S.",
+      "reason": "The cited AP report and browser review identify Dominican authorities in the fuel-seizure account."
+    },
+    {
+      "claim": "East Coast",
+      "kind": "name",
+      "example": "Associated Press reporting says the holiday storm has eased in some places, but a fresh system could again affect the East Coast early this week.",
+      "reason": "The cited AP report and browser review support the forecast regional description."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
