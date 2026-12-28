@@ -9,37 +9,37 @@
     {
       "title": "National policy",
       "start": 31.4,
-      "end": 194.45
+      "end": 170.65
     },
     {
       "title": "Columbus transit",
-      "start": 194.45,
-      "end": 309.975
+      "start": 170.65,
+      "end": 286.175
     },
     {
       "title": "Home Lending",
-      "start": 309.975,
-      "end": 487.475
+      "start": 286.175,
+      "end": 436.325
     },
     {
       "title": "AI in Banking",
-      "start": 487.475,
-      "end": 643.025
+      "start": 436.325,
+      "end": 567.625
     },
     {
       "title": "Frontier AI",
-      "start": 643.025,
-      "end": 764.0
+      "start": 567.625,
+      "end": 688.6
     },
     {
       "title": "Markets and weather",
-      "start": 764.0,
-      "end": 791.125
+      "start": 688.6,
+      "end": 715.725
     },
     {
       "title": "Watch next",
-      "start": 791.125,
-      "end": 815.475
+      "start": 715.725,
+      "end": 740.075
     }
   ]
 }
