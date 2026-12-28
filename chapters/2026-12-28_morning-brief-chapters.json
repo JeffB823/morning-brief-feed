@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 31.4
+    },
+    {
+      "title": "National policy",
+      "start": 31.4,
+      "end": 194.45
+    },
+    {
+      "title": "Columbus transit",
+      "start": 194.45,
+      "end": 309.975
+    },
+    {
+      "title": "Home Lending",
+      "start": 309.975,
+      "end": 487.475
+    },
+    {
+      "title": "AI in Banking",
+      "start": 487.475,
+      "end": 643.025
+    },
+    {
+      "title": "Frontier AI",
+      "start": 643.025,
+      "end": 764.0
+    },
+    {
+      "title": "Markets and weather",
+      "start": 764.0,
+      "end": 791.125
+    },
+    {
+      "title": "Watch next",
+      "start": 791.125,
+      "end": 815.475
+    }
+  ]
+}
