@@ -1,0 +1,102 @@
+{
+  "script": "2026-12-28_morning-brief-script.md",
+  "script_sha256": "a3d452876e11e2f94ab13ac0cfbb3e2eec147970f62e3d6692933d43ff41f4cf",
+  "checked_at": "2026-12-28T00:44:28-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.porchherald.com/columbus/",
+      "characters": 5378
+    },
+    {
+      "url": "https://www.cota.com/",
+      "characters": 6523
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-29/html/2026-22038.htm",
+      "characters": 21239
+    },
+    {
+      "url": "https://openai.com/news/",
+      "characters": 3064
+    },
+    {
+      "url": "https://community.openai.com/c/announcements/6?page=1",
+      "characters": 3372
+    },
+    {
+      "url": "https://www.freddiemac.com/pmms",
+      "characters": 10791
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9612&lon=-82.9988",
+      "characters": 3798
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+      "error": "page body was only 16 characters",
+      "reason": "AP serves a short command-line shell. The publisher result was browser-reviewed at the stated cutoff and supports the reported presidential decision and January 1 effective date."
+    },
+    {
+      "url": "https://www.rd.usda.gov/newsroom/news-release/usda-rural-development-rural-housing-service-publishes-final-rule-increase-affordable-housing",
+      "error": "page body was only 324 characters",
+      "reason": "USDA can return a short command-line shell; the parallel Federal Register source was fetchable and was checked for the rule and effective-date details."
+    }
+  ],
+  "claims_checked": 28,
+  "claims_supported": 20,
+  "claims_excepted": [
+    {
+      "claim": "Associated Press",
+      "kind": "name",
+      "example": "Associated Press reporting says the measure adds tougher requirements for highly advanced U.S.",
+      "reason": "Publisher attribution for the cited AP article; the short command-line shell is separately documented and the article was browser-reviewed at cutoff."
+    },
+    {
+      "claim": "Banking",
+      "kind": "name",
+      "example": "In AI in Banking, today's item is a dated specialist update, not one of the fresh-story credits.",
+      "reason": "Program chapter label rather than a separate factual assertion; the named vendor product and banking workflow claims are cited in the OpenAI announcement."
+    },
+    {
+      "claim": "Bay Two",
+      "kind": "name",
+      "example": "COTA's current service information says Line Six moved to Bay Four and Line Ten moved to Bay Two.",
+      "reason": "The cited local current-service listing identifies Line 10's numeric Bay 2 assignment; the spoken form is a narration equivalent."
+    },
+    {
+      "claim": "China",
+      "kind": "name",
+      "example": "Why is the effective date more important than another round of rhetoric over China and chips?",
+      "reason": "The cited AP article describes the advanced-chip export-control dispute involving China; no independent geopolitical claim is made beyond that report."
+    },
+    {
+      "claim": "Export Controls Modernization Act",
+      "kind": "name",
+      "example": "The national development to watch is the Export Controls Modernization Act reaching its implementation window.",
+      "reason": "The cited AP article identifies the legislation and its reported effective-date context."
+    },
+    {
+      "claim": "Line Six",
+      "kind": "name",
+      "example": "COTA's current service information says Line Six moved to Bay Four and Line Ten moved to Bay Two.",
+      "reason": "The local COTA service listing uses the numeric route; the spoken ordinal is a narration equivalent."
+    },
+    {
+      "claim": "Line Ten",
+      "kind": "name",
+      "example": "What should a regular Line Six or Line Ten rider do differently this morning?",
+      "reason": "The local COTA service listing uses the numeric route; the spoken ordinal is a narration equivalent."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "President Trump said Sunday that he would not sign the legislation, but would allow it to become law without his signature.",
+      "reason": "The cited AP article attributes the stated decision to the president; the publisher article was browser-reviewed at cutoff."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

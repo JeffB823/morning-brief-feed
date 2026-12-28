@@ -1,45 +1,33 @@
-# Story Tracker — updated 2026-12-27
+# Story Tracker — updated 2026-12-28
 
 Only active stories likely to move within five days.
 
-## Cuba fuel-supply pressure
-- Last verified development: Dominican authorities said December 26 they seized 70,000 gallons of diesel from a ship headed to Cuba.
-- Last takeaway: Fuel logistics are a concrete escalation channel, but the seizure alone does not establish a blockade or imminent military action.
-- Source: https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4
-- Revisit trigger: Official case documents, further seizures, verified fuel-supply interruption, or a formal U.S. policy change.
-
-## Post-holiday East Coast storm risk
-- Last verified development: AP reported December 26 that a new system could affect East Coast travel early in the coming week after the holiday storm.
-- Last takeaway: Return travelers should refresh operator and local-weather checks near departure rather than use yesterday’s cleared itinerary.
-- Source: https://apnews.com/article/629c52aedba8488833bcb722da8a9239
-- Revisit trigger: NWS warnings, major carrier waivers, airport/rail disruption, or verified network normalization.
+## Advanced-chip export controls
+- Last verified development: AP reported December 28 that the president would allow the Export Controls Modernization Act to become law, with advanced-chip restrictions set to take effect January 1.
+- Last takeaway: The operational question is product and transaction classification under the final legal and agency terms, not the political headline alone.
+- Source: https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d
+- Revisit trigger: Enacted text, Commerce implementation guidance, license instructions, company shipment disclosures, or transition terms.
 
 ## USDA income-producing ADU rule
-- Last verified development: USDA’s Single Family Housing Guaranteed Loan Program rule permitting eligible properties with income-producing ADUs takes effect December 28, while projected rent remains excluded from qualification.
-- Last takeaway: Lenders must separate property eligibility from borrower-income treatment in rules, LOS logic, review, and borrower communication.
+- Last verified development: USDA’s Single Family Housing Guaranteed Loan Program rule permitting eligible properties with income-producing ADUs took effect December 28 while excluding prospective rent from borrower qualification.
+- Last takeaway: Property eligibility and qualifying-income calculation must remain distinct in sales, LOS, underwriting, appraisal, QC, and borrower communication.
 - Source: https://www.rd.usda.gov/newsroom/news-release/usda-rural-development-rural-housing-service-publishes-final-rule-increase-affordable-housing
 - Revisit trigger: Handbook revisions, lender overlays, vendor release notes, early exception patterns, or a borrower-eligibility clarification.
 
-## Consumer AI-agent account access
-- Last verified development: AP reported December 24 that financial institutions are blocking or restricting consumer AI-agent access to accounts.
-- Last takeaway: A bank needs explicit boundaries for view, request, initiation, authorization, logging, and reversal before an external agent can interact with an account.
-- Source: https://apnews.com/article/63f72f88299f32a39278ca4db9e6df96
-- Revisit trigger: Named bank terms, an authorization interface, incident data, a consumer outcome, or regulator guidance.
+## Spring Street Terminal routing
+- Last verified development: Current Columbus service information reported Line 6 at Bay 4 and Line 10 at Bay 2 at Spring Street Terminal.
+- Last takeaway: Transfer-point details can materially change a commute even when the route schedule is unchanged.
+- Source: https://www.cota.com/
+- Revisit trigger: Dated COTA rider alert, construction notice, trip-planner revision, or route-service change.
 
-## Freddie Mac MBS disclosure calendar
-- Last verified development: Freddie Mac’s December 21 notice retained specified January 25 disclosure changes and moved other planned enhancements to February 22.
-- Last takeaway: Capital-markets data teams need separate January and February testing, file-production, and counterparty communication plans.
-- Source: https://capitalmarkets.freddiemac.com/mbs/docs/f515news.pdf
-- Revisit trigger: January technical files, vendor release notes, test guidance, exceptions, or the January 25 implementation.
+## OpenAI financial-services workspace
+- Last verified development: OpenAI’s December 22 product entry described ChatGPT for Financial Services with financial reasoning, search, company-screening tools, and expanded financial data.
+- Last takeaway: A finance-oriented AI interface is a vendor-evaluation hypothesis until a named user supplies a fixed task, baseline, source-provenance and correction evidence.
+- Source: https://openai.com/news/
+- Revisit trigger: Named bank adoption, data/retention documentation, a versioned evaluation, or a measured production result.
 
-## Colorado automated-decision rules
-- Last verified development: Colorado’s permanent ADMT and conversational-AI rules were published December 25 and are effective January 14, 2027.
-- Last takeaway: An in-scope consequential-decision process needs a reviewer with actual authority and a reconstructable record, not a nominal approval step.
-- Source: https://www.coloradosos.gov/CCR/eDocketDetails.do?trackingNum=2026-00360
-- Revisit trigger: State guidance, scope clarification, litigation, named financial-institution preparation, or measured review evidence.
-
-## Ling-3.3-flash open weights
-- Last verified development: InclusionAI’s December 25 model-card and repository commits made Ling-3.3-flash public under an MIT license.
-- Last takeaway: Local evaluation gains version and data-boundary control while taking on compute, security, monitoring, and rollback responsibility.
-- Source: https://huggingface.co/inclusionAI/Ling-3.3-flash
-- Revisit trigger: Independent unchanged-task evaluation, serving availability, cost and reliability evidence, or security findings.
+## GPT-6.3 Astra
+- Last verified development: The December 28 announcement entry described stronger coding, native audio/video understanding, and persistent mode.
+- Last takeaway: Multimodal persistence is only useful in a regulated workflow after bounded task evaluation, access limits, correction measurement, and a human stop owner.
+- Source: https://community.openai.com/c/announcements/6?page=1
+- Revisit trigger: System card, access or pricing terms, independent replication, or a disclosed fixed-task comparison.
