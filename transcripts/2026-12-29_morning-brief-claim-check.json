@@ -1,0 +1,192 @@
+{
+  "script": "2026-12-29_morning-brief-script.md",
+  "script_sha256": "14a99e841cea15ec77a6bb5d16d27b97fa7b0e27de2cf072725400d0d29a4756",
+  "checked_at": "2026-12-29T00:42:20-0500",
+  "sources_fetched": [
+    {
+      "url": "https://travel.yahoo.com/advice/article/a-powerful-noreaster-is-disrupting-thousands-of-flights-heres-what-to-do-if-yours-is-delayed-or-canceled-192236894.html",
+      "characters": 24880
+    },
+    {
+      "url": "https://www.track.fly/airport/CMH",
+      "characters": 5724
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-long-do-i-have-to-rescind-when-does-the-right-of-rescission-start-en-187/",
+      "characters": 5011
+    },
+    {
+      "url": "https://www.law.cornell.edu/cfr/text/12/1026.23",
+      "characters": 11258
+    },
+    {
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/2/",
+      "characters": 4794
+    },
+    {
+      "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "characters": 36267
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "characters": 68433
+    },
+    {
+      "url": "https://npdev.ai/news/ai/2026-12-28",
+      "characters": 14877
+    },
+    {
+      "url": "https://www.timeanddate.com/weather/usa/columbus",
+      "characters": 5895
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1",
+      "error": "page body was only 16 characters",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "url": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217",
+      "error": "page body was only 16 characters",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    },
+    {
+      "url": "https://www.albawaba.com/business/pr/globant-selected-first-abu-dhabi-bank-1644215",
+      "error": "page body was only 122 characters",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+      "error": "page body was only 16 characters",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. AP Monday closing report lists Nasdaq composite down 0.4 percent."
+    }
+  ],
+  "claims_checked": 46,
+  "claims_supported": 26,
+  "claims_excepted": [
+    {
+      "claim": "Americans",
+      "kind": "name",
+      "example": "Embassy told Americans in Cuba to shelter in place and stay out of sight, according to the AP.",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "Cuban",
+      "kind": "name",
+      "example": "President Trump said the target was a Cuban missile and drone program and argued that it threatened the United States.",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "Eastern",
+      "kind": "name",
+      "example": "The flight tracking service Track Fly counted nineteen domestic departures due out in the two hours ending at eight Eastern.",
+      "reason": "CMH snapshot explicitly dated 8 pm EST."
+    },
+    {
+      "claim": "F-35",
+      "kind": "name",
+      "example": "The Associated Press reports that the American military used F-35 fighters.",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "FAB First",
+      "kind": "name",
+      "example": "In a December twenty-eighth disclosure, technology supplier Globant described its work on the bank's FAB First app.",
+      "reason": "Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "claim": "First Abu Dhabi Bank",
+      "kind": "name",
+      "example": "First Abu Dhabi Bank joins our banking coverage for a specific job, preparing a payment through conversation.",
+      "reason": "Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "claim": "Globant",
+      "kind": "name",
+      "example": "In a December twenty-eighth disclosure, technology supplier Globant described its work on the bank's FAB First app.",
+      "reason": "Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "claim": "Havana",
+      "kind": "name",
+      "example": "Before dawn Monday, the United States struck a naval shipyard in Havana.",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "I'd",
+      "kind": "name",
+      "example": "That's why I'd check the actual delivery record before sending a year-end funding schedule to a borrower.",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    },
+    {
+      "claim": "I'm",
+      "kind": "name",
+      "example": "I'm refinancing my principal home with a different lender.",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    },
+    {
+      "claim": "Inclusion AI",
+      "kind": "name",
+      "example": "On December twenty-eighth, Inclusion AI put out DT-OCR-1.0, a document recognition model with downloadable weights.",
+      "reason": "Spoken spacing of inclusionAI on Hugging Face."
+    },
+    {
+      "claim": "Jamaica",
+      "kind": "name",
+      "example": "And American Airlines extended change fee relief to destinations including Tulum in Mexico and Ocho Rios in Jamaica, according to the AP.",
+      "reason": "AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    },
+    {
+      "claim": "Mexico and Ocho Rios",
+      "kind": "name",
+      "example": "And American Airlines extended change fee relief to destinations including Tulum in Mexico and Ocho Rios in Jamaica, according to the AP.",
+      "reason": "AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    },
+    {
+      "claim": "Nasdaq",
+      "kind": "name",
+      "example": "The Nasdaq composite lost four tenths of a percent, the S and P five hundred fell two tenths and the Dow slipped one tenth.",
+      "reason": "AP Monday closing report lists Nasdaq composite down 0.4 percent."
+    },
+    {
+      "claim": "New Year Day",
+      "kind": "name",
+      "example": "Friday is New Year's Day, so a closing desk that simply counts three calendar days could give a homeowner the wrong date for paying off a debt.",
+      "reason": "OPM lists Friday January 1 as New Year\u2019s Day."
+    },
+    {
+      "claim": "New York and I",
+      "kind": "name",
+      "example": "Say I'm supposed to change planes in New York and I find a later flight out of Columbus.",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "President Trump said the target was a Cuban missile and drone program and argued that it threatened the United States.",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "Say I'm",
+      "kind": "name",
+      "example": "Say I'm supposed to change planes in New York and I find a later flight out of Columbus.",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    },
+    {
+      "claim": "Track Fly",
+      "kind": "name",
+      "example": "The flight tracking service Track Fly counted nineteen domestic departures due out in the two hours ending at eight Eastern.",
+      "reason": "Spoken spelling of track.fly on CMH report."
+    },
+    {
+      "claim": "Tulum",
+      "kind": "name",
+      "example": "And American Airlines extended change fee relief to destinations including Tulum in Mexico and Ocho Rios in Jamaica, according to the AP.",
+      "reason": "AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

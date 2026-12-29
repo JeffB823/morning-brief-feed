@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-29",
+  "cutoff": "2026-12-29T00:40:00-05:00",
+  "history_compared": [
+    "2026-12-22_morning-brief-script.md",
+    "2026-12-23_morning-brief-script.md",
+    "2026-12-24_morning-brief-script.md",
+    "2026-12-25_morning-brief-script.md",
+    "2026-12-26_morning-brief-script.md",
+    "2026-12-27_morning-brief-script.md",
+    "2026-12-28_morning-brief-script.md"
+  ],
+  "candidates": [
+    {
+      "topic": "Havana attack",
+      "source": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+    },
+    {
+      "topic": "Miami waivers",
+      "source": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217"
+    },
+    {
+      "topic": "Northeast cancellations",
+      "source": "https://travel.yahoo.com/advice/article/a-powerful-noreaster-is-disrupting-thousands-of-flights-heres-what-to-do-if-yours-is-delayed-or-canceled-192236894.html"
+    },
+    {
+      "topic": "CMH delays",
+      "source": "https://www.track.fly/airport/CMH"
+    },
+    {
+      "topic": "Refinance timing",
+      "source": "https://www.consumerfinance.gov/ask-cfpb/how-long-do-i-have-to-rescind-when-does-the-right-of-rescission-start-en-187/"
+    },
+    {
+      "topic": "FAB payments",
+      "source": "https://www.albawaba.com/business/pr/globant-selected-first-abu-dhabi-bank-1644215"
+    },
+    {
+      "topic": "OCR weights",
+      "source": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+    },
+    {
+      "topic": "Stocks",
+      "source": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
+    },
+    {
+      "topic": "Weather",
+      "source": "https://www.timeanddate.com/weather/usa/columbus"
+    },
+    {
+      "topic": "Pending sales rejected original Dec 17",
+      "source": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-0-6-percent-in-november-2026"
+    },
+    {
+      "topic": "Ohio tariff earlier vote",
+      "source": "https://columbusunderground.com/new-data-center-tariffs-move-forward-in-ohio-ocj1/"
+    },
+    {
+      "topic": "LHV older launch",
+      "source": "https://www.lhv.ee/en/news/2026/57"
+    },
+    {
+      "topic": "Daily APR omitted",
+      "source": "https://www.nerdwallet.com/mortgages/mortgage-rates?quoteId=89adc8ff-3a93-4751-936f-1ab2ac1f4b19"
+    }
+  ],
+  "stories": [
+    {
+      "id": "havana",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+      ],
+      "new_fact": "Monday shipyard strikes and embassy warning",
+      "new_takeaway": "Check safety guidance before moving",
+      "why_now": "Monday shipyard strikes and embassy warning \u2014 Check safety guidance before moving",
+      "previous_coverage": "Dec 27 diesel seizure and supply risk",
+      "uncertainty": "Threat and damage unverified",
+      "watch": "Embassy guidance",
+      "carryover": true
+    },
+    {
+      "id": "waiver",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217"
+      ],
+      "new_fact": "Miami delays and American waiver outside Cuba",
+      "new_takeaway": "Check fare difference before surrendering seats",
+      "why_now": "Miami delays and American waiver outside Cuba \u2014 Check fare difference before surrendering seats",
+      "previous_coverage": "No Caribbean waiver in prior week",
+      "uncertainty": "Tuesday eligibility",
+      "watch": "American waiver revisions"
+    },
+    {
+      "id": "storm",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://travel.yahoo.com/advice/article/a-powerful-noreaster-is-disrupting-thousands-of-flights-heres-what-to-do-if-yours-is-delayed-or-canceled-192236894.html"
+      ],
+      "new_fact": "New York and Boston departures disrupted Monday",
+      "new_takeaway": "Plan backward from last connection",
+      "why_now": "New York and Boston departures disrupted Monday \u2014 Plan backward from last connection",
+      "previous_coverage": "Dec 27 forecast only",
+      "uncertainty": "Individual route recovery",
+      "watch": "Northeast cancellations",
+      "carryover": true
+    },
+    {
+      "id": "cmh",
+      "beat": "columbus",
+      "classification": "fresh",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://www.track.fly/airport/CMH"
+      ],
+      "new_fact": "42% vs usual 66% for 19 domestic flights through 8 pm",
+      "new_takeaway": "Check inbound aircraft before relying on posted boarding",
+      "why_now": "42% vs usual 66% for 19 domestic flights through 8 pm \u2014 Check inbound aircraft before relying on posted boarding",
+      "previous_coverage": "Prior local transit bay and events, no CMH sample",
+      "uncertainty": "Small window, cause unknown",
+      "watch": "Next comparable evening"
+    },
+    {
+      "id": "rescission",
+      "beat": "home_lending",
+      "classification": "routine",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://www.consumerfinance.gov/ask-cfpb/how-long-do-i-have-to-rescind-when-does-the-right-of-rescission-start-en-187/",
+        "https://www.law.cornell.edu/cfr/text/12/1026.23",
+        "https://www.consumerfinance.gov/rules-policy/regulations/1026/2/",
+        "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+      ],
+      "new_fact": "Dec 29 covered closing crosses Jan 1 holiday",
+      "new_takeaway": "Recalculate proceeds date using last delivery",
+      "why_now": "Dec 29 covered closing crosses Jan 1 holiday \u2014 Recalculate proceeds date using last delivery",
+      "previous_coverage": "ADU eligibility, disclosures and rates previously, no holiday payout calculation",
+      "uncertainty": "Coverage and notice timing vary",
+      "watch": "Confirm actual notice receipt",
+      "background": "Existing Regulation Z, CFPB FAQ reviewed 2023-08-28. Publication date for calendar calculation is episode date."
+    },
+    {
+      "id": "fab",
+      "beat": "bank_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://www.albawaba.com/business/pr/globant-selected-first-abu-dhabi-bank-1644215"
+      ],
+      "new_fact": "Globant disclosed FAB First payment work Dec 28",
+      "new_takeaway": "Measure assisted completions and correction cost",
+      "why_now": "Globant disclosed FAB First payment work Dec 28 \u2014 Measure assisted completions and correction cost",
+      "previous_coverage": "External access and research tools earlier, not in-app payment ambiguity",
+      "uncertainty": "Original go-live unknown, no comparative metrics",
+      "watch": "Bank completion data",
+      "ledger_row_changed": "New First Abu Dhabi Bank chat payments, lane 1, vendor-reported production vs transfer form, no baseline or next date disclosed"
+    },
+    {
+      "id": "ocr",
+      "beat": "frontier_ai",
+      "classification": "fresh",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+        "https://npdev.ai/news/ai/2026-12-28"
+      ],
+      "new_fact": "Dec 28 public DT-OCR-1.0 weights",
+      "new_takeaway": "Separate cropped recognition from page layout errors",
+      "why_now": "Dec 28 public DT-OCR-1.0 weights \u2014 Separate cropped recognition from page layout errors",
+      "previous_coverage": "Ling general weights and Astra capabilities, no table isolation",
+      "uncertainty": "Vendor throughput does not measure latency",
+      "watch": "Independent table alignment test",
+      "frontier_bar": "Price or access shift, downloadable specialist weights"
+    },
+    {
+      "id": "close",
+      "beat": "markets",
+      "classification": "routine",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
+      ],
+      "new_fact": "Tech and travel weakened",
+      "new_takeaway": "Avoid single cause",
+      "why_now": "Tech and travel weakened \u2014 Avoid single cause",
+      "previous_coverage": "Routine",
+      "uncertainty": "Attribution",
+      "watch": "Sector breadth"
+    },
+    {
+      "id": "forecast",
+      "beat": "weather",
+      "classification": "routine",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://www.timeanddate.com/weather/usa/columbus"
+      ],
+      "new_fact": "Tuesday overcast morning",
+      "new_takeaway": "Dress for apparent temperature",
+      "why_now": "Tuesday overcast morning \u2014 Dress for apparent temperature",
+      "previous_coverage": "Routine",
+      "uncertainty": "Forecast changes",
+      "watch": "Morning update"
+    }
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "script_sha256": "14a99e841cea15ec77a6bb5d16d27b97fa7b0e27de2cf072725400d0d29a4756",
+    "notes": "AP threat attributed and unverified. No local causal attribution. Waiver scope distinguished from free rebooking. Tuesday and Wednesday starts independently counted through Saturday and Monday. Vendor payment ambiguity and throughput versus latency answered separately. Three closing triggers follow embassy, waiver and comparable CMH window. Paraphrased throughout."
+  },
+  "claim_check_exceptions": [
+    {
+      "claim": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "Americans",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "Cuban",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "F-35",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "Havana",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "President Trump",
+      "reason": "AP Dec 28 Havana dispatch identifies Trump, Cuban shipyard, F-35 fighters and embassy shelter guidance for Americans."
+    },
+    {
+      "claim": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    },
+    {
+      "claim": "Jamaica",
+      "reason": "AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    },
+    {
+      "claim": "Mexico and Ocho Rios",
+      "reason": "AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    },
+    {
+      "claim": "Tulum",
+      "reason": "AP Dec 28 aviation dispatch lists Tulum in Mexico and Ocho Rios in Jamaica under American change fee relief."
+    },
+    {
+      "claim": "https://www.albawaba.com/business/pr/globant-selected-first-abu-dhabi-bank-1644215",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "claim": "FAB First",
+      "reason": "Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "claim": "First Abu Dhabi Bank",
+      "reason": "Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "claim": "Globant",
+      "reason": "Globant Dec 28 release indexed at Al Bawaba explicitly identifies First Abu Dhabi Bank, FAB First and transfers in chat."
+    },
+    {
+      "claim": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+      "reason": "Direct fetch returned short shell. Indexed publisher text reviewed. AP Monday closing report lists Nasdaq composite down 0.4 percent."
+    },
+    {
+      "claim": "Nasdaq",
+      "reason": "AP Monday closing report lists Nasdaq composite down 0.4 percent."
+    },
+    {
+      "claim": "Eastern",
+      "reason": "CMH snapshot explicitly dated 8 pm EST."
+    },
+    {
+      "claim": "Track Fly",
+      "reason": "Spoken spelling of track.fly on CMH report."
+    },
+    {
+      "claim": "Inclusion AI",
+      "reason": "Spoken spacing of inclusionAI on Hugging Face."
+    },
+    {
+      "claim": "New Year Day",
+      "reason": "OPM lists Friday January 1 as New Year\u2019s Day."
+    },
+    {
+      "claim": "I'd",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    },
+    {
+      "claim": "I'm",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    },
+    {
+      "claim": "Say I'm",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    },
+    {
+      "claim": "New York and I",
+      "reason": "Dialogue contraction or first-person example misclassified as entity. New York departures documented by Yahoo Travel."
+    }
+  ]
+}
