@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 26.175
+    },
+    {
+      "title": "The strikes in Havana",
+      "start": 26.175,
+      "end": 120.15
+    },
+    {
+      "title": "Two disruptions in the air",
+      "start": 120.15,
+      "end": 227.175
+    },
+    {
+      "title": "Columbus departures",
+      "start": 227.175,
+      "end": 318.1
+    },
+    {
+      "title": "Home lending",
+      "start": 318.1,
+      "end": 434.075
+    },
+    {
+      "title": "AI in Banking",
+      "start": 434.075,
+      "end": 529.35
+    },
+    {
+      "title": "Frontier AI",
+      "start": 529.35,
+      "end": 619.925
+    },
+    {
+      "title": "Markets and Columbus weather",
+      "start": 619.925,
+      "end": 655.825
+    },
+    {
+      "title": "What to watch",
+      "start": 655.825,
+      "end": 680.775
+    }
+  ]
+}
