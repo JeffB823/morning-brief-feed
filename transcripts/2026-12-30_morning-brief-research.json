@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-30",
+  "cutoff": "2026-12-30T00:36:46.077765-05:00",
+  "history_compared": [
+    "2026-12-23_morning-brief-script.md",
+    "2026-12-24_morning-brief-script.md",
+    "2026-12-25_morning-brief-script.md",
+    "2026-12-26_morning-brief-script.md",
+    "2026-12-27_morning-brief-script.md",
+    "2026-12-28_morning-brief-script.md",
+    "2026-12-29_morning-brief-script.md"
+  ],
+  "stories": [
+    {
+      "id": "posts",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://apnews.com/article/68b02853967c3d9ce7179a49639e3c48"
+      ],
+      "new_fact": "Likely constitutional violation on paid early access",
+      "new_takeaway": "Distinguish government posts from personal speech",
+      "why_now": "Likely constitutional violation on paid early access \u2014 Distinguish government posts from personal speech",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Order pending",
+      "watch": "January 15 arguments"
+    },
+    {
+      "id": "council",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+      ],
+      "new_fact": "Emergency session ends without action",
+      "new_takeaway": "No collective measure",
+      "why_now": "Emergency session ends without action \u2014 No collective measure",
+      "previous_coverage": "Dec 29 strikes and rebooking, neither council outcome nor airspace change",
+      "uncertainty": "Further diplomacy",
+      "watch": "Council resolution",
+      "carryover": true
+    },
+    {
+      "id": "routes",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d"
+      ],
+      "new_fact": "FAA partially relaxes overflight restrictions",
+      "new_takeaway": "Separate overflight from landing",
+      "why_now": "FAA partially relaxes overflight restrictions \u2014 Separate overflight from landing",
+      "previous_coverage": "Dec 29 strikes and rebooking, neither council outcome nor airspace change",
+      "uncertainty": "Eastern limits remain",
+      "watch": "FAA eastern sector revision",
+      "carryover": true
+    },
+    {
+      "id": "California",
+      "beat": "national",
+      "classification": "fresh",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9"
+      ],
+      "new_fact": "LA cancels downtown celebration Tuesday",
+      "new_takeaway": "Check individual venue decisions",
+      "why_now": "LA cancels downtown celebration Tuesday \u2014 Check individual venue decisions",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Pasadena still planning events",
+      "watch": "Rose Parade status"
+    },
+    {
+      "id": "lights",
+      "beat": "columbus",
+      "classification": "routine",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-10-26",
+      "sources": [
+        "https://www.milb.com/columbus/ballpark/holiday-lights"
+      ],
+      "new_fact": "December 30 session at Huntington Park",
+      "new_takeaway": "Separate admission and train cost",
+      "why_now": "December 30 session at Huntington Park \u2014 Separate admission and train cost",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Entertainment varies",
+      "watch": "Final night schedule"
+    },
+    {
+      "id": "claims",
+      "beat": "home_lending",
+      "classification": "fresh",
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "https://apnews.com/article/8c9ae52223a6cb254bf40a6d9e91370a"
+      ],
+      "new_fact": "Dec 28 filing window closes for Equifax score case",
+      "new_takeaway": "Route pending mortgage inquiries to historical pricing review",
+      "why_now": "Dec 28 filing window closes for Equifax score case \u2014 Route pending mortgage inquiries to historical pricing review",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Liability disputed",
+      "watch": "January 22 approval hearing"
+    },
+    {
+      "id": "Woori",
+      "beat": "bank_ai",
+      "classification": "routine",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://www.koreajoongangdaily.com/business/korean-banks-put-ai-agents-to-work-from-loan-reviews-to-wealth-management/13045095"
+      ],
+      "new_fact": "Dec 29 report of 6 versus 10 business days, rollout date unknown",
+      "new_takeaway": "Test queue time before staffing decisions",
+      "why_now": "Dec 29 report of 6 versus 10 business days, rollout date unknown \u2014 Test queue time before staffing decisions",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Unmatched cohorts",
+      "watch": "Comparable file timing",
+      "ledger_row_changed": "Woori lane 3 production corporate loans, newly logged reported metric, company-level evidence, no audit"
+    },
+    {
+      "id": "Marlin",
+      "beat": "frontier_ai",
+      "classification": "dated_update",
+      "event_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "sources": [
+        "https://arxiv.org/abs/2612.39723"
+      ],
+      "new_fact": "Revision Dec 26 of Dec 23 paper on two-hop memory",
+      "new_takeaway": "Test dependence on intermediate fact",
+      "why_now": "Revision Dec 26 of Dec 23 paper on two-hop memory \u2014 Test dependence on intermediate fact",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Synthetic to real transfer",
+      "watch": "Independent swap replication",
+      "frontier_bar": "Measured capability, author tests above 95 versus below 4",
+      "date_exception": "Holiday week, previously uncovered evaluation changes how to test linked lookups"
+    },
+    {
+      "id": "breadth",
+      "beat": "markets",
+      "classification": "routine",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://apnews.com/article/a258be904578b15928e8122c9aebd531"
+      ],
+      "new_fact": "58 percent declined",
+      "new_takeaway": "Tech weakness extended wider",
+      "why_now": "58 percent declined \u2014 Tech weakness extended wider",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Persistence",
+      "watch": "Next breadth"
+    },
+    {
+      "id": "cold",
+      "beat": "weather",
+      "classification": "routine",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "https://forecast.weather.gov/MapClick.php?lat=39.96&lon=-83.00"
+      ],
+      "new_fact": "Columbus hourly weather tool Dec 30 7am 26 mostly clear, noon 37 mostly sunny",
+      "new_takeaway": "Layer for wait",
+      "why_now": "Columbus hourly weather tool Dec 30 7am 26 mostly clear, noon 37 mostly sunny \u2014 Layer for wait",
+      "previous_coverage": "Absent Dec 23\u201329 as a fact and conclusion",
+      "uncertainty": "Forecast may change",
+      "watch": "Hourly temperature"
+    }
+  ],
+  "candidates": [
+    {
+      "topic": "posts",
+      "source": "https://apnews.com/article/68b02853967c3d9ce7179a49639e3c48",
+      "decision": "fresh"
+    },
+    {
+      "topic": "council",
+      "source": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895",
+      "decision": "fresh"
+    },
+    {
+      "topic": "routes",
+      "source": "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d",
+      "decision": "fresh"
+    },
+    {
+      "topic": "California",
+      "source": "https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9",
+      "decision": "fresh"
+    },
+    {
+      "topic": "lights",
+      "source": "https://www.milb.com/columbus/ballpark/holiday-lights",
+      "decision": "routine"
+    },
+    {
+      "topic": "claims",
+      "source": "https://apnews.com/article/8c9ae52223a6cb254bf40a6d9e91370a",
+      "decision": "fresh"
+    },
+    {
+      "topic": "Woori",
+      "source": "https://www.koreajoongangdaily.com/business/korean-banks-put-ai-agents-to-work-from-loan-reviews-to-wealth-management/13045095",
+      "decision": "routine"
+    },
+    {
+      "topic": "Marlin",
+      "source": "https://arxiv.org/abs/2612.39723",
+      "decision": "dated_update"
+    },
+    {
+      "topic": "breadth",
+      "source": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+      "decision": "routine"
+    },
+    {
+      "topic": "cold",
+      "source": "https://forecast.weather.gov/MapClick.php?lat=39.96&lon=-83.00",
+      "decision": "routine"
+    },
+    {
+      "topic": "Daily quotes",
+      "source": "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-29-2026",
+      "decision": "omit unchanged"
+    }
+  ],
+  "comparison": {
+    "2026-12-23_morning-brief-script.md": [
+      "HOST: Nationally, the fresh result is not another recount announcement but a conceded Ohio House race. The Associated Press reports that Republican Ed Schimmel conceded the Forty-fourth House District after the Lucas County Board of Elections certified results showing Democrat Denise Fournier ahead by more than three hundred votes. The recount followed discovery that two thousand five hundred sixty-seven legally cast early in-person ballots had not been included in the original tally.",
+      "HOST: Congress has also moved a technology-policy item from debate to enacted-law territory. Reuters reporting carried Tuesday says the Senate overwhelmingly approved, after House passage, a bill aimed at foreign meddling in U.S. companies\u2019 advanced computer chips, and that it heads to the president. The practical point is the legislative status: a chamber vote is not the same thing as an operational restriction until final enactment and implementing details are available.",
+      "HOST: In Columbus, the change is a contract ending, not a conclusion that automated license-plate readers have disappeared from policing. Axios reports the city will allow its agreement with Flock Safety to end this week. The two-year agreement began in December twenty-twenty-four and contemplated leasing thirty-eight readers. The city has not announced a replacement vendor or a new procurement at our cutoff.",
+      "HOST: Home lending leads with a submission-platform change for sellers, not a rate recap. Freddie Mac\u2019s January Loan Product Advisor release notes say it will retire LPA version five point four on March first, twenty twenty-seven. Sellers still using that specification need to update their systems to support more recent versions. Freddie describes the newer specification as supporting submissions and downstream workflow changes; it does not promise that every borrower receives a different credit decision.",
+      "HOST: In AI in Banking, KB Financial Group has disclosed a planned collaboration discussion with OpenAI, not a measured bank production result. A December twenty-second report says KB Financial and OpenAI discussed expanding AI development environments across group subsidiaries, improving AI-based security, and identifying work by subsidiary. It also says the group is introducing a cybersecurity-specialized model for vulnerability detection and verification.",
+      "HOST: At the frontier, OpenAI has created Voyager, a program that gives a small group of companies and research organizations access to emerging capabilities. Its first named model is GPT-Ada. OpenAI says the program is aimed at work including chip design, kernel optimization, software engineering, robotics, forecasting, and scientific research. The change is access structure and partner scope, not a public general-availability release or an independently measured business result.",
+      "HOST: Markets enter a holiday-shortened stretch with thinner trading and several stories that require document discipline. The Ohio recount is a completed local result. The chip measure still needs final enactment and implementation. Freddie\u2019s deadline is months away but its test work begins now. Those different clocks argue against treating every headline as an immediate trade or a universal operating change."
+    ],
+    "2026-12-24_morning-brief-script.md": [
+      "HOST: Nationally, the overnight operational change is a longer runway, not a solved trade relationship. The Associated Press reports that the United States and China agreed to extend their tariff-capping trade truce for six months, through July tenth, twenty twenty-seven, after last week\u2019s meeting between Presidents Trump and Xi. That moves the immediate expiration risk, but it does not erase the unresolved dispute over technology, tariffs, and export controls.",
+      "HOST: In Central Ohio, the immediate change is who is open today. Governor Mike DeWine\u2019s executive order appoints December twenty-fourth as a state holiday. State agencies, boards, and commissions under the governor are closed unless an exception applies; the order does not cover state colleges and universities, separate elected offices, separate branches of government, or local governments. Agencies responsible for safety, security, and public need continue operating as directed.",
+      "HOST: Home lending leads with a reporting-control update rather than a rate quote. The Office of the Comptroller of the Currency issued the Federal Financial Institutions Examination Council\u2019s twenty twenty-six guide to Home Mortgage Disclosure Act reporting on December twenty-second. It applies to covered community banks as well as other covered institutions, reflects changes effective January seventh, and supports data due March first, twenty twenty-seven.",
+      "HOST: In AI in Banking, Coforge launched Lexicon on December twenty-third, an enterprise knowledge layer for banking and financial-services AI. The vendor says it combines Banking Industry Architecture Network and Financial Industry Business Ontology standards, applicable regulations, and institution-specific knowledge into a shared context layer for applications and agents. That is a lane-four document-and-back-office capability claim, not a disclosed bank deployment.",
+      "HOST: At the frontier, OpenAI says it retired GPT-five point six Sol in Chat and GPT-five point six Sol and Terra in ChatGPT Work and Codex on December twenty-third for eligible paid users. GPT-five point six Luna remains available in Work and Codex, while Daybreak Blue customers and some UAE-residency workspaces retain the stated exceptions. The change is a product-access withdrawal, not a claim that a new model completed more work.",
+      "COHOST: Markets are in a shortened holiday session, which makes document timing more informative than thin-price moves. The trade extension moves one China deadline to July. Ohio\u2019s order changes executive-agency availability today. The HMDA guide starts a March reporting clock, while the two AI items require workflow-level testing rather than a market forecast. In a low-liquidity session, distinguish a new operating deadline from a story that merely sounds large."
+    ],
+    "2026-12-25_morning-brief-script.md": [
+      "HOST: Nationally, President Trump said Thursday that he will sign legislation further restricting China\u2019s access to advanced American computing chips, while retaining discretion under the bill over which chips may be sold. That is a move from a congressional measure toward execution, but it is not yet a published export-control rule or a list of affected products. The immediate operational issue is planning uncertainty for chip makers, cloud providers, equipment suppliers, and customers whose contracts depend on cross-border availability.",
+      "HOST: In Columbus, Christmas Day is a practical service change rather than a routine Friday. City collection guidance says there is no trash pickup today; collections scheduled on or after the holiday move back one day, with Friday service handled Saturday for residents outside the color schedule. The affected workflow is household set-out and route planning: check the address-specific calendar rather than leaving bins out based on an ordinary weekday.",
+      "HOST: Home lending leads with a fresh price-screen change. Freddie Mac\u2019s December twenty-four survey puts the average thirty-year fixed mortgage at 7.21 percent, up from 7.15 percent a week earlier; the fifteen-year average rose to 6.59 percent from 6.55 percent. The affected workflow is a purchase borrower\u2019s payment-and-lock comparison. A loan officer or secondary desk should rerun the selected term, points, closing cash, and lock-period scenario rather than repeat last week\u2019s payment estimate.",
+      "HOST: In AI in Banking, the named change is a December twenty-four directive from the Bank of Thailand on AI-enabled cyber threats. The central bank told financial institutions and specialized financial institutions to strengthen continuous monitoring, vulnerability treatment, critical-system access controls, and recovery preparation, including the case where an attack compromises both production systems and backups. This is a supervisory operating requirement, not a claim that a bank has deployed an AI tool successfully.",
+      "HOST: For Frontier AI, Tencent released Hy four point one Flash as open weights on December twenty-four, including an INT4 version. The named workflow change is local or hosted experimentation with a model that accepts text and images, supports a stated one-million-token context, and is positioned for knowledge work, frontend development, and computer use. Open weights give engineering teams more control over where inference runs; they do not make a very large model inexpensive, simple to operate, or safe to connect to a live desktop.",
+      "HOST: Markets are closed for Christmas, so today is better used for document and contingency work than for reading price moves that do not exist. The new mortgage survey belongs in active loan comparisons; the chip legislation awaits formal implementation; and the banking directive raises the value of a tested recovery path. In Columbus, check the current forecast and road conditions before holiday travel, and confirm tomorrow\u2019s adjusted collection schedule if Friday is normally your pickup day.",
+      "HOST: Three things to watch: first, the signed chip-control law and Commerce Department implementation details; second, the next live lender price screens when markets reopen; and third, an independently reproduced computer-use result or real deployment record for Hy four point one Flash. Thanks for listening to Morning Brief, and enjoy the holiday."
+    ],
+    "2026-12-26_morning-brief-script.md": [
+      "HOST: Nationally, the practical holiday story is not a fresh forecast headline; it is the operational aftermath of the storm that delayed and canceled hundreds of flights on Christmas Day. The Associated Press reports that travel disruption stretched into the long weekend as snow, wind, flooding, and road conditions hit different regions. That changes the job for travelers from planning a trip to managing a disrupted itinerary.",
+      "HOST: In Columbus, the concrete local calendar change is this afternoon\u2019s Umoja Opening Ceremony at the King Arts Complex. The complex lists the event from four to nine p.m. at 835 Mount Vernon Avenue, opening Kwanzaa 614 with TAWI Family Village. Umoja means unity, the first principle of Kwanzaa, and the event begins a multi-day citywide celebration of African and African-American heritage.",
+      "HOST: Home lending leads with a mortgage-market operations change, not another rate recap. Freddie Mac said December twenty-first that it is moving part of its previously announced January single-family mortgage-backed-securities disclosure enhancements to February twenty-second, in alignment with Fannie Mae. Loan Level Directed Collateral and current-interest-rate information for adjustable-rate mortgages are still scheduled for January twenty-fifth.",
+      "HOST: In AI in Banking, the fresh change is a regulatory operating requirement, not a vendor pitch. Colorado\u2019s Secretary of State published permanent Automated Decision-Making Technology and Conversational Artificial Intelligence Service rules yesterday. The docket says the rules were adopted November nineteenth, will take effect January fourteenth, and implement requirements including post-adverse-outcome disclosure and meaningful human review under the state\u2019s revised Automated Decision Making Technology Act.",
+      "HOST: At the frontier, InclusionAI\u2019s Ling-3.3-flash has become a public open-weight evaluation option. Its Hugging Face model card describes a native multimodal mixture-of-experts model with 560 billion total parameters, 25 billion active per token, text, image, and video input, and a one-million-token context window. The repository\u2019s December twenty-fifth commits document the day-of-release material and serving guidance.",
+      "HOST: Markets are closed for the Christmas holiday weekend, which is a poor setting for grand conclusions from thin pricing. For active mortgage files, use the lender\u2019s live price sheet when markets reopen, not a holiday headline. In Columbus, expect a milder day than Christmas, with clouds and a high near the mid-forties in the latest forecast. Sunday brings a separate planning problem: rain and a colder turn can make wet roads and evening travel less forgiving. Check the latest National Weather Service forecast before heading out.",
+      "HOST: Three things to watch: first, whether airline recovery boards and travel waivers show the holiday network returning to normal. Second, Freddie Mac\u2019s January twenty-fifth and February twenty-second disclosure implementation materials. Third, Colorado guidance or real-world testing that shows whether a reviewer can genuinely alter an automated financial decision. Thanks for listening to Morning Brief."
+    ],
+    "2026-12-27_morning-brief-script.md": [
+      "HOST: The clearest national development is not a new military order. It is a supply-chain escalation around Cuba. Dominican authorities said Saturday they seized seventy thousand gallons of diesel from a ship headed to the island, while Washington\u2019s pressure campaign has already sharpened concern about possible U.S. action. That puts fuel logistics, not just rhetoric, at the center of the next few days.",
+      "HOST: In Columbus, the immediate local story is the fatal Christmas-night crash on Groveport Road, east of Wilson Avenue. Reporting says a westbound Hyundai struck the rear area of a westbound Honda, and Columbus fire paramedics pronounced the Hyundai driver dead at the scene. Police accident-investigation detectives are still examining the cause, so this is a public-safety fact pattern, not a verdict on why it happened.",
+      "HOST: Home lending leads with a property-eligibility change that becomes effective tomorrow. USDA Rural Development\u2019s Single Family Housing Guaranteed Loan Program will permit eligible loans on properties with income-producing accessory dwelling units. The key operational distinction is easy to miss: a lender may finance the property under the new rule, but projected rent from that unit cannot be used to qualify the borrower.",
+      "HOST: In AI in Banking, today\u2019s item is an explicitly dated update rather than a fresh deployment. Recent Associated Press reporting describes banks limiting how consumer AI agents can reach financial accounts: some firms block them, while others restrict activity. The named task is account access and possible action by an outside agent, not a bank using AI to decide credit or detect fraud.",
+      "HOST: At the frontier, the useful development is also a dated access update. OpenAI\u2019s Voyager program, announced December twenty-first, gives a selected group of organizations access to emerging capabilities, with GPT-Ada as the first named model. It clears the access-shift bar, not the general-availability bar: the program is limited, and it is not evidence that an ordinary business can buy the capability today.",
+      "HOST: Markets are thin over the holiday weekend. Mortgage shoppers should use a live lender quote, not a stale average. In Central Ohio, check the latest National Weather Service forecast before travel.",
+      "HOST: Three things to watch: first, official updates on the Cuba fuel seizure and any broader supply or policy response. Second, the USDA handbook and lender implementation notices as the accessory-unit rule takes effect tomorrow. Third, a named bank or regulator publishing evidence on what consumer AI agents may access or initiate. Thanks for listening to Morning Brief."
+    ],
+    "2026-12-28_morning-brief-script.md": [
+      "HOST: The national development to watch is the Export Controls Modernization Act reaching its implementation window. President Trump said Sunday that he would not sign the legislation, but would allow it to become law without his signature. Associated Press reporting says the measure adds tougher requirements for highly advanced U.S. chips leaving the country and is set to take effect January first.",
+      "HOST: In Columbus, a concrete post-holiday change is at the Spring Street Terminal. COTA\u2019s current service information says Line Six moved to Bay Four and Line Ten moved to Bay Two. It is a modest operational update, but it matters on a Monday when riders return to work, appointments, and connections after the holiday schedule.",
+      "HOST: Home lending leads with a rule that is effective today, not a rate recap. USDA Rural Development\u2019s Single Family Housing Guaranteed Loan Program can now guarantee otherwise eligible loans on properties that include income-producing accessory dwelling units, or ADUs. The operational catch remains central: projected income from that unit cannot be counted to qualify the borrower.",
+      "HOST: In AI in Banking, today\u2019s item is a dated specialist update, not one of the fresh-story credits. OpenAI announced ChatGPT for Financial Services on December twenty-second. The product page describes financial reasoning, search, company-screening tools, and expanded financial data for financial-services work. That is a named vendor product and an announced capability, not evidence that a bank has achieved a production outcome with it.",
+      "HOST: At the frontier, OpenAI\u2019s December twenty-eighth GPT-6.3 Astra announcement is a fresh capability release. It describes stronger coding, native audio and video understanding, and persistent mode. The useful question is which workflow gains a reliable new action, under what measured conditions, and at what cost or failure rate.",
+      "HOST: Markets reopen into a short holiday week, so thin trading can make a small move look like a settled trend. Watch Treasury yields and live lender pricing rather than treating last week\u2019s survey as a quote. In Columbus, check the latest National Weather Service forecast before the commute; post-holiday travel and any changing road conditions are more actionable than a generic seasonal outlook.",
+      "HOST: Three things to watch: first, Commerce guidance and company disclosures before the chip-export law\u2019s January first start. Second, USDA handbook and lender-system updates for the newly effective ADU rule. Third, a measured, named-user evaluation of a financial-services AI workflow or GPT-6.3 Astra. Thanks for listening to Morning Brief."
+    ],
+    "2026-12-29_morning-brief-script.md": [
+      "HOST: Before dawn Monday, the United States struck a naval shipyard in Havana. The Associated Press reports that the American military used F-35 fighters. President Trump said the target was a Cuban missile and drone program and argued that it threatened the United States. The AP says he offered no evidence for his claim of a direct threat to the homeland.",
+      "HOST: The effects reached well beyond Havana. Miami International reported that Monday morning departures to Cuba were canceled. Federal airspace restrictions also delayed other flights there. And American Airlines extended change fee relief to destinations including Tulum in Mexico and Ocho Rios in Jamaica, according to the AP.",
+      "HOST: Here\u2019s how Monday evening looked at John Glenn. The flight tracking service Track Fly counted nineteen domestic departures due out in the two hours ending at eight Eastern. It reported forty-two percent on time. Its usual figure for comparison was sixty-six percent. That\u2019s a gap of twenty-four percentage points in a fairly small group of flights.",
+      "HOST: Move the expected payout into January for a covered refinance that completes its paperwork today. Friday is New Year\u2019s Day, so a closing desk that simply counts three calendar days could give a homeowner the wrong date for paying off a debt. This is an existing federal cancellation rule meeting this week\u2019s holiday calendar.",
+      "HOST: First Abu Dhabi Bank joins our banking coverage for a specific job, preparing a payment through conversation. In a December twenty-eighth disclosure, technology supplier Globant described its work on the bank\u2019s FAB First app. It says customers can make transfers and payments in chat and ask about their spending. We\u2019re adding a customer service deployment on the supplier\u2019s evidence. The announcement doesn\u2019t establish the first day customers had access.",
+      "HOST: On December twenty-eighth, Inclusion AI put out DT-OCR-1.0, a document recognition model with downloadable weights. The change here is access. A team can run a small specialist model on a cropped image of a table and examine where it loses information, separately from the software that finds the table on a page.",
+      "HOST: Wall Street gave back ground Monday. The Nasdaq composite lost four tenths of a percent, the S and P five hundred fell two tenths and the Dow slipped one tenth. The AP points to weakness in big technology stocks as well as travel companies. That mix makes it hard to pin the entire move on the Cuba news.",
+      "HOST: Three things to follow today. First, whether the U.S. Embassy in Havana changes its shelter instructions. Second, whether American Airlines extends the dates or destinations covered by its waiver. Third, whether the next evening departure window at John Glenn closes Monday\u2019s gap with the usual on-time share."
+    ]
+  },
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "script_sha256": "e556fd7c0fcffac36c0259a9e7ce95afc9299b7639223f8d62c1f5b89cf16b4b",
+    "notes": "Paraphrases only. Court finding distinguished from order, FAA from council. Ticket timing and historical lock comparison answered. Woori baseline has unknown clock, Marlin controlled vs Wikipedia separated. Closing FAA, Pasadena and mixed posts. Seven episode comparison excludes prior waiver, refinance timing, chat and OCR angles."
+  },
+  "claim_check_exceptions": [
+    {
+      "claim": "https://apnews.com/article/68b02853967c3d9ce7179a49639e3c48",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Constitution",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Manhattan",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "President Trump",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "The Intercept and Freedom of the Press Foundation",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Trump",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Truth Social",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Wall Street",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "White House",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 emergency meeting closed without action."
+    },
+    {
+      "claim": "Cuba Tuesday",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 emergency meeting closed without action."
+    },
+    {
+      "claim": "United Nations Security Council",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 emergency meeting closed without action."
+    },
+    {
+      "claim": "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    },
+    {
+      "claim": "Cuba",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    },
+    {
+      "claim": "Separately the Federal Aviation Administration",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    },
+    {
+      "claim": "the FAA",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    },
+    {
+      "claim": "https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "California",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "Los Angeles",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "Nearby Pasadena",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "New Year Day",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "New Year Eve",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "Pasadena",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "Rose Parade and Rose Bowl",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "https://apnews.com/article/8c9ae52223a6cb254bf40a6d9e91370a",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 28 filing deadline and Jan 22 Atlanta hearing, company denial."
+    },
+    {
+      "claim": "Atlanta",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 28 filing deadline and Jan 22 Atlanta hearing, company denial."
+    },
+    {
+      "claim": "Equifax",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 28 filing deadline and Jan 22 Atlanta hearing, company denial."
+    },
+    {
+      "claim": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 breadth roughly 58 percent falling."
+    },
+    {
+      "claim": "S&P",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 breadth roughly 58 percent falling."
+    },
+    {
+      "claim": "I'd",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "I'm",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "Can I",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "Say I",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "Comparing Monday",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    }
+  ]
+}

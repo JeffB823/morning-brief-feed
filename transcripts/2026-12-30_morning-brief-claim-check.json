@@ -1,0 +1,230 @@
+{
+  "script": "2026-12-30_morning-brief-script.md",
+  "script_sha256": "e556fd7c0fcffac36c0259a9e7ce95afc9299b7639223f8d62c1f5b89cf16b4b",
+  "checked_at": "2026-12-30T00:38:08-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.milb.com/columbus/ballpark/holiday-lights",
+      "characters": 13709
+    },
+    {
+      "url": "https://www.koreajoongangdaily.com/business/korean-banks-put-ai-agents-to-work-from-loan-reviews-to-wealth-management/13045095",
+      "characters": 7731
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39723",
+      "characters": 5164
+    },
+    {
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.96&lon=-83.00",
+      "characters": 3942
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/68b02853967c3d9ce7179a49639e3c48",
+      "error": "page body was only 16 characters",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895",
+      "error": "page body was only 16 characters",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 emergency meeting closed without action."
+    },
+    {
+      "url": "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d",
+      "error": "page body was only 16 characters",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    },
+    {
+      "url": "https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9",
+      "error": "page body was only 16 characters",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "url": "https://apnews.com/article/8c9ae52223a6cb254bf40a6d9e91370a",
+      "error": "page body was only 16 characters",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 28 filing deadline and Jan 22 Atlanta hearing, company denial."
+    },
+    {
+      "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+      "error": "page body was only 16 characters",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 breadth roughly 58 percent falling."
+    }
+  ],
+  "claims_checked": 39,
+  "claims_supported": 11,
+  "claims_excepted": [
+    {
+      "claim": "Atlanta",
+      "kind": "name",
+      "example": "The proposed settlement still faces a final approval hearing in Atlanta on January twenty-second.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 28 filing deadline and Jan 22 Atlanta hearing, company denial."
+    },
+    {
+      "claim": "California",
+      "kind": "name",
+      "example": "In California, organizers canceled the downtown Los Angeles celebration planned for New Year's Eve.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "Can I",
+      "kind": "name",
+      "example": "Can I work out from the rate on those papers whether the error cost me money?",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "Comparing Monday",
+      "kind": "name",
+      "example": "Comparing Monday's estimate with Friday's loan terms mixes the movement in the market with whatever happened to the score.",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "Constitution",
+      "kind": "name",
+      "example": "On Tuesday a federal judge in Manhattan said President Trump was likely violating the Constitution through that arrangement.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Cuba",
+      "kind": "name",
+      "example": "Separately, the Federal Aviation Administration eased some overflight limits but kept restrictions over eastern Cuba.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    },
+    {
+      "claim": "Cuba Tuesday",
+      "kind": "name",
+      "example": "Briefly on Cuba, Tuesday's emergency meeting of the United Nations Security Council ended without action despite criticism of the American strikes.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 emergency meeting closed without action."
+    },
+    {
+      "claim": "Equifax",
+      "kind": "name",
+      "example": "For a mortgage team taking calls about the Equifax settlement, Monday's filing deadline changes the conversation.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 28 filing deadline and Jan 22 Atlanta hearing, company denial."
+    },
+    {
+      "claim": "I'd",
+      "kind": "name",
+      "example": "I'd want to hold Friday's market still and change just the score.",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "I'm",
+      "kind": "name",
+      "example": "So if I'm paying for that feed this morning, has a court already ordered the company to deliver everything at the same time?",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "Los Angeles",
+      "kind": "name",
+      "example": "In California, organizers canceled the downtown Los Angeles celebration planned for New Year's Eve.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "Manhattan",
+      "kind": "name",
+      "example": "On Tuesday a federal judge in Manhattan said President Trump was likely violating the Constitution through that arrangement.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Nearby Pasadena",
+      "kind": "name",
+      "example": "Nearby Pasadena still planned to go ahead with the Rose Parade and Rose Bowl on New Year's Day.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "New Year Day",
+      "kind": "name",
+      "example": "Nearby Pasadena still planned to go ahead with the Rose Parade and Rose Bowl on New Year's Day.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "New Year Eve",
+      "kind": "name",
+      "example": "In California, organizers canceled the downtown Los Angeles celebration planned for New Year's Eve.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "Pasadena",
+      "kind": "name",
+      "example": "Does Pasadena change its parade plans as the rain moves in?",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "On Tuesday a federal judge in Manhattan said President Trump was likely violating the Constitution through that arrangement.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Rose Parade and Rose Bowl",
+      "kind": "name",
+      "example": "Nearby Pasadena still planned to go ahead with the Rose Parade and Rose Bowl on New Year's Day.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 LA cancellation versus Pasadena plans for Jan 1."
+    },
+    {
+      "claim": "S&P",
+      "kind": "name",
+      "example": "AP reports roughly fifty-eight percent of the stocks in the S&P five hundred fell.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 breadth roughly 58 percent falling."
+    },
+    {
+      "claim": "Say I",
+      "kind": "name",
+      "example": "Say I still have my closing papers and I remember being told my credit score had dropped.",
+      "reason": "First-person dialogue or hypothetical mortgage example, not a named entity."
+    },
+    {
+      "claim": "Separately the Federal Aviation Administration",
+      "kind": "name",
+      "example": "Separately, the Federal Aviation Administration eased some overflight limits but kept restrictions over eastern Cuba.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    },
+    {
+      "claim": "The Intercept and Freedom of the Press Foundation",
+      "kind": "name",
+      "example": "And he declined to throw out the lawsuit, brought by The Intercept and Freedom of the Press Foundation.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Trump",
+      "kind": "name",
+      "example": "Trump is also the largest shareholder in the company behind the platform, according to AP.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "Truth Social",
+      "kind": "name",
+      "example": "According to the Associated Press, that's the price at the center of a federal case over Truth Social.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "United Nations Security Council",
+      "kind": "name",
+      "example": "Briefly on Cuba, Tuesday's emergency meeting of the United Nations Security Council ended without action despite criticism of the American strikes.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 emergency meeting closed without action."
+    },
+    {
+      "claim": "Wall Street",
+      "kind": "name",
+      "example": "A federal judge says even a few milliseconds can matter when Wall Street gets presidential announcements early.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "White House",
+      "kind": "name",
+      "example": "The White House says it plans to appeal.",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 Oetken decision, $100000 monthly, Jan 15 briefing and White House appeal response."
+    },
+    {
+      "claim": "the FAA",
+      "kind": "name",
+      "example": "Does the FAA lift the remaining eastern Cuba restrictions?",
+      "reason": "Local fetch returned 16 characters. AP indexed report reviewed via web for Dec 29 eastern limits retained while other overflight limits eased."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}
