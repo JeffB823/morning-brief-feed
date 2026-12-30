@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 26.175
+    },
+    {
+      "title": "First access to presidential news",
+      "start": 26.175,
+      "end": 208.025
+    },
+    {
+      "title": "Huntington Park after dark",
+      "start": 208.025,
+      "end": 281.675
+    },
+    {
+      "title": "Mortgage pricing after a score error",
+      "start": 281.675,
+      "end": 417.5
+    },
+    {
+      "title": "AI in Banking",
+      "start": 417.5,
+      "end": 520.95
+    },
+    {
+      "title": "Frontier AI",
+      "start": 520.95,
+      "end": 630.9
+    },
+    {
+      "title": "Markets and Columbus weather",
+      "start": 630.9,
+      "end": 683.825
+    }
+  ]
+}
