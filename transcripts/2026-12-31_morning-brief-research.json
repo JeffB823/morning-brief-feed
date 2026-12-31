@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-31",
+  "cutoff": "2026-12-31T00:41:06-05:00",
+  "history_compared": [
+    "2026-12-24_morning-brief-script.md",
+    "2026-12-25_morning-brief-script.md",
+    "2026-12-26_morning-brief-script.md",
+    "2026-12-27_morning-brief-script.md",
+    "2026-12-28_morning-brief-script.md",
+    "2026-12-29_morning-brief-script.md",
+    "2026-12-30_morning-brief-script.md"
+  ],
+  "stories": [
+    {
+      "id": "snap",
+      "beat": "national",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues",
+        "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
+      ],
+      "classification": "fresh",
+      "new_fact": "California filing Wednesday after Tuesday agreement",
+      "new_takeaway": "Separate messages from notification and use defaults",
+      "why_now": "California filing Wednesday after Tuesday agreement",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. ",
+      "uncertainty": "Implementation timing",
+      "watch": "Court entry and rollout"
+    },
+    {
+      "id": "planning",
+      "beat": "national",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "https://apnews.com/article/8f9d35965a289b3a2301c496a3626b12"
+      ],
+      "classification": "fresh",
+      "new_fact": "Reyes lets Thursday meeting proceed",
+      "new_takeaway": "Distinguish scheduling standing from project approval",
+      "why_now": "Reyes lets Thursday meeting proceed",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. ",
+      "uncertainty": "Agenda outcomes",
+      "watch": "Commission votes Thursday"
+    },
+    {
+      "id": "library",
+      "beat": "columbus",
+      "event_date": "2026-12-31",
+      "publication_date": "Undated live hours for week of Dec 28",
+      "sources": [
+        "https://events.columbuslibrary.org/event/18061084"
+      ],
+      "classification": "fresh",
+      "new_fact": "Marion-Franklin closes for two days",
+      "new_takeaway": "Saturday branch access separate from event",
+      "why_now": "Marion-Franklin closes for two days",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. ",
+      "uncertainty": "No repeat program inferred",
+      "watch": "Saturday opening"
+    },
+    {
+      "id": "limits",
+      "beat": "home_lending",
+      "event_date": "2027-01-01",
+      "publication_date": "2026-11-24",
+      "sources": [
+        "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
+      ],
+      "classification": "routine",
+      "new_fact": "2027 acquisitions baseline rises to $855400",
+      "new_takeaway": "Reprice marginal one-unit balances for January delivery",
+      "why_now": "2027 acquisitions baseline rises to $855400",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. ",
+      "uncertainty": "Investor terms and qualification",
+      "watch": "Updated investor quotes"
+    },
+    {
+      "id": "shinhan",
+      "beat": "bank_ai",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://www.koreajoongangdaily.com/business/korean-banks-put-ai-agents-to-work-from-loan-reviews-to-wealth-management/13045095"
+      ],
+      "classification": "dated_update",
+      "new_fact": "Dec 29 report of Shinhan daily throughput claim and lending rule finder",
+      "new_takeaway": "Measure correct research answers per shift",
+      "why_now": "Dec 29 report of Shinhan daily throughput claim and lending rule finder",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. Woori loan elapsed time yesterday, different institution and outcome.",
+      "uncertainty": "Tripling unspecified work cannot isolate tool",
+      "watch": "Task-level quality comparison",
+      "date_exception": "Holiday week disclosure changes how to size specialist desk. Sunday industry sourcing, original deployment date unknown.",
+      "ledger_row_changed": "Shinhan lane 7 internal regulatory lookup, new task, company claim roughly triple daily volume vs unspecified prior work. No task baseline or dated followup."
+    },
+    {
+      "id": "routing",
+      "beat": "frontier_ai",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://arxiv.org/abs/2612.46468"
+      ],
+      "classification": "fresh",
+      "new_fact": "Dec 29 12:05 UTC preprint compares nineteen frameworks",
+      "new_takeaway": "Evaluate remote fallback under disconnection",
+      "why_now": "Dec 29 12:05 UTC preprint compares nineteen frameworks",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. ",
+      "uncertainty": "No winning configuration established",
+      "watch": "Paired offline trials",
+      "frontier_bar": "Evaluation methodology, device versus routed execution under impaired networks"
+    },
+    {
+      "id": "close",
+      "beat": "markets",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+      ],
+      "classification": "routine",
+      "new_fact": "Third decline, small caps lag",
+      "new_takeaway": "Check breadth on normal turnover",
+      "why_now": "Third decline, small caps lag",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. ",
+      "uncertainty": "Light trading",
+      "watch": "Small cap spread",
+      "carryover": true
+    },
+    {
+      "id": "fog",
+      "beat": "weather",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "https://www.aol.com/articles/columbus-weather-nice-two-final-095937000.html"
+      ],
+      "classification": "routine",
+      "new_fact": "WCMH Thursday patchy fog risk",
+      "new_takeaway": "Check visibility early",
+      "why_now": "WCMH Thursday patchy fog risk",
+      "previous_coverage": "No corresponding decision in Dec 24\u201330. ",
+      "uncertainty": "Localized fog",
+      "watch": "Evening temperatures"
+    }
+  ],
+  "candidates": [
+    {
+      "topic": "snap",
+      "source": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues",
+      "decision": "fresh"
+    },
+    {
+      "topic": "planning",
+      "source": "https://apnews.com/article/8f9d35965a289b3a2301c496a3626b12",
+      "decision": "fresh"
+    },
+    {
+      "topic": "library",
+      "source": "https://events.columbuslibrary.org/event/18061084",
+      "decision": "fresh"
+    },
+    {
+      "topic": "limits",
+      "source": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+      "decision": "routine"
+    },
+    {
+      "topic": "shinhan",
+      "source": "https://www.koreajoongangdaily.com/business/korean-banks-put-ai-agents-to-work-from-loan-reviews-to-wealth-management/13045095",
+      "decision": "dated_update"
+    },
+    {
+      "topic": "routing",
+      "source": "https://arxiv.org/abs/2612.46468",
+      "decision": "fresh"
+    },
+    {
+      "topic": "close",
+      "source": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4",
+      "decision": "routine"
+    },
+    {
+      "topic": "fog",
+      "source": "https://www.aol.com/articles/columbus-weather-nice-two-final-095937000.html",
+      "decision": "routine"
+    },
+    {
+      "topic": "Clancy retrial",
+      "source": "https://apnews.com/article/3815e687d10384839ad448fc4fece85b",
+      "decision": "omit narrower procedural ruling"
+    }
+  ],
+  "comparison": "Dec 24 trade and HMDA, 25 collection and rates, 26 Kwanzaa and MBS, 27\u201328 USDA eligibility and chip controls, 29 refinance and OCR, 30 Equifax, Woori and memory excluded. New acquisition threshold, branch access, research quality and offline reliability. Only market trend continues.",
+  "claim_check_exceptions": [
+    {
+      "claim": "https://apnews.com/article/8f9d35965a289b3a2301c496a3626b12",
+      "reason": "AP returned 16 characters locally. Indexed Dec 30 AP dispatch at 23:11 UTC identifies Reyes, commission, Trump projects and standing issue."
+    },
+    {
+      "claim": "Judge Ana Reyes",
+      "reason": "AP returned 16 characters locally. Indexed Dec 30 AP dispatch at 23:11 UTC identifies Reyes, commission, Trump projects and standing issue."
+    },
+    {
+      "claim": "President Trump",
+      "reason": "AP returned 16 characters locally. Indexed Dec 30 AP dispatch at 23:11 UTC identifies Reyes, commission, Trump projects and standing issue."
+    },
+    {
+      "claim": "National Capital Planning Commission",
+      "reason": "AP returned 16 characters locally. Indexed Dec 30 AP dispatch at 23:11 UTC identifies Reyes, commission, Trump projects and standing issue."
+    },
+    {
+      "claim": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4",
+      "reason": "AP local 16-character shell. Opened Dec 30 AP index wrap lines 1797\u20131812 including Russell 2000 down 1.5%."
+    },
+    {
+      "claim": "Russell",
+      "reason": "AP local 16-character shell. Opened Dec 30 AP index wrap lines 1797\u20131812 including Russell 2000 down 1.5%."
+    },
+    {
+      "claim": "Happy New Year",
+      "reason": "Calendar expression for Dec 31 or signoff, not a named entity."
+    },
+    {
+      "claim": "New Year Eve",
+      "reason": "Calendar expression for Dec 31 or signoff, not a named entity."
+    },
+    {
+      "claim": "I'd",
+      "reason": "First-person contraction in hypothetical test, not a name."
+    }
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "script_sha256": "c3c43140c05d4de3ca5d80e4b3e5640829d4e3e418b964531873067a39212719",
+    "notes": "Original paraphrases. Messaging exception and pause vs cap verified against California. Standing and hours answered from AP and indexed branch calendar. Acquisition year vs signing per FHFA. Shinhan volume attribution limited, routing example hypothetical. Watch vote, rollout and net quotes. Prior beats in comparison."
+  }
+}

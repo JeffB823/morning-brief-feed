@@ -1,16 +1,22 @@
-# Story Tracker — 2026-12-30
+# Story Tracker — 2026-12-31
 
-## routes 2026-12-29 
-Development — FAA partially relaxes overflight restrictions 
-Takeaway — Separate overflight from landing 
-Source — https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d 
-Revisit — FAA eastern sector revision
+## planning 2026-12-30
+Development — Reyes lets Thursday meeting proceed
+Takeaway — Distinguish scheduling standing from project approval
+Source — https://apnews.com/article/8f9d35965a289b3a2301c496a3626b12
+Revisit — Commission votes Thursday
 
-## California 2026-12-29 
-Development — LA cancels downtown celebration Tuesday 
-Takeaway — Check individual venue decisions 
-Source — https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9 
-Revisit — Rose Parade status
+## library 2026-12-31
+Development — Marion-Franklin closes for two days
+Takeaway — Saturday branch access separate from event
+Source — https://events.columbuslibrary.org/event/18061084
+Revisit — Saturday opening
+
+## limits 2027-01-01
+Development — 2027 acquisitions baseline rises to $855400
+Takeaway — Reprice marginal one-unit balances for January delivery
+Source — https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027
+Revisit — Updated investor quotes
 
 ## Advanced-chip export controls
 - Last verified development: AP reported December 28 that the president would allow the Export Controls Modernization Act to become law, with advanced-chip restrictions set to take effect January 1.
