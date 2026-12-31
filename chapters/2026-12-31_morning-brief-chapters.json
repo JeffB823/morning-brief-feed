@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 27.15
+    },
+    {
+      "title": "Snapchat after midnight",
+      "start": 27.15,
+      "end": 141.4
+    },
+    {
+      "title": "A vote in Washington",
+      "start": 141.4,
+      "end": 203.6
+    },
+    {
+      "title": "Marion-Franklin holiday hours",
+      "start": 203.6,
+      "end": 253.125
+    },
+    {
+      "title": "The mortgage delivery date",
+      "start": 253.125,
+      "end": 370.975
+    },
+    {
+      "title": "AI in Banking",
+      "start": 370.975,
+      "end": 473.675
+    },
+    {
+      "title": "Frontier AI",
+      "start": 473.675,
+      "end": 578.0
+    },
+    {
+      "title": "Markets and Columbus weather",
+      "start": 578.0,
+      "end": 642.125
+    }
+  ]
+}
