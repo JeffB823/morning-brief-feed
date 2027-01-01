@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 27.4
+    },
+    {
+      "title": "The cost of crossing the border",
+      "start": 27.4,
+      "end": 148.975
+    },
+    {
+      "title": "January paychecks",
+      "start": 148.975,
+      "end": 293.35
+    },
+    {
+      "title": "Small mortgage appraisals",
+      "start": 293.35,
+      "end": 423.65
+    },
+    {
+      "title": "AI in Banking",
+      "start": 423.65,
+      "end": 518.5
+    },
+    {
+      "title": "Frontier AI",
+      "start": 518.5,
+      "end": 612.625
+    },
+    {
+      "title": "Markets and Columbus weather",
+      "start": 612.625,
+      "end": 647.125
+    },
+    {
+      "title": "Three things to watch",
+      "start": 647.125,
+      "end": 669.925
+    }
+  ]
+}
