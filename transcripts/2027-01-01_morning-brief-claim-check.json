@@ -1,0 +1,98 @@
+{
+  "script": "2027-01-01_morning-brief-script.md",
+  "script_sha256": "b4e5d1c1f149f32d36d7c8c0f837493a221881d3e585366af3b13f4dbe4504e7",
+  "checked_at": "2027-01-01T00:39:58-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.thedailybeast.com/donald-trump-orders-revenge-on-world-leader-who-called-him-unhinged",
+      "characters": 8975
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "characters": 10036
+    },
+    {
+      "url": "https://www.khan.co.kr/en/article/202612301525017",
+      "characters": 5889
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.46268",
+      "characters": 4852
+    },
+    {
+      "url": "https://www.wunderground.com/hourly/us/oh/columbus/43210/date/2027-1-1",
+      "characters": 5087
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/19cc3ebc5afa68049d39ff267957380b",
+      "error": "page body was only 16 characters",
+      "reason": "AP Dec 31 indexed story confirms 25 to 35 and non-US portion for USMCA qualifying vehicles."
+    },
+    {
+      "url": "https://com.ohio.gov/about-us/media-center/news/ohio-minimum-wage-to-increase-in-2027",
+      "error": "page body was only 111 characters",
+      "reason": "Ohio Commerce indexed release confirms $11.40/$5.70 and $419000 receipts test."
+    },
+    {
+      "url": "https://www.ssa.gov/oact/COLA/cbb.html",
+      "error": "page body was only 223 characters",
+      "reason": "SSA indexed contribution table gives $192300 and employee 6.2%."
+    },
+    {
+      "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+      "error": "page body was only 16 characters",
+      "reason": "AP Dec 31 indexed final trading report confirms losses and annual 6.1% gain."
+    }
+  ],
+  "claims_checked": 27,
+  "claims_supported": 20,
+  "claims_excepted": [
+    {
+      "claim": "Around the Ohio State",
+      "kind": "name",
+      "example": "Around the Ohio State campus, Weather Underground expects a high near forty-five today and a low around thirty tonight.",
+      "reason": "Forecast is Columbus 43210, campus area, not a named weather provider."
+    },
+    {
+      "claim": "Central Ohio",
+      "kind": "name",
+      "example": "Can everybody working that same job in Central Ohio expect to see that increase?",
+      "reason": "Statewide Commerce rule applies in Columbus."
+    },
+    {
+      "claim": "I'd",
+      "kind": "name",
+      "example": "I'd ask payroll which minimum they're using before I try to work backward from the deposit.",
+      "reason": "First person contraction introducing analysis."
+    },
+    {
+      "claim": "North American",
+      "kind": "name",
+      "example": "According to the Associated Press, for qualifying vehicles under the North American trade agreement, the calculation leaves out the American content.",
+      "reason": "Geographical description of US Mexico Canada Agreement in AP."
+    },
+    {
+      "claim": "Ohio",
+      "kind": "name",
+      "example": "If you're working the breakfast shift at a busy Columbus diner this morning, Ohio's new minimum wage is in effect.",
+      "reason": "Ohio Commerce release names jurisdiction."
+    },
+    {
+      "claim": "South Korea Financial Services Commission",
+      "kind": "name",
+      "example": "South Korea's Financial Services Commission has given us a new payments experiment to follow.",
+      "reason": "Kyunghyang lines 217\u2013223 name the Financial Services Commission in Seoul, possessive stripped."
+    },
+    {
+      "claim": "Suppose I",
+      "kind": "name",
+      "example": "Suppose I say, move enough into checking to cover rent.",
+      "reason": "Hypothetical first person example."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

@@ -1,22 +1,22 @@
-# Story Tracker — 2026-12-31
+# Story Tracker — 2027-01-01
 
-## planning 2026-12-30
-Development — Reyes lets Thursday meeting proceed
-Takeaway — Distinguish scheduling standing from project approval
-Source — https://apnews.com/article/8f9d35965a289b3a2301c496a3626b12
-Revisit — Commission votes Thursday
+## cars 2026-12-31
+Development — Canada auto tariff announcement 25 to 35 percent on qualifying non-US content
+Takeaway — Compare dealer offers after rebates
+Source — https://apnews.com/article/19cc3ebc5afa68049d39ff267957380b
+Revisit — Commerce notice
+
+## small 2027-01-01
+Development — HPML exemption now through 35500
+Takeaway — Inspect valuation order reason at equality
+Source — https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm
+Revisit — First January order review
 
 ## library 2026-12-31
 Development — Marion-Franklin closes for two days
 Takeaway — Saturday branch access separate from event
 Source — https://events.columbuslibrary.org/event/18061084
 Revisit — Saturday opening
-
-## limits 2027-01-01
-Development — 2027 acquisitions baseline rises to $855400
-Takeaway — Reprice marginal one-unit balances for January delivery
-Source — https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027
-Revisit — Updated investor quotes
 
 ## Advanced-chip export controls
 - Last verified development: AP reported December 28 that the president would allow the Export Controls Modernization Act to become law, with advanced-chip restrictions set to take effect January 1.

@@ -1,51 +1,88 @@
-TITLE: What Snapchat will still let through at midnight
-DESC: A teen messaging exception, a Washington planning vote, holiday hours in Columbus, a higher mortgage ceiling, and two ways to test whether AI saves time.
-HOST: A teenager could still send a Snapchat message after midnight under a new settlement. We'll explain why, which mortgage files deserve a second price quote tomorrow, and how a bank could find out whether its new research assistant actually saves a lawyer any work.
-HOST: Good morning. It's Thursday, December thirty-first, twenty twenty-six. Welcome to Morning Brief.
-CHAPTER: Snapchat after midnight
-HOST: California's attorney general says the state filed a settlement with Snap on Wednesday. There's a detail in the filing that matters especially on New Year's Eve. If you hear there's going to be an overnight block for teenagers, you might picture a phone where the app simply goes dark.
-COHOST: And if my kid gets home from a party and wants to tell friends she made it back, can she still do that through the app?
-HOST: Yes, under the terms California described. The default block for people under eighteen would run from midnight until six in the morning. Messaging and settings are exceptions. And we're talking about the terms filed in court. I wouldn't assume a change has already appeared on anyone's phone tonight.
-COHOST: There's a distinction there that I think gets lost at bedtime. A friend could send a message and the phone could stay quiet. What happens to the alerts?
-HOST: They have their own schedule. California describes a default pause on notifications starting at ten at night and running until seven in the morning, with exceptions. So even before that midnight restriction kicks in, there's a stretch when a teenager could be using the app without getting the usual prompts to come back.
-COHOST: I'm also seeing a couple of different numbers for how long a teenager could spend on the app each day. Where does the hour come from?
-HOST: The starting point is a daily default of ninety minutes. An hour is where that limit would land if other leading platforms agree to similar conditions. There's also a pause after an hour of daily use. So a teenager who encounters a pause at that point may still have time left.
-COHOST: For a family trying to make the feed less personal, there's a separate provision worth knowing about. Teens would have a way to start their feed over or choose one that isn't personalized. That gets at what they're seeing even during the time they're allowed to spend there.
-CHAPTER: A vote in Washington
-HOST: In Washington, a federal judge cleared the way Wednesday for the National Capital Planning Commission to meet today. Several projects backed by President Trump are up for possible approval. The District of Columbia had tried to get the meeting pushed back, arguing the commission hadn't followed its own procedures.
-COHOST: So if the commission votes today, can it point to yesterday's ruling as proof it handled those projects properly?
-HOST: That would go further than the ruling described by the Associated Press. Judge Ana Reyes questioned the timing herself. The problem for the District was showing it had standing to challenge the schedule before the commission had actually done anything.
-HOST: Think about the difference between getting notice that a proposal is coming up and getting a decision that changes what can be built. After a vote, someone challenging a project can point to the specific action and explain how it affects them. Whether that's enough to get into court is still an open question.
-CHAPTER: Marion-Franklin holiday hours
-HOST: Here in Columbus, a heads-up for families who used the Marion-Franklin library yesterday. The branch had drop-in activities for kids and teens on Wednesday. Today and tomorrow, the Columbus Metropolitan Library calendar lists the branch as closed.
-COHOST: That calendar can be a little tricky if somebody sends you the event page. You see the invitation to stop by and the hours for the activity. How far down do you have to look to plan a visit this weekend?
-HOST: Look for the branch hours below the program description. Saturday, January second, runs from nine in the morning until six in the evening. Sunday is a shorter window, from one to five. Those are the times for getting into the building. Wednesday's activity has its own date.
-CHAPTER: The mortgage delivery date
-HOST: Mortgage lenders have a reason to pull some one-unit home loans out of the jumbo pricing pile today. For loans Fannie Mae and Freddie Mac acquire in the new year, the standard ceiling in most of the country rises to eight hundred fifty-five thousand four hundred dollars. That's an increase of twenty-two thousand six hundred fifty dollars.
-COHOST: Say the buyer already has a jumbo quote and the seller wants to close as soon as possible. Is there a reason to ask everybody to move the signing into January?
-HOST: I'd start with a call to the lender before touching the closing calendar. The federal housing finance agency announced the change in November and defined the new limits around when the mortgage companies acquire a loan. The day you sit down to sign and the day a lender sells your mortgage can be different.
-HOST: Picture a loan just under the new ceiling in a county where the standard limit applies. It was too large under the old limit. If the lender can deliver it under the new terms, the loan officer has another place to shop for a price. The borrower still has to qualify for that option.
-COHOST: And we're comparing the amount borrowed with that ceiling. A house could cost considerably more and still fit if the buyer brings enough cash. What would you ask for on the second quote?
-HOST: Hold the down payment steady and ask for the same length of rate protection. Then look at the upfront charges alongside the monthly payment. If the cheaper payment requires buying points, ask how many months of savings it takes to get that money back. A jumbo lender could still win that comparison.
-HOST: There's a useful shortcut for the person sorting those files this morning. Check the property's county before calling the customer. Some expensive areas already have higher ceilings. A balance that looks newly eligible against the national figure might have fit locally all along.
+TITLE: Which part of a Canadian car gets taxed?
+DESC: A new tariff on Canadian cars, two changes to January paychecks, a small mortgage exemption and the point where a banking assistant has to stop for permission.
+HOST: Two cars roll out of the same Canadian factory with identical sticker prices. They could face different tax bills at the border. We'll explain why, then look at a change that could spare a homebuyer an appraisal expense on a very small mortgage.
+
+HOST: Good morning and happy New Year. It's Friday, January first, twenty twenty-seven. Welcome to Morning Brief.
+
+CHAPTER: The cost of crossing the border
+HOST: President Trump announced a jump in the tariff on cars coming into the United States from Canada on Thursday. The rate goes from twenty-five to thirty-five percent. Here's the detail in the White House explanation that caught my eye. According to the Associated Press, for qualifying vehicles under the North American trade agreement, the calculation leaves out the American content.
+
+COHOST: So in your example, one of those cars could have an engine built here and the other could have an imported engine. How much difference could that make for the person buying the car?
+
+HOST: Let's do the math for the importer first. Imagine the paperwork shows ten thousand dollars of content subject to the tariff on one car. The increase alone would come to a thousand dollars. Double the taxable amount on the second car and the extra duty doubles too. 
+
+COHOST: And a dealer could still put the same price on both. If I'm negotiating this weekend and the salesperson says we've got to get the paperwork signed today because the tariff just went up, what would you ask for?
+
+HOST: A written price on the specific car, with an expiration date. Then ask who covers any increase between the day you order and the day you pick it up. A trade announcement doesn't tell you when that particular vehicle crossed the border or whether the dealer has committed to absorb a change.
+
+HOST: There are good reasons for a manufacturer to spread the expense around. Suppose the more expensive car to import is also the one that brings shoppers into the showroom. Raising its price could cost the dealer a sale on another model once the family comes in for a test drive. One place the extra cost might show up instead is a smaller discount elsewhere in the lineup.
+
+COHOST: That gives us a way to follow this over the next few weeks. Keep the model and trim the same and save the offer that includes the rebate. A price that's unchanged on the manufacturer's website could hide a pretty substantial difference at the dealership.
+
+CHAPTER: January paychecks
+HOST: Now take a look at the earnings side of the household budget. If you're working the breakfast shift at a busy Columbus diner this morning, Ohio's new minimum wage is in effect. The state Commerce Department puts the regular hourly minimum at eleven dollars and forty cents, up forty cents. For tipped workers the state figure goes from five fifty to five seventy.
+
+COHOST: Let's take somebody who works the register without tips, right at the old minimum. Thirty hours a week would mean twelve dollars more before taxes. Can everybody working that same job in Central Ohio expect to see that increase?
+
+HOST: There's a wrinkle for smaller employers. Ohio raised the annual sales threshold too. The new state rates apply to businesses with more than four hundred nineteen thousand dollars in annual gross receipts. Last year the line was four hundred five thousand. The department says the federal minimum applies at or below the new line and for workers who are fourteen or fifteen.
+
+HOST: Picture a neighborhood shop with sales that held steady between those amounts. It could cross from one side of the rule to the other without losing a single customer. And the person behind the register probably has no idea what the shop took in last year.
+
+COHOST: I'd ask payroll which minimum they're using before I try to work backward from the deposit. Especially this week, when my check could include hours worked on both sides of midnight Thursday.
+
+HOST: There's another reason a January deposit can look different, even for somebody whose salary stayed flat. Social Security starts counting wages toward a new annual ceiling. For this year the Social Security Administration puts that ceiling at a hundred ninety-two thousand three hundred dollars. The employee share is six point two percent on wages up to that amount.
+
+COHOST: That's the deduction that can disappear late in the year for somebody who's already earned enough to hit the ceiling. How big a swing could that make on the first payday back?
+
+HOST: Take a manager who reached the limit in November and gets five thousand dollars in covered wages on the next check. That's three hundred ten dollars coming out again for Social Security. Compare the deduction on the first pay stub of January with the last one in December before you start hunting for a change in your health insurance premium.
+
+CHAPTER: Small mortgage appraisals
+HOST: Mortgage teams can take some small higher-priced loans out of the queue for special federal appraisal requirements starting today. The cutoff rises from thirty-four thousand two hundred dollars to thirty-five thousand five hundred. The Federal Reserve and two other regulators announced the adjustment in November. Today it takes effect.
+
+COHOST: Higher priced sounds a little odd when we're talking about a loan that small. Is the home itself expensive, or are we talking about what the lender charges for the money?
+
+HOST: It's the cost of credit. Start with a file the lender has already identified as a higher-priced mortgage. Say the loan is for thirty-five thousand dollars. Under last year's test it was too large for this particular exemption. Under this year's test it fits, with five hundred dollars to spare.
+
+COHOST: I'm picturing a buyer who's been saving for years and only needs to borrow the last slice of the purchase price. Can the loan officer take the appraisal fee off the estimate while they're on the phone?
+
+HOST: I'd leave it there until the person ordering the valuation checks the investor's instructions. There may still be a separate reason to get an appraisal. Ask the person who put the order in the queue what triggered it. If this special rule was the only reason, there's a chance to catch an unnecessary order before an appraiser makes the trip.
+
+HOST: Here's a useful test for the first morning the lending office opens. Enter a loan for precisely the new limit. The agencies include that amount in the exemption. Now add a dollar. The exemption should fall away. If both files get the same result, look at the reason the system gives before assuming the software is wrong.
+
+COHOST: Because a lender that requires an appraisal on both could end up with the right order and the wrong explanation. That would be tough to spot by looking at a stack of completed reports.
+
+HOST: And it's worth getting the explanation right on a small balance. A fixed fee eats up a much bigger share of the money someone needs to borrow when they're financing just that last slice of the house.
+
 CHAPTER: AI in Banking
-HOST: South Korea's Shinhan Bank has a new entry in our coverage of employee-built software. On December twenty-ninth, the Korea JoongAng Daily reported that staff had built a tool to find the laws and regulations that apply to lending. A bank representative said the volume of work the bank could handle each day had roughly tripled with AI.
-COHOST: That's a big claim. Does it mean a specialist who used to spend the morning looking up a rule can now get the answer before the first cup of coffee goes cold?
-HOST: We can't tell. That's a company claim across an unspecified mix of work. The report describes other tools too, including help with accounting. It gives us neither a starting count for lending questions nor a measure of how often the answer was right.
-HOST: At a large bank, I'd use that distinction to decide whether to move people off a specialist help desk. Take a question from a branch about changing the terms of an existing loan. Give one employee the usual reference library and another the new search tool.
-COHOST: I'd slip in a question where the rule changed between the original signing and the request for new terms. You could find a beautiful citation to a provision that doesn't apply to this borrower anymore.
-HOST: That's where I'd put the lawyer in the experiment. Have counsel judge which answers used the version that governed the transaction, without knowing how each answer was found. Count how many questions the desk resolved correctly in a shift, including time spent fixing mistakes. If the branch gets a faster reply but counsel spends the afternoon correcting it, the staffing case falls apart.
+HOST: South Korea's Financial Services Commission has given us a new payments experiment to follow. On December thirtieth the commission laid out plans for a trial where an AI assistant could move money between accounts belonging to the same person. The Kyunghyang Shinmun reports that companies can apply this quarter. That puts the project on our list at the announcement stage.
+
+COHOST: Earlier this week we heard about a bank offering transfers in a chat window. What's different about the Korean proposal beyond the fact that we'll have to wait a while to try it?
+
+HOST: We know where the assistant has to stop. The customer gets to review and approve the proposed transaction. There's also a separate check that the agent is registered and acting within its authority. Transfers to other people come later in the plan. That's a regulator's proposed design. Nobody has published a completion rate against the usual banking app.
+
+COHOST: Suppose I say, move enough into checking to cover rent. The assistant chooses my emergency savings when I meant the account where I set aside money for bills. I might spot that on the confirmation screen and back out.
+
+HOST: At a large bank I'd give the payments team a way to capture which account the customer changes after seeing the proposal. Compare those corrections with the times customers go back and change the source account on a conventional transfer form. A perfectly executed payment can still drain the wrong pot of savings. Common standards for the Korean test are due by February.
+
 CHAPTER: Frontier AI
-HOST: Now imagine a voice assistant that works fine in the lobby and struggles as soon as you step into an elevator. A December twenty-ninth research paper on connected devices offers a way to figure out how much of that problem comes from the decision to send work to a larger model.
-HOST: The author compared nineteen benchmarks and evaluation frameworks. The research found plenty of attention to whether an agent finished a task or used a tool. Far fewer tests got at what happens when the connection drops or when different models have to cooperate.
-COHOST: Why would the assistant need to call out in the first place? If there's a small model running on the device, couldn't it just keep going with whatever it can do locally?
-HOST: It could. But the small model might have already decided your request was too hard. Now the device has spent time trying to understand you, and it may spend more waiting for a remote answer before it decides to try again on its own.
-COHOST: So I'd want to run the same requests with the radio switched off from the start, then run them again with the connection cutting out halfway through. Those sound like very different waits.
-HOST: And compare both with a good connection. Measure how long you wait for a usable answer and how much battery the device spends getting there. That's the advance in evaluation here. You can charge the failed handoff to the system that chose it. The paper proposes a testing method and reviews existing tests. It doesn't establish which device would win.
-HOST: A bank could start with a branch wayfinding kiosk once its facilities team verifies that a lost connection still leaves visitors with accurate directions.
+HOST: A December twenty-ninth research survey offers a useful change in how to compare reasoning systems. The authors separate two ways an AI can produce a shorter explanation. It can do fewer steps, or it can pack the same work into less space. And some systems do intermediate work that never appears in the text at all.
+
+COHOST: If I'm paying by the amount of text the system generates, I can see the attraction of a shorter answer. Where would I get into trouble using that as a measure of efficiency?
+
+HOST: Imagine you're running the software yourself. You give it a page of invoices and ask which charges appear twice. The new version returns just the matching lines. The old one wrote out every comparison. You might conclude you can get away with a smaller computer next year.
+
+COHOST: Even though the machine could have spent just as long comparing every entry behind the scenes. How would you make the comparison fair?
+
+HOST: The researchers suggest looking at internal computation and elapsed time when the reasoning is hidden. They're reviewing existing studies, so there's no single speed gain to quote. I'd keep the duplicate charges identical in both tests and include a pair of legitimate purchases for the same amount. A quick answer that flags both will send somebody off to chase a refund they don't deserve.
+
+HOST: A bank could run that comparison on made-up expense reports as soon as it has an answer key that distinguishes repeat purchases from duplicate bills.
+
 CHAPTER: Markets and Columbus weather
-HOST: Wednesday brought a third straight slide for U.S. stocks. Technology led the selling, but smaller companies had an especially rough day. The Russell two thousand lost one and a half percent against a drop of eight tenths of a percent for the S and P five hundred.
-COHOST: That makes it harder to explain the day with a handful of big tech names. With trading so light, I'd want to see whether smaller stocks still lag when more investors are back.
-HOST: For Columbus, the forecast from NBC four calls for a start in the middle twenties with pockets of fog possible. Give yourself a little room on the drive if visibility drops. Tonight looks dry and calm, with temperatures slipping through the thirties while you're out celebrating.
-HOST: Three things to watch. Which projects get a vote in Washington today? When does Snap put the overnight defaults on teen accounts? And will January delivery quotes beat jumbo offers after fees on loans inside that new band?
-COHOST: Thanks for spending the last morning of the year with us. Happy New Year.
+HOST: Wall Street finished Thursday in the red. The Associated Press puts the gain for the full year at six point one percent for the S and P five hundred. That modest advance hides a tug of war between enthusiasm for artificial intelligence and worries about inflation and the cost of borrowing.
+
+COHOST: Around the Ohio State campus, Weather Underground expects a high near forty-five today and a low around thirty tonight. If you're heading out for a New Year's walk, the afternoon looks like the more comfortable bet.
+
+CHAPTER: Three things to watch
+HOST: Keep an eye on three things. Does Commerce publish the notice that starts the clock on the Canadian auto tariff? Does your first January pay stub put the new Ohio rate against the right hours? And do the Korean payment standards spell out what happens if the assistant changes a transfer after you approve it?
+
+COHOST: Thanks for starting the year with us. Have a good Friday.

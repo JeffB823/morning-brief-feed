@@ -1,0 +1,219 @@
+{
+  "date": "2027-01-01",
+  "cutoff": "2027-01-01T00:38:21-05:00",
+  "history_compared": [
+    "2026-12-25_morning-brief-script.md",
+    "2026-12-26_morning-brief-script.md",
+    "2026-12-27_morning-brief-script.md",
+    "2026-12-28_morning-brief-script.md",
+    "2026-12-29_morning-brief-script.md",
+    "2026-12-30_morning-brief-script.md",
+    "2026-12-31_morning-brief-script.md"
+  ],
+  "candidates": [
+    "Canada auto tariff announcement 25 to 35 percent on qualifying non-US content",
+    "Ohio minimums and receipts boundary rise",
+    "192300 Social Security ceiling begins",
+    "HPML exemption now through 35500",
+    "FSC proposed separate consent and registered agent check",
+    "Survey separates reasoning length and representation",
+    "Annual gain 6.1% despite final losses",
+    "45 high near campus",
+    "Potomac aviation law, signing date uncertain"
+  ],
+  "stories": [
+    {
+      "id": "cars",
+      "beat": "national",
+      "event_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "sources": [
+        "https://apnews.com/article/19cc3ebc5afa68049d39ff267957380b",
+        "https://www.thedailybeast.com/donald-trump-orders-revenge-on-world-leader-who-called-him-unhinged"
+      ],
+      "classification": "fresh",
+      "new_fact": "Canada auto tariff announcement 25 to 35 percent on qualifying non-US content",
+      "new_takeaway": "Compare dealer offers after rebates",
+      "why_now": "2026-12-31 Canada auto tariff announcement 25 to 35 percent on qualifying non-US content",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "Pass through and effective timing",
+      "watch": "Commerce notice"
+    },
+    {
+      "id": "wages",
+      "beat": "columbus",
+      "event_date": "2027-01-01",
+      "publication_date": "September 2026, day unresolved",
+      "sources": [
+        "https://com.ohio.gov/about-us/media-center/news/ohio-minimum-wage-to-increase-in-2027"
+      ],
+      "classification": "fresh",
+      "new_fact": "Ohio minimums and receipts boundary rise",
+      "new_takeaway": "Check coverage at shops between thresholds",
+      "why_now": "2027-01-01 Ohio minimums and receipts boundary rise",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "Individual sales unknown",
+      "watch": "January hours on pay stubs"
+    },
+    {
+      "id": "cap",
+      "beat": "national",
+      "event_date": "2027-01-01",
+      "publication_date": "SSA live table undated, checked Jan 1",
+      "sources": [
+        "https://www.ssa.gov/oact/COLA/cbb.html"
+      ],
+      "classification": "fresh",
+      "new_fact": "192300 Social Security ceiling begins",
+      "new_takeaway": "Check resumed withholding",
+      "why_now": "2027-01-01 192300 Social Security ceiling begins",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "Depends on covered pay",
+      "watch": "First deduction"
+    },
+    {
+      "id": "small",
+      "beat": "home_lending",
+      "event_date": "2027-01-01",
+      "publication_date": "2026-11-25",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+      ],
+      "classification": "fresh",
+      "new_fact": "HPML exemption now through 35500",
+      "new_takeaway": "Inspect valuation order reason at equality",
+      "why_now": "2027-01-01 HPML exemption now through 35500",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "Investor requirements remain possible",
+      "watch": "First January order review",
+      "previous": "Yesterday acquisition limit governed pricing, separate rule"
+    },
+    {
+      "id": "payments",
+      "beat": "bank_ai",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "https://www.khan.co.kr/en/article/202612301525017"
+      ],
+      "classification": "dated_update",
+      "new_fact": "FSC proposed separate consent and registered agent check",
+      "new_takeaway": "Measure source-account corrections vs form",
+      "why_now": "2026-12-30 FSC proposed separate consent and registered agent check",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "No comparative outcomes",
+      "watch": "February standards",
+      "ledger_row_changed": "Korean FSC lane 1 own-account transfers announced, regulator plan via reporting, no metric. Unlike FAB chat availability Dec 29, specific authorization sequence.",
+      "date_exception": "New Year holiday, newly documented payment trial design"
+    },
+    {
+      "id": "efficiency",
+      "beat": "frontier_ai",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://arxiv.org/abs/2612.46268"
+      ],
+      "classification": "dated_update",
+      "new_fact": "Survey separates reasoning length and representation",
+      "new_takeaway": "Compare hidden compute and time at matched duplicate detection",
+      "why_now": "2026-12-29 Survey separates reasoning length and representation",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "Review without unified speedup",
+      "watch": "Independent time and accuracy test",
+      "frontier_bar": "Evaluation methodology for implicit reasoning, distinct from routing or memory",
+      "date_exception": "Holiday, new evaluation framework applicable to compute sizing"
+    },
+    {
+      "id": "close",
+      "beat": "markets",
+      "event_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "sources": [
+        "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273"
+      ],
+      "classification": "routine",
+      "new_fact": "Annual gain 6.1% despite final losses",
+      "new_takeaway": "Annual figure masks swings",
+      "why_now": "2026-12-31 Annual gain 6.1% despite final losses",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "Multiple drivers",
+      "watch": "Next session"
+    },
+    {
+      "id": "forecast",
+      "beat": "weather",
+      "event_date": "2027-01-01",
+      "publication_date": "Rolling forecast checked January 1",
+      "sources": [
+        "https://www.wunderground.com/hourly/us/oh/columbus/43210/date/2027-1-1"
+      ],
+      "classification": "routine",
+      "new_fact": "45 high near campus",
+      "new_takeaway": "Walk afternoon",
+      "why_now": "2027-01-01 45 high near campus",
+      "previous_coverage": "Dec 25\u201331 comparison: no matching development or conclusion",
+      "uncertainty": "Forecast may change",
+      "watch": "Evening cooling"
+    }
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "script_sha256": "b4e5d1c1f149f32d36d7c8c0f837493a221881d3e585366af3b13f4dbe4504e7",
+    "notes": "Paraphrases only. Checked 10 point incremental duty, 30 x .40 and .062 x 5000 examples, inclusive appraisal threshold, consent vs execution, compute vs text. No retelling of Dec 25\u201331 chip, travel, Cuba, local closures, USDA, credit pricing, delivery or model launches. Close covers notice, hours and approval integrity."
+  },
+  "claim_check_exceptions": [
+    {
+      "claim": "https://apnews.com/article/19cc3ebc5afa68049d39ff267957380b",
+      "reason": "AP Dec 31 indexed story confirms 25 to 35 and non-US portion for USMCA qualifying vehicles."
+    },
+    {
+      "claim": "https://com.ohio.gov/about-us/media-center/news/ohio-minimum-wage-to-increase-in-2027",
+      "reason": "Ohio Commerce indexed release confirms $11.40/$5.70 and $419000 receipts test."
+    },
+    {
+      "claim": "https://www.ssa.gov/oact/COLA/cbb.html",
+      "reason": "SSA indexed contribution table gives $192300 and employee 6.2%."
+    },
+    {
+      "claim": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+      "reason": "AP Dec 31 indexed final trading report confirms losses and annual 6.1% gain."
+    },
+    {
+      "claim": "Around the Ohio State",
+      "reason": "Forecast is Columbus 43210, campus area, not a named weather provider."
+    },
+    {
+      "claim": "Central Ohio",
+      "reason": "Statewide Commerce rule applies in Columbus."
+    },
+    {
+      "claim": "Ohio",
+      "reason": "Ohio Commerce release names jurisdiction."
+    },
+    {
+      "claim": "I'd",
+      "reason": "First person contraction introducing analysis."
+    },
+    {
+      "claim": "North American",
+      "reason": "Geographical description of US Mexico Canada Agreement in AP."
+    },
+    {
+      "claim": "South Korea Financial Services Commission",
+      "reason": "Kyunghyang lines 217\u2013223 name the Financial Services Commission in Seoul, possessive stripped."
+    },
+    {
+      "claim": "Suppose I",
+      "reason": "Hypothetical first person example."
+    }
+  ]
+}
