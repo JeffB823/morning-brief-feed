@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "Top of the Brief",
+      "start": 0.0,
+      "end": 24.925
+    },
+    {
+      "title": "Renewed strikes on Iran",
+      "start": 24.925,
+      "end": 151.975
+    },
+    {
+      "title": "Two Columbus pay changes",
+      "start": 151.975,
+      "end": 287.925
+    },
+    {
+      "title": "Reverse mortgage estimates",
+      "start": 287.925,
+      "end": 443.225
+    },
+    {
+      "title": "AI in Banking",
+      "start": 443.225,
+      "end": 534.575
+    },
+    {
+      "title": "Frontier AI",
+      "start": 534.575,
+      "end": 635.475
+    },
+    {
+      "title": "Markets and Columbus weather",
+      "start": 635.475,
+      "end": 667.725
+    },
+    {
+      "title": "The next few days",
+      "start": 667.725,
+      "end": 690.85
+    }
+  ]
+}
