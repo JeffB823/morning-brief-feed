@@ -1,0 +1,158 @@
+{
+  "script": "2027-01-02_morning-brief-script.md",
+  "script_sha256": "56f5513e639a7013fca3e16627e818024900dd967ad0d5da31710f33c2119c87",
+  "checked_at": "2027-01-02T00:44:22-0500",
+  "sources_fetched": [
+    {
+      "url": "https://www.hud.gov/news/hud-no-26-103",
+      "characters": 4309
+    },
+    {
+      "url": "https://www.kiplinger.com/real-estate/mortgages/602488/reverse-mortgages-10-things-you-must-know",
+      "characters": 19276
+    },
+    {
+      "url": "https://www.ajupress.com/view/20261230092470979",
+      "characters": 3556
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.46275",
+      "characters": 4782
+    },
+    {
+      "url": "https://api.weather.gov/gridpoints/ILN/85,81/forecast",
+      "characters": 8018
+    }
+  ],
+  "sources_unreachable": [],
+  "sources_unreachable_excepted": [
+    {
+      "url": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a",
+      "error": "page body was only 16 characters",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "url": "https://www.axios.com/local/columbus/2027/01/01/pay-transparency-job-postings-2027-ohio",
+      "error": "page body was only 16 characters",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "url": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Purchasing-Office",
+      "error": "page body was only 273 characters",
+      "reason": "Direct city HTML verified section 329.18(b)(11), $21.37 and separate line specifying execution, modification or renewal starting Jan 1. Extractor truncated body."
+    },
+    {
+      "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+      "error": "page body was only 16 characters",
+      "reason": "Indexed AP Dec 31 closing table shows S&P and Russell each down 0.9%, light volume and Friday closure. Direct response truncated."
+    }
+  ],
+  "claims_checked": 27,
+  "claims_supported": 10,
+  "claims_excepted": [
+    {
+      "claim": "American and Israeli",
+      "kind": "name",
+      "example": "The Associated Press reports that American and Israeli forces launched a joint campaign against Iran early Saturday in the region.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "As Kiplinger",
+      "kind": "name",
+      "example": "As Kiplinger explains in its guide to reverse mortgages, the initial borrowing limit also depends on interest rates and the age of the youngest borrower or eligible spouse who isn't borrowing.",
+      "reason": "Kiplinger reverse mortgage guide in HECM sources gives age and rate factors. As is introductory."
+    },
+    {
+      "claim": "As of Friday",
+      "kind": "name",
+      "example": "As of Friday, the city can enforce its requirement that covered employers put a pay range in the listing.",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "Axios Columbus",
+      "kind": "name",
+      "example": "Axios Columbus reports that the ordinance applies to employers with at least fifteen employees.",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "Columbus",
+      "kind": "name",
+      "example": "We'll look at what we know overnight, then bring it home to Columbus, where you can now learn something about your next paycheck before you even send in a r\u00e9sum\u00e9.",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "Columbus the National Weather Service",
+      "kind": "name",
+      "example": "Here in Columbus, the National Weather Service expects mostly sunny skies and a high near forty-two today.",
+      "reason": "NWS downtown Columbus point 39.96,-83 maps to ILN 85,81. 05:23 UTC forecast shows 42 and 27."
+    },
+    {
+      "claim": "Congress",
+      "kind": "name",
+      "example": "Democrats are about to take control of Congress.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Gulf",
+      "kind": "name",
+      "example": "That distinction matters as we start hearing accounts from people across the Gulf who may have heard explosions or seen activity in the sky.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "I'd",
+      "kind": "name",
+      "example": "So if members of Congress get a briefing over the weekend, I'd want to know whether commanders have already been given authority to move on to another set of targets.",
+      "reason": "First person contractions in hypothetical dialogue or signoff, not named entities."
+    },
+    {
+      "claim": "I'll",
+      "kind": "name",
+      "example": "Three things I'll be watching.",
+      "reason": "First person contractions in hypothetical dialogue or signoff, not named entities."
+    },
+    {
+      "claim": "I'm",
+      "kind": "name",
+      "example": "If I'm sitting across the table from a homeowner who owns the house outright, how do I explain what part of that money they can actually get?",
+      "reason": "First person contractions in hypothetical dialogue or signoff, not named entities."
+    },
+    {
+      "claim": "Iran Revolutionary Guard",
+      "kind": "name",
+      "example": "Iran's Revolutionary Guard has publicly claimed a say in when the fighting ends.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Iranian",
+      "kind": "name",
+      "example": "President Trump pointed to recent Iranian conduct, including what he described as efforts to kill American officials.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Kuwait",
+      "kind": "name",
+      "example": "In Kuwait, authorities activated air raid sirens across the country, according to the state news agency, cited by the AP.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Ohio",
+      "kind": "name",
+      "example": "Yesterday we talked about Ohio's minimum wage.",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "President Trump",
+      "kind": "name",
+      "example": "President Trump pointed to recent Iranian conduct, including what he described as efforts to kill American officials.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "United States and Israel",
+      "kind": "name",
+      "example": "The United States and Israel have resumed major strikes against Iran.",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    }
+  ],
+  "claims_unresolved": [],
+  "passed": true
+}

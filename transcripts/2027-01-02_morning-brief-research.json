@@ -1,0 +1,257 @@
+{
+  "date": "2027-01-02",
+  "cutoff": "2027-01-02T00:42:00-05:00",
+  "history_compared": [
+    "2026-12-26_morning-brief-script.md",
+    "2026-12-27_morning-brief-script.md",
+    "2026-12-28_morning-brief-script.md",
+    "2026-12-29_morning-brief-script.md",
+    "2026-12-30_morning-brief-script.md",
+    "2026-12-31_morning-brief-script.md",
+    "2027-01-01_morning-brief-script.md"
+  ],
+  "candidates": [
+    "Iran strikes",
+    "Waltz appointment",
+    "parks repairs",
+    "Columbus pay ranges",
+    "city purchasing wage",
+    "HECM limit",
+    "Kakao usage",
+    "Deixis"
+  ],
+  "stories": [
+    {
+      "id": "national",
+      "beat": "national",
+      "event_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "sources": [
+        "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a"
+      ],
+      "new_fact": "Joint US Israeli campaign resumes Saturday regional time, Friday US report",
+      "new_takeaway": "Separate regional alerts from physical disruptions",
+      "why_now": "2027-01-01 Joint US Israeli campaign resumes Saturday regional time, Friday US report",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "Duration unknown",
+      "watch": "Confirmed follow-on strikes",
+      "classification": "fresh"
+    },
+    {
+      "id": "local",
+      "beat": "local",
+      "event_date": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "sources": [
+        "https://www.axios.com/local/columbus/2027/01/01/pay-transparency-job-postings-2027-ohio"
+      ],
+      "new_fact": "Pay range enforcement starts",
+      "new_takeaway": "Ask for hiring range",
+      "why_now": "2027-01-01 Pay range enforcement starts",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "Offer unknown",
+      "watch": "Revised ads",
+      "classification": "fresh"
+    },
+    {
+      "id": "procurement",
+      "beat": "procurement",
+      "event_date": "2027-01-01",
+      "publication_date": "undated city page",
+      "sources": [
+        "https://www.columbus.gov/Government/Departments/Finance-and-Management/Purchasing-Office"
+      ],
+      "new_fact": "Service contract wage $21.37 on execution modification renewal",
+      "new_takeaway": "Recost labor on amendment",
+      "why_now": "2027-01-01 Service contract wage $21.37 on execution modification renewal",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "Scope of work",
+      "watch": "First modified contract",
+      "classification": "fresh"
+    },
+    {
+      "id": "home_lending",
+      "beat": "home_lending",
+      "event_date": "2027-01-01",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "https://www.hud.gov/news/hud-no-26-103",
+        "https://www.kiplinger.com/real-estate/mortgages/602488/reverse-mortgages-10-things-you-must-know"
+      ],
+      "new_fact": "HECM maximum claim changes by case assignment",
+      "new_takeaway": "Isolate cap from proceeds",
+      "why_now": "2027-01-01 HECM maximum claim changes by case assignment",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "Individual terms",
+      "watch": "First January worksheets",
+      "classification": "fresh"
+    },
+    {
+      "id": "bank_ai",
+      "beat": "bank_ai",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "https://www.ajupress.com/view/20261230092470979"
+      ],
+      "new_fact": "Kakao Bank reports over seven million service users",
+      "new_takeaway": "Measure repeat inquiries during posting delay",
+      "why_now": "2026-12-30 Kakao Bank reports over seven million service users",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "No task baseline",
+      "watch": "Next usage disclosure",
+      "classification": "dated_update",
+      "date_exception": "Holiday weekend, uncovered implementation evidence on 2026-12-30 excluded from freshness",
+      "ledger_row_changed": "New Kakao Bank group account lookup, lane 1 production, company claim via Aju, service-wide adoption only"
+    },
+    {
+      "id": "frontier_ai",
+      "beat": "frontier_ai",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "https://arxiv.org/abs/2612.46275"
+      ],
+      "new_fact": "Deixis two point robot experiment",
+      "new_takeaway": "Score first selection and completion separately",
+      "why_now": "2026-12-29 Deixis two point robot experiment",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "Mixed transfer",
+      "watch": "Independent task replication",
+      "classification": "dated_update",
+      "date_exception": "Holiday weekend, uncovered implementation evidence on 2026-12-29 excluded from freshness",
+      "frontier_bar": "New capability with measured results, author simulation vs instruction tuning"
+    },
+    {
+      "id": "markets",
+      "beat": "markets",
+      "event_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "sources": [
+        "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273"
+      ],
+      "new_fact": "Broad Thursday decline",
+      "new_takeaway": "Predates escalation",
+      "why_now": "2026-12-31 Broad Thursday decline",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "Light trading",
+      "watch": "Next session",
+      "classification": "routine"
+    },
+    {
+      "id": "weather",
+      "beat": "weather",
+      "event_date": "2027-01-02",
+      "publication_date": "2027-01-02",
+      "sources": [
+        "https://api.weather.gov/gridpoints/ILN/85,81/forecast"
+      ],
+      "new_fact": "Downtown sunny high 42",
+      "new_takeaway": "Plan for freezing evening",
+      "why_now": "2027-01-02 Downtown sunny high 42",
+      "previous_coverage": "Absent Dec 26\u2013Jan 1. Prior travel, Cuba, chips, wages, forward delivery, appraisal, transfer consent and reasoning costs have different triggers.",
+      "uncertainty": "Hourly variation",
+      "watch": "Forecast revision",
+      "classification": "routine"
+    }
+  ],
+  "claim_check_exceptions": [
+    {
+      "claim": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "American and Israeli",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Congress",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Gulf",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Iran Revolutionary Guard",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Iranian",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "Kuwait",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "President Trump",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "United States and Israel",
+      "reason": "Short AP response. Jan 1 22:41 UTC indexed AP dispatch confirms joint campaign, Trump rationale, Guard statement, congressional transition and KUNA siren report. Gulf is regional context."
+    },
+    {
+      "claim": "https://www.axios.com/local/columbus/2027/01/01/pay-transparency-job-postings-2027-ohio",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "As of Friday",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "Axios Columbus",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "Columbus",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "Ohio",
+      "reason": "Opened Axios Columbus Jan 1 lines 64\u201369 confirming Ohio city, enforcement Friday and fifteen employee threshold. Checker returned short page."
+    },
+    {
+      "claim": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Purchasing-Office",
+      "reason": "Direct city HTML verified section 329.18(b)(11), $21.37 and separate line specifying execution, modification or renewal starting Jan 1. Extractor truncated body."
+    },
+    {
+      "claim": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+      "reason": "Indexed AP Dec 31 closing table shows S&P and Russell each down 0.9%, light volume and Friday closure. Direct response truncated."
+    },
+    {
+      "claim": "I'd",
+      "reason": "First person contractions in hypothetical dialogue or signoff, not named entities."
+    },
+    {
+      "claim": "I'll",
+      "reason": "First person contractions in hypothetical dialogue or signoff, not named entities."
+    },
+    {
+      "claim": "I'm",
+      "reason": "First person contractions in hypothetical dialogue or signoff, not named entities."
+    },
+    {
+      "claim": "As Kiplinger",
+      "reason": "Kiplinger reverse mortgage guide in HECM sources gives age and rate factors. As is introductory."
+    },
+    {
+      "claim": "Columbus the National Weather Service",
+      "reason": "NWS downtown Columbus point 39.96,-83 maps to ILN 85,81. 05:23 UTC forecast shows 42 and 27."
+    }
+  ],
+  "editorial_review": {
+    "sources_checked": true,
+    "event_dates_checked": true,
+    "novelty_checked": true,
+    "cohost_answers_checked": true,
+    "lending_workflow_checked": true,
+    "ai_evidence_checked": true,
+    "three_watch_items_checked": true,
+    "source_word_limits_checked": true,
+    "chapters_checked": true,
+    "script_sha256": "56f5513e639a7013fca3e16627e818024900dd967ad0d5da31710f33c2119c87",
+    "notes": "Original paraphrases. Verified alerts vs impacts, hiring bands vs offers, modified service scope vs statewide wages, HECM case date vs Dec 31 forward delivery, lookup lag vs Jan 1 authorization, grasp vs completion. Close on strikes, ads and estimates. Weekly maps reviewed Dec 30 and rechecked Jan 2."
+  }
+}

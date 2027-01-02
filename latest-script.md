@@ -1,88 +1,54 @@
-TITLE: Which part of a Canadian car gets taxed?
-DESC: A new tariff on Canadian cars, two changes to January paychecks, a small mortgage exemption and the point where a banking assistant has to stop for permission.
-HOST: Two cars roll out of the same Canadian factory with identical sticker prices. They could face different tax bills at the border. We'll explain why, then look at a change that could spare a homebuyer an appraisal expense on a very small mortgage.
-
-HOST: Good morning and happy New Year. It's Friday, January first, twenty twenty-seven. Welcome to Morning Brief.
-
-CHAPTER: The cost of crossing the border
-HOST: President Trump announced a jump in the tariff on cars coming into the United States from Canada on Thursday. The rate goes from twenty-five to thirty-five percent. Here's the detail in the White House explanation that caught my eye. According to the Associated Press, for qualifying vehicles under the North American trade agreement, the calculation leaves out the American content.
-
-COHOST: So in your example, one of those cars could have an engine built here and the other could have an imported engine. How much difference could that make for the person buying the car?
-
-HOST: Let's do the math for the importer first. Imagine the paperwork shows ten thousand dollars of content subject to the tariff on one car. The increase alone would come to a thousand dollars. Double the taxable amount on the second car and the extra duty doubles too. 
-
-COHOST: And a dealer could still put the same price on both. If I'm negotiating this weekend and the salesperson says we've got to get the paperwork signed today because the tariff just went up, what would you ask for?
-
-HOST: A written price on the specific car, with an expiration date. Then ask who covers any increase between the day you order and the day you pick it up. A trade announcement doesn't tell you when that particular vehicle crossed the border or whether the dealer has committed to absorb a change.
-
-HOST: There are good reasons for a manufacturer to spread the expense around. Suppose the more expensive car to import is also the one that brings shoppers into the showroom. Raising its price could cost the dealer a sale on another model once the family comes in for a test drive. One place the extra cost might show up instead is a smaller discount elsewhere in the lineup.
-
-COHOST: That gives us a way to follow this over the next few weeks. Keep the model and trim the same and save the offer that includes the rebate. A price that's unchanged on the manufacturer's website could hide a pretty substantial difference at the dealership.
-
-CHAPTER: January paychecks
-HOST: Now take a look at the earnings side of the household budget. If you're working the breakfast shift at a busy Columbus diner this morning, Ohio's new minimum wage is in effect. The state Commerce Department puts the regular hourly minimum at eleven dollars and forty cents, up forty cents. For tipped workers the state figure goes from five fifty to five seventy.
-
-COHOST: Let's take somebody who works the register without tips, right at the old minimum. Thirty hours a week would mean twelve dollars more before taxes. Can everybody working that same job in Central Ohio expect to see that increase?
-
-HOST: There's a wrinkle for smaller employers. Ohio raised the annual sales threshold too. The new state rates apply to businesses with more than four hundred nineteen thousand dollars in annual gross receipts. Last year the line was four hundred five thousand. The department says the federal minimum applies at or below the new line and for workers who are fourteen or fifteen.
-
-HOST: Picture a neighborhood shop with sales that held steady between those amounts. It could cross from one side of the rule to the other without losing a single customer. And the person behind the register probably has no idea what the shop took in last year.
-
-COHOST: I'd ask payroll which minimum they're using before I try to work backward from the deposit. Especially this week, when my check could include hours worked on both sides of midnight Thursday.
-
-HOST: There's another reason a January deposit can look different, even for somebody whose salary stayed flat. Social Security starts counting wages toward a new annual ceiling. For this year the Social Security Administration puts that ceiling at a hundred ninety-two thousand three hundred dollars. The employee share is six point two percent on wages up to that amount.
-
-COHOST: That's the deduction that can disappear late in the year for somebody who's already earned enough to hit the ceiling. How big a swing could that make on the first payday back?
-
-HOST: Take a manager who reached the limit in November and gets five thousand dollars in covered wages on the next check. That's three hundred ten dollars coming out again for Social Security. Compare the deduction on the first pay stub of January with the last one in December before you start hunting for a change in your health insurance premium.
-
-CHAPTER: Small mortgage appraisals
-HOST: Mortgage teams can take some small higher-priced loans out of the queue for special federal appraisal requirements starting today. The cutoff rises from thirty-four thousand two hundred dollars to thirty-five thousand five hundred. The Federal Reserve and two other regulators announced the adjustment in November. Today it takes effect.
-
-COHOST: Higher priced sounds a little odd when we're talking about a loan that small. Is the home itself expensive, or are we talking about what the lender charges for the money?
-
-HOST: It's the cost of credit. Start with a file the lender has already identified as a higher-priced mortgage. Say the loan is for thirty-five thousand dollars. Under last year's test it was too large for this particular exemption. Under this year's test it fits, with five hundred dollars to spare.
-
-COHOST: I'm picturing a buyer who's been saving for years and only needs to borrow the last slice of the purchase price. Can the loan officer take the appraisal fee off the estimate while they're on the phone?
-
-HOST: I'd leave it there until the person ordering the valuation checks the investor's instructions. There may still be a separate reason to get an appraisal. Ask the person who put the order in the queue what triggered it. If this special rule was the only reason, there's a chance to catch an unnecessary order before an appraiser makes the trip.
-
-HOST: Here's a useful test for the first morning the lending office opens. Enter a loan for precisely the new limit. The agencies include that amount in the exemption. Now add a dollar. The exemption should fall away. If both files get the same result, look at the reason the system gives before assuming the software is wrong.
-
-COHOST: Because a lender that requires an appraisal on both could end up with the right order and the wrong explanation. That would be tough to spot by looking at a stack of completed reports.
-
-HOST: And it's worth getting the explanation right on a small balance. A fixed fee eats up a much bigger share of the money someone needs to borrow when they're financing just that last slice of the house.
-
+TITLE: What a Columbus job posting has to tell you
+DESC: Renewed strikes on Iran, pay ranges in Columbus, the new reverse mortgage ceiling, a group treasurer’s dilemma and a robot that reaches for the wrong bowl.
+HOST: The United States and Israel have resumed major strikes against Iran. We'll look at what we know overnight, then bring it home to Columbus, where you can now learn something about your next paycheck before you even send in a résumé.
+HOST: Good morning and welcome to the Morning Brief for Saturday, January second, twenty twenty-seven.
+CHAPTER: Renewed strikes on Iran
+HOST: The Associated Press reports that American and Israeli forces launched a joint campaign against Iran early Saturday in the region. This follows months of relatively little major action in a war that's been going on for about ten months. In Kuwait, authorities activated air raid sirens across the country, according to the state news agency, cited by the AP.
+COHOST: When you hear another country has sounded the alarm, it's tempting to start drawing a bigger map of the fighting. Can we say Kuwait itself came under attack?
+HOST: The sirens tell us authorities there decided to warn people. We'd need separate confirmation of anything hitting the ground. That distinction matters as we start hearing accounts from people across the Gulf who may have heard explosions or seen activity in the sky.
+COHOST: What explanation has Washington given for going back in at this scale?
+HOST: President Trump pointed to recent Iranian conduct, including what he described as efforts to kill American officials. That's the president's justification. It leaves open a pretty important military question. What would have to happen for the United States to decide the operation had accomplished its purpose?
+HOST: Iran's Revolutionary Guard has publicly claimed a say in when the fighting ends. And there's a change coming in Washington. Democrats are about to take control of Congress. The AP reports they've promised closer scrutiny of the war.
+COHOST: So if members of Congress get a briefing over the weekend, I'd want to know whether commanders have already been given authority to move on to another set of targets. That would tell us something about how much time lawmakers have to weigh in.
+HOST: And for anyone trying to gauge the economic fallout, there's a distinction between the prospect of disruption and an actual interruption in deliveries. A shipper telling a customer that cargo will arrive late, with a revised arrival date, would give us something we could start to measure. We don't have that evidence in this overnight report.
+CHAPTER: Two Columbus pay changes
+HOST: In Columbus, try looking up a job you've had your eye on. As of Friday, the city can enforce its requirement that covered employers put a pay range in the listing. Axios Columbus reports that the ordinance applies to employers with at least fifteen employees.
+COHOST: That's especially handy if you'd have to take time off from your current job for an interview. But suppose the bottom of the range would mean a pay cut, and the top would be a pretty nice raise. Do you apply?
+HOST: I'd make a quick call first. Ask the recruiter where in that range they're authorized to bring somebody in. Then ask what experience would get you there. You might learn that the top figure is what someone who's spent years in the position could eventually earn.
+HOST: There's a useful way to turn that around if you're hiring. Open the ad on your phone the way an applicant would. If the salary is in a separate field in your recruiting software, does it actually show up when the job gets copied over to a public listing? Try it on a position you've had open since December.
+HOST: Now there's another pay change in Columbus that you could miss entirely if all you did was check job ads. The city's purchasing office has set the hourly wage for work on city service contracts at twenty-one dollars and thirty-seven cents for this year.
+COHOST: Yesterday we talked about Ohio's minimum wage. Who needs to pull out a contract this weekend to check this separate city figure?
+HOST: Take a cleaning company doing work for the city. The purchasing office says the new figure applies to service contracts signed, modified or renewed starting January first. It's that middle word, modified, that I'd circle.
+COHOST: Say the city wants us to add another building on the same route. We're happy to do it because the crew already drives right past the door. We might just send over a price for the extra hours.
+HOST: Before you do, take the proposed amendment to whoever handles payroll. Identify the employees doing the work under that contract and check what they're earning for those hours. If you're counting on last year's labor costs for the original buildings, you could give away the savings from a really efficient route.
+CHAPTER: Reverse mortgage estimates
+HOST: For lenders preparing a reverse mortgage estimate, check the date FHA assigned the case number. Starting with assignments on January first, the maximum claim amount on a federally insured home equity conversion mortgage rose to one million, two hundred eighty-three thousand, one hundred dollars. A worksheet still using December's ceiling could understate what's available on a higher valued home.
+COHOST: That's an awfully precise figure. If I'm sitting across the table from a homeowner who owns the house outright, how do I explain what part of that money they can actually get?
+HOST: Start by putting the home value and the loan proceeds on separate lines. The government sets a ceiling on how much home value can enter this calculation. Last year that ceiling was one million, two hundred forty-nine thousand, one hundred twenty-five dollars. HUD announced the increase December fourth. It applies nationwide.
+HOST: Imagine a house worth a little more than a million dollars, well below either ceiling. Even with a January case number, the higher ceiling alone does nothing for that owner. Their home already fit entirely under the old limit.
+COHOST: Now move up the street to a house worth a million and a half. There's enough value there to use every dollar of the increase. Why wouldn't the owner get the entire difference in a check?
+HOST: Because we've only changed the starting value. As Kiplinger explains in its guide to reverse mortgages, the initial borrowing limit also depends on interest rates and the age of the youngest borrower or eligible spouse who isn't borrowing. Only a portion of that starting value translates into borrowing capacity.
+COHOST: I can see a family using an early estimate to budget for a downstairs bedroom and a bathroom remodel. They've already asked a contractor to hold a spot. What should they ask the loan officer to put in writing?
+HOST: Ask for the amount they'd actually have available when the contractor wants the deposit. Have the lender walk through costs and the timing of draws. A line of credit they can use over time and cash they can put down on a project immediately answer very different questions.
+HOST: On the lender side, pull a December estimate and a January one on the same expensive property. Hold ages and rates steady while you compare them. If the starting value changes correctly but the entire increase shows up as extra cash, somebody should go back through the calculation before that estimate goes out.
 CHAPTER: AI in Banking
-HOST: South Korea's Financial Services Commission has given us a new payments experiment to follow. On December thirtieth the commission laid out plans for a trial where an AI assistant could move money between accounts belonging to the same person. The Kyunghyang Shinmun reports that companies can apply this quarter. That puts the project on our list at the announcement stage.
-
-COHOST: Earlier this week we heard about a bank offering transfers in a chat window. What's different about the Korean proposal beyond the fact that we'll have to wait a while to try it?
-
-HOST: We know where the assistant has to stop. The customer gets to review and approve the proposed transaction. There's also a separate check that the agent is registered and acting within its authority. Transfers to other people come later in the plan. That's a regulator's proposed design. Nobody has published a completion rate against the usual banking app.
-
-COHOST: Suppose I say, move enough into checking to cover rent. The assistant chooses my emergency savings when I meant the account where I set aside money for bills. I might spot that on the confirmation screen and back out.
-
-HOST: At a large bank I'd give the payments team a way to capture which account the customer changes after seeing the proposal. Compare those corrections with the times customers go back and change the source account on a conventional transfer form. A perfectly executed payment can still drain the wrong pot of savings. Common standards for the Korean test are due by February.
-
+HOST: A December thirtieth disclosure gives us a new example of a banking assistant doing a job people often do for friends. Kakao Bank in South Korea lets a group treasurer check recent activity by asking its assistant. Aju Press reports the bank says transaction details can show up there within five minutes.
+COHOST: I'm collecting money for a weekend trip. Somebody at the table says they just paid me. I ask the assistant who's still missing and their name comes back. Do I send them a reminder?
+HOST: I'd give it a few minutes. That answer could have been accurate when the assistant last got its data. A useful answer here would tell you how current the list is, especially if you're about to share it with the whole group.
+HOST: We're adding this as a live account inquiry service. The bank also says more than seven million people have used its conversational tools overall since launch. That's a company figure covering the whole service. We don't know how many groups use the treasurer feature or how quickly people could reconcile the same payments by scrolling through transactions themselves.
+COHOST: And I could be a very active user precisely because I keep asking the same question while I wait for a payment to appear.
+HOST: At a large bank I'd change how the service team counts success by grouping those repeat questions about the same payment into a single inquiry. Then compare how long it takes a treasurer using each method to get the paid list right.
 CHAPTER: Frontier AI
-HOST: A December twenty-ninth research survey offers a useful change in how to compare reasoning systems. The authors separate two ways an AI can produce a shorter explanation. It can do fewer steps, or it can pack the same work into less space. And some systems do intermediate work that never appears in the text at all.
-
-COHOST: If I'm paying by the amount of text the system generates, I can see the attraction of a shorter answer. Where would I get into trouble using that as a measure of efficiency?
-
-HOST: Imagine you're running the software yourself. You give it a page of invoices and ask which charges appear twice. The new version returns just the matching lines. The old one wrote out every comparison. You might conclude you can get away with a smaller computer next year.
-
-COHOST: Even though the machine could have spent just as long comparing every entry behind the scenes. How would you make the comparison fair?
-
-HOST: The researchers suggest looking at internal computation and elapsed time when the reasoning is hidden. They're reviewing existing studies, so there's no single speed gain to quote. I'd keep the duplicate charges identical in both tests and include a pair of legitimate purchases for the same amount. A quick answer that flags both will send somebody off to chase a refund they don't deserve.
-
-HOST: A bank could run that comparison on made-up expense reports as soon as it has an answer key that distinguishes repeat purchases from duplicate bills.
-
+HOST: A robot trained to move a bowl sees a familiar countertop. This time you ask it to pick up a little ramekin. It goes straight for the bowl anyway. A December twenty-ninth research paper tested a surprisingly simple way to break that habit.
+COHOST: If I were standing next to somebody who'd misunderstood me, I'd probably point at the dish I wanted and then point at the spot where it goes.
+HOST: That's very close to what the researchers did. They trained a separate system to look at the scene, interpret the request and supply those two points. The part that controls the robot gets a view focused on those locations. The words it gets stay the same from job to job.
+HOST: What earns this a look is a measured gain in following a changed instruction in simulation. With the scene held steady, one controller went from seven percent success with ordinary instruction training to fifty-three percent with pointing. The other went from twenty percent to sixty-one.
+COHOST: That still leaves plenty of dishes in the wrong place. Did the robots get better at finishing the job, or just better at reaching for the right thing?
+HOST: On a different test both got better at grabbing the requested object first. Only one finished more jobs successfully. Those are the authors' results, and there's a cost to consider. One controller actually got worse at following the original requests.
+HOST: A bank could try pointing software at a particular box on a scanned form today in an offline experiment, provided the test scores the final value copied into the file separately from finding the box.
 CHAPTER: Markets and Columbus weather
-HOST: Wall Street finished Thursday in the red. The Associated Press puts the gain for the full year at six point one percent for the S and P five hundred. That modest advance hides a tug of war between enthusiasm for artificial intelligence and worries about inflation and the cost of borrowing.
-
-COHOST: Around the Ohio State campus, Weather Underground expects a high near forty-five today and a low around thirty tonight. If you're heading out for a New Year's walk, the afternoon looks like the more comfortable bet.
-
-CHAPTER: Three things to watch
-HOST: Keep an eye on three things. Does Commerce publish the notice that starts the clock on the Canadian auto tariff? Does your first January pay stub put the new Ohio rate against the right hours? And do the Korean payment standards spell out what happens if the assistant changes a transfer after you approve it?
-
-COHOST: Thanks for starting the year with us. Have a good Friday.
+HOST: Thursday's final trading session took nine tenths of a percent off the S and P five hundred. Small company shares fell about as much. Holiday trading was thin, and Friday the market was closed. That decline came before the news from Iran.
+HOST: Here in Columbus, the National Weather Service expects mostly sunny skies and a high near forty-two today. If you're heading out for dinner, bring the heavier coat. We're headed down to about twenty-seven overnight.
+CHAPTER: The next few days
+HOST: Three things I'll be watching. Do American commanders confirm another wave of strikes? Do Columbus employers add salary ranges to jobs that were already advertised in December? And do the first January reverse mortgage estimates use the right ceiling for the date on each case number?
+COHOST: Thanks for spending part of your Saturday with us. Enjoy the weekend.
